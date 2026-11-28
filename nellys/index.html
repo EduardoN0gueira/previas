@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nelly’s Dance · Escola de dança na Marinha Grande, Leiria</title>
+<meta name="description" content="Nelly’s Dance, escola de dança na Marinha Grande desde 2004: aulas Baby, Kids, Teen, Acro Dance, High Heels, Afro/Dancehall e preparação física, aulas particulares, dança para noivos e festas.">
+<meta name="theme-color" content="#141114">
+<link rel="icon" href="img/heels6-m.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/megacrew-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/megacrew.webp" media="(min-width:761px)">
+<style>
+:root{
+  --night:#141114; --night-2:#1e1a1e; --night-3:#2a242a;
+  --pink:#c8408a; --pink-d:#a92f71; --pink-l:#f08cbf; --pink-xl:#fbeaf3;
+  --ink:#1b171b; --muted:#5f565e; --muted-d:#bfb3bd;
+  --paper:#faf7f8; --line:#ebe3e8;
+  --r:14px;
+  --head:"Anton",Impact,"Arial Narrow",sans-serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05}
+h1,h2{font-family:var(--head);font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+h3{font-family:var(--body);font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--pink-l);outline-offset:3px}
+
+.ribbon{background:#000;color:#cfc4cc;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-pink{background:var(--pink);color:#fff}
+.btn-pink:hover{background:var(--pink-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--night)}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(20,17,20,.97);backdrop-filter:blur(8px);border-bottom:1px solid #2d262c}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.brand{min-width:0}
+.brand img{width:170px}
+.nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:#eee6ec}
+.nav a:hover{color:var(--pink-l)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:980px){.nav{display:flex}}
+@media (max-width:400px){.brand img{width:140px}.top .btn{padding:0 12px;font-size:13px}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--night);isolation:isolate;overflow:hidden;min-height:min(88svh,740px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,17,20,.1) 0%,rgba(20,17,20,.55) 45%,rgba(20,17,20,.95) 100%)}
+.hero .wrap{padding:110px 0 calc(96px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:120px 0 88px}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#f3e6ee}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--pink);flex:none}
+.hero h1{font-size:clamp(42px,8vw,92px);margin:14px 0 16px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--pink-l)}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:580px;color:#efe6ec}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+/* faixa */
+.facts{background:var(--pink);color:#fff}
+.facts ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--head);font-weight:400;font-size:clamp(20px,3.4vw,28px);text-transform:uppercase;line-height:1.1}
+.facts span{font-size:14.5px;color:#fbe3f0}
+
+/* secções */
+section{scroll-margin-top:72px}
+.sec{padding:clamp(64px,9vw,112px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-d)}
+.sec h2{font-size:clamp(34px,6vw,62px);margin-top:10px;color:var(--night)}
+.intro{max-width:620px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:36px}
+.dark{background:var(--night);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--pink-l)}
+.dark .intro{color:var(--muted-d)}
+
+/* aulas */
+.cls{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.cls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1060px){.cls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cl{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cl img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.cl .tx{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column}
+.cl .age{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--pink-xl);color:var(--pink-d);padding:4px 10px;border-radius:999px}
+.cl h3{font-size:22px;margin-top:10px}
+.cl p{margin-top:8px;color:var(--muted);font-size:15.5px}
+.cl dl{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14.5px}
+.cl dt{color:var(--muted);font-weight:600}
+.cl dd{margin:0}
+.cl .go{margin-top:auto;padding-top:16px;font-weight:700;color:var(--pink-d);text-decoration:none}
+.cl .go:hover{text-decoration:underline}
+
+/* particulares e cursos */
+.prs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.prs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pr{background:var(--night-2);border:1px solid #352d34;border-radius:var(--r);overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.pr img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pr .tx{padding:20px 22px 24px;flex:1;display:flex;flex-direction:column}
+.pr h3{font-size:21px;color:#fff}
+.pr p{margin-top:8px;color:var(--muted-d);font-size:15.5px}
+.pr .price{margin-top:auto;padding-top:14px;color:#fff;font-size:15px}
+.pr .price b{font-family:var(--head);font-weight:400;font-size:26px;color:var(--pink-l)}
+
+/* festas */
+.party{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.party{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px}}
+.party img{border-radius:var(--r);width:100%;aspect-ratio:1/1;object-fit:cover}
+.plist{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.plist li{background:#fff;border:1px solid var(--line);border-left:5px solid var(--pink);border-radius:10px;padding:12px 16px;font-weight:600}
+.plist small{display:block;font-weight:500;color:var(--muted);font-size:14.5px}
+
+/* nelly */
+.about{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px}}
+.about-ph img{border-radius:var(--r);width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 30%}
+.about-tx p{margin-top:16px;color:var(--muted-d)}
+.about-tx strong{color:#fff}
+
+/* galeria */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:14px}}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.gal .w{grid-column:span 2}
+.gal .t{grid-row:span 2}
+
+/* contacto */
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--pink-l)}
+.ch svg{width:24px;height:24px;color:var(--pink-l);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--pink)}
+.qf h3{font-size:24px}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #ddd2da;border-radius:9px;background:#fdfbfc;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--pink);outline:none;box-shadow:0 0 0 3px rgba(200,64,138,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#000;color:#bfb3bd;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:170px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #2a232a;font-size:13px;color:#8f838d}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1.25fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;color:var(--night);border:1.5px solid #ddd2da;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--pink);border-color:var(--pink);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para Nelly’s Dance</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Nelly’s Dance, início"><img src="img/logo.webp" alt="Nelly’s Dance" width="725" height="170"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#aulas">Aulas</a>
+      <a href="#particulares">Particulares e cursos</a>
+      <a href="#festas">Festas</a>
+      <a href="#nelly">A escola</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="btn btn-pink" href="#contacto">Pré-inscrição</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/megacrew-m.webp">
+    <img src="img/megacrew.webp" alt="Alunas da Nelly’s Dance em palco no final de um espetáculo" width="1024" height="682" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Escola de dança · Marinha Grande, Leiria</p>
+    <h1>Escolhe a dança certa e <em>muda a tua vida</em></h1>
+    <p class="lead">A escola de dança para quem nunca dançou e para quem quer ir mais longe. Aulas dos 3 anos até adultos, de hip hop e acro dance a high heels e afro/dancehall.</p>
+    <div class="ctas">
+      <a class="btn btn-pink" href="https://wa.me/351918406451" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Falar no WhatsApp</a>
+      <a class="btn btn-line" href="#aulas">Ver aulas e horários</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 2004</b><span>Fundada pela coreógrafa Nelly Ferreira</span></li>
+    <li><b>Dos 3 anos a adultos</b><span>Turmas Baby, Kids, Teen e adultas</span></li>
+    <li><b>Turmas reduzidas</b><span>Máximo de 12 crianças nas turmas Baby</span></li>
+    <li><b>Presencial e online</b><span>Aulas no estúdio e treinos online</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="aulas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Aulas regulares</p>
+      <h2>Aulas e horários</h2>
+      <p class="intro">Todas as aulas presenciais são no estúdio da Marinha Grande. Faz a pré-inscrição para reservar o teu lugar na turma.</p>
+    </div>
+    <div class="cls">
+      <article class="cl">
+        <img src="img/baby-m.webp" alt="Turma Baby em palco com saias de tule" width="640" height="426" loading="lazy">
+        <div class="tx"><span class="age">3 aos 6 anos</span><h3>Baby</h3><p>Primeira experiência na dança: dança criativa, hip hop e acro dance, com coordenação, ritmo e equilíbrio.</p>
+          <dl><dt>Hip Hop Baby</dt><dd>Quarta, 17h30–18h15</dd><dt>Acro Baby</dt><dd>Sexta, 18h30–19h15</dd><dt>Vagas</dt><dd>12</dd></dl>
+          <a class="go" href="#contacto" data-aula="Baby">Pré-inscrição →</a></div>
+      </article>
+      <article class="cl">
+        <img src="img/kids-m.webp" alt="Aula Kids com luzes de palco" width="640" height="426" loading="lazy">
+        <div class="tx"><span class="age">6 aos 11 anos</span><h3>Kids</h3><p>Quatro estilos diferentes, níveis iniciado e intermédio, e gravação mensal de videoclips.</p>
+          <dl><dt>Kids 1</dt><dd>Quarta, 18h00–19h30</dd><dt>Kids 2</dt><dd>Terça, 18h10–19h40</dd><dt>Vagas</dt><dd>15 e 20</dd></dl>
+          <a class="go" href="#contacto" data-aula="Kids">Pré-inscrição →</a></div>
+      </article>
+      <article class="cl">
+        <img src="img/nellys2-m.webp" alt="Grupo Teen da Nelly’s Dance" width="720" height="480" loading="lazy">
+        <div class="tx"><span class="age">A partir dos 10 anos</span><h3>Teen</h3><p>Ritmos urbanos e o método Nelly’s Dance, onde a qualidade de ensino e a felicidade estão em primeiro lugar.</p>
+          <dl><dt>Teen 1</dt><dd>Quinta, 18h45–20h15</dd><dt>Teen 2</dt><dd>Segunda, 18h15–19h45</dd><dt>Vagas</dt><dd>18</dd></dl>
+          <a class="go" href="#contacto" data-aula="Teen">Pré-inscrição →</a></div>
+      </article>
+      <article class="cl">
+        <img src="img/acrodance-m.webp" alt="Dueto de acro dance em palco" width="640" height="426" loading="lazy">
+        <div class="tx"><span class="age">6 aos 18 anos</span><h3>Acro Dance</h3><p>A fusão entre a dança e a acrobacia, com dois grandes espetáculos por ano.</p>
+          <dl><dt>Horário</dt><dd>Sexta, 20h00–21h30</dd><dt>Vagas</dt><dd>15</dd></dl>
+          <a class="go" href="#contacto" data-aula="Acro Dance">Pré-inscrição →</a></div>
+      </article>
+      <article class="cl">
+        <img src="img/highheels-m.webp" alt="Aula de high heels com luzes violeta" width="640" height="426" loading="lazy">
+        <div class="tx"><span class="age">Mulheres adultas</span><h3>High Heels</h3><p>Dança de salto alto para quem está a começar. Gravação mensal de videoclips.</p>
+          <dl><dt>Horário</dt><dd>Em breve</dd><dt>Vagas</dt><dd>15</dd></dl>
+          <a class="go" href="#contacto" data-aula="High Heels">Lista de espera →</a></div>
+      </article>
+      <article class="cl">
+        <img src="img/afro-m.webp" alt="Grupo de afro/dancehall em palco" width="640" height="426" loading="lazy">
+        <div class="tx"><span class="age">A partir dos 12 anos</span><h3>Afro / Dancehall</h3><p>Para mulheres e crianças que querem melhorar a performance e aprender as técnicas mais recentes.</p>
+          <dl><dt>Horário</dt><dd>Terça, 19h45–21h15</dd><dt>Vagas</dt><dd>15</dd></dl>
+          <a class="go" href="#contacto" data-aula="Afro / Dancehall">Pré-inscrição →</a></div>
+      </article>
+    </div>
+    <article class="cl" style="margin-top:16px">
+      <div class="tx" style="display:grid;gap:6px">
+        <span class="age">A partir dos 12 anos</span>
+        <h3>Preparação física e alongamentos</h3>
+        <p>Flexibilidade e força para dançares melhor: correção da postura, mais consciência corporal e menos dores. Sexta, 19h15–20h00 (55 min), 12 vagas, de outubro a julho.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec dark" id="particulares">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Por marcação</p>
+      <h2>Particulares e cursos</h2>
+      <p class="intro">Para quem nunca dançou e quer aprender ao seu ritmo, para uma data especial ou a partir de casa.</p>
+    </div>
+    <div class="prs">
+      <article class="pr">
+        <img src="img/rose3-m.webp" alt="Grupo de alunas numa aula no estúdio" width="560" height="560" loading="lazy">
+        <div class="tx"><h3>Aulas particulares</h3><p>Individuais ou em grupo, em todos os estilos: uma aula entre amigas, uma despedida de solteira, a dança das madrinhas ou um flashmob para um casamento. Presencial ou online.</p><p class="price">a partir de <b>35 €</b></p></div>
+      </article>
+      <article class="pr">
+        <img src="img/curso-highheels-m.webp" alt="Bailarinas em aula com luzes de palco" width="800" height="450" loading="lazy">
+        <div class="tx"><h3>Dança para noivos</h3><p>Aulas particulares e personalizadas, com mix musical à medida, filmagem de todas as aulas para treinarem em casa e o apoio da coreógrafa Nelly Ferreira. Presencial ou online.</p><p class="price">a partir de <b>30 €</b></p></div>
+      </article>
+      <article class="pr">
+        <img src="img/ruas-leiria-m.webp" alt="Bailarina sentada numa escadaria em Leiria" width="700" height="668" loading="lazy">
+        <div class="tx"><h3>Diva Dance Workout</h3><p>Treinos de dança online de 20 minutos, sem horários, ao teu ritmo. Coreografias para tonificar o corpo e ganhar autoconfiança. Experimenta grátis durante 7 dias.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="festas">
+  <div class="wrap party">
+    <img src="img/kids-edit-m.webp" alt="Duas alunas a dançar com luzes cor de rosa" width="640" height="640" loading="lazy">
+    <div>
+      <p class="kicker">Nellys Party</p>
+      <h2>Festas no estúdio</h2>
+      <p class="intro">Um espaço único para festas com dança, para miúdas e graúdas.</p>
+      <ul class="plist">
+        <li>Festas de aniversário para meninas<small>4 aos 12 anos</small></li>
+        <li>Festas de aniversário teen<small>9 aos 14 anos</small></li>
+        <li>Festas para adultas<small>Aniversário e despedida de solteira</small></li>
+        <li>Experiência Pack Duo</li>
+        <li>Pijama Party</li>
+      </ul>
+      <div class="ctas"><a class="btn btn-pink" href="#contacto" data-aula="Festa">Pedir informações</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="nelly">
+  <div class="wrap about">
+    <div class="about-tx">
+      <p class="kicker">A escola</p>
+      <h2>Quem é a Nelly Ferreira</h2>
+      <p><strong>Diretora, coreógrafa e professora.</strong> Foi campeã em várias competições nacionais e coreógrafa convidada em vídeos publicitários para a SIC, a Renault, a Câmara Municipal de Leiria e a Câmara Municipal de Pombal.</p>
+      <p>Em 2004 criou a sua própria escola, a Nelly’s Dance Studio, especializada em danças urbanas. Continua hoje à frente da escola, com aulas presenciais e online.</p>
+      <p>“A minha verdadeira paixão é ajudar as mulheres a brilhar através desta arte.”</p>
+    </div>
+    <div class="about-ph"><img src="img/heels6-m.webp" alt="Nelly Ferreira, diretora e coreógrafa da Nelly’s Dance" width="560" height="560" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="sec" aria-label="Galeria">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Em palco e no estúdio</p>
+      <h2>Galeria</h2>
+    </div>
+    <div class="gal">
+      <img class="w" src="img/reggaeton-m.webp" alt="Grupo em palco com luz violeta" width="640" height="426" loading="lazy">
+      <img class="t" src="img/estudio-kids-m.webp" alt="Professora e alunas no estúdio" width="560" height="560" loading="lazy">
+      <img src="img/rose1-m.webp" alt="Bailarina com luzes de palco" width="560" height="560" loading="lazy">
+      <img class="t" src="img/estudio-heels-m.webp" alt="Bailarina no chão do estúdio" width="560" height="559" loading="lazy">
+      <img src="img/acrobaby-m.webp" alt="Alunas da turma Acro Baby" width="640" height="426" loading="lazy">
+      <img class="w" src="img/dancehall-m.webp" alt="Aula de dancehall com luzes" width="640" height="426" loading="lazy">
+      <img src="img/alongamentos-m.webp" alt="Aula de alongamentos no estúdio" width="640" height="426" loading="lazy">
+      <img src="img/alongamentos2-m.webp" alt="Exercício de alongamento no estúdio" width="640" height="640" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Pré-inscrição</p>
+      <h2>Vem daí dançar</h2>
+      <p class="intro">Diz-nos que aula te interessa e a idade do aluno. Assim sabes logo os horários e as vagas da turma.</p>
+      <div class="chs">
+        <a class="ch" href="https://wa.me/351918406451" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span><small>WhatsApp</small><b>Enviar mensagem</b></span></a>
+        <a class="ch" href="tel:+351918406451"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel</small><b>+351 918 406 451</b></span></a>
+        <a class="ch" href="mailto:geral@nellysdance.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@nellysdance.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Estrada%20de%20Leiria%2039%2C%202430-073%20Marinha%20Grande" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Estúdio</small><b>Estrada de Leiria 39, loja E, 2430-073 Marinha Grande</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form" action="mailto:geral@nellysdance.com" method="post" enctype="text/plain">
+      <h3>Pré-inscrição</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Aula
+          <select name="aula" id="aula">
+            <option>Baby</option><option>Kids</option><option>Teen</option><option>Acro Dance</option><option>High Heels</option><option>Afro / Dancehall</option><option>Preparação física</option><option>Aulas particulares</option><option>Dança para noivos</option><option>Festa</option>
+          </select>
+        </label>
+        <label>Idade do aluno<input name="idade" inputmode="numeric"></label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3"></textarea></label>
+      <button class="btn btn-pink" type="submit">Enviar pré-inscrição</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Nelly’s Dance" width="725" height="170" loading="lazy">
+      <p><a href="tel:+351918406451">+351 918 406 451</a> · <a href="mailto:geral@nellysdance.com">geral@nellysdance.com</a></p>
+      <p>Estrada de Leiria 39, loja E, Marinha Grande</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da Nelly’s Dance. Fotos e textos do site nellysdance.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351918406451"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351918406451" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+  <a class="go" href="#contacto">Inscrição</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,sel=d.getElementById('aula');
+  d.querySelectorAll('[data-aula]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-aula');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===v){sel.selectedIndex=i;}}});});
+  d.getElementById('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nE-mail: '+v('email')+'\nAula: '+v('aula')+'\nIdade do aluno: '+v('idade')+'\n\n'+v('mensagem');
+    location.href='mailto:geral@nellysdance.com?subject='+encodeURIComponent('Pré-inscrição — '+v('aula'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Coimbra Camping &amp; Bungalows · Parque de campismo e bungalows em Coimbra</title>
+<meta name="description" content="Parque de Campismo de Coimbra: 10 bungalows equipados, lugares para tendas, caravanas e autocaravanas, piscina, ténis e restaurante. Aberto 24 horas, de 1 de janeiro a 31 de dezembro.">
+<meta name="theme-color" content="#1f3a2b">
+<link rel="icon" href="img/clean-safe.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/campismo3-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/campismo3.webp" media="(min-width:761px)">
+<style>
+:root{
+  --pine:#1f3a2b; --pine-2:#2a4c39; --pine-3:#163021;
+  --sun:#e8a92b; --sun-d:#c98a12; --sun-xl:#fbf1da;
+  --ink:#1d241f; --muted:#56605a; --muted-d:#c4cfc7;
+  --paper:#f6f3ea; --white:#fff; --line:#e3dfd2;
+  --r:14px;
+  --head:"Bitter",Georgia,serif;
+  --body:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+.ribbon{background:var(--pine-3);color:#d9e3dc;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-sun{background:var(--sun);color:#1d1a10}
+.btn-sun:hover{background:var(--sun-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--pine)}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:70px}
+.brand{min-width:0;flex:0 1 auto}
+.brand img{width:210px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--sun-d)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--pine)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:160px}.top .btn{padding:0 12px;font-size:13px}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--pine);isolation:isolate;overflow:hidden;min-height:min(86svh,720px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,34,25,.15) 0%,rgba(18,34,25,.55) 45%,rgba(18,34,25,.92) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(18,34,25,.9) 0%,rgba(18,34,25,.65) 45%,rgba(18,34,25,.05) 80%)}}
+.hero .wrap{padding:110px 0 calc(96px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f3ecd8}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--sun);flex:none}
+.hero h1{font-size:clamp(34px,6.4vw,64px);margin:16px 0;max-width:15ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#e8eee9}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.hero .cap{position:absolute;right:16px;bottom:14px;font-size:12px;letter-spacing:.06em;color:rgba(255,255,255,.8);display:none}
+@media (min-width:861px){.hero .cap{display:block}}
+
+/* faixa */
+.facts{background:var(--pine);color:#fff}
+.facts ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;display:flex;gap:12px;align-items:flex-start}
+.facts img{width:44px;height:44px;flex:none;border-radius:50%;background:#fff}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(17px,3vw,22px);line-height:1.2}
+.facts span{font-size:14.5px;color:var(--muted-d)}
+
+/* secções */
+section{scroll-margin-top:74px}
+.sec{padding:clamp(64px,9vw,112px) 0}
+.kicker{font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sun-d)}
+.sec h2{font-size:clamp(28px,4.8vw,46px);margin-top:10px;color:var(--pine)}
+.intro{max-width:620px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+/* bungalows */
+.bgs{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.bgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.bgs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.bg{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.alt .bg{background:var(--paper)}
+.bg img{width:100%;aspect-ratio:41/36;object-fit:cover}
+.bg .tx{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column;gap:8px}
+.bg h3{font-size:21px;color:var(--pine)}
+.bg p{color:var(--muted);font-size:15.5px}
+.bg .price{margin-top:auto;padding-top:8px;font-size:15px;color:var(--ink)}
+.bg .price b{font-family:var(--head);font-size:22px;color:var(--pine)}
+.incl{margin-top:28px;background:var(--sun-xl);border-radius:var(--r);padding:22px 24px}
+.incl h3{font-size:19px;color:var(--pine)}
+.incl ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.incl li{background:#fff;border-radius:999px;padding:6px 13px;font-size:14.5px;color:#3e3a2b}
+.note{margin-top:14px;font-size:14px;color:var(--muted)}
+
+/* campismo */
+.camp{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.camp{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px}}
+.camp-ph{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.camp-ph img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.camp-ph img:first-child{grid-column:span 2;aspect-ratio:16/9}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--sun-d);margin-top:2px}
+
+/* serviços */
+.svcs{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.svc{position:relative;border-radius:12px;overflow:hidden;background:var(--pine);min-width:0;aspect-ratio:4/3}
+.svc img{width:100%;height:100%;object-fit:cover}
+.svc span{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:rgba(255,255,255,.95);color:var(--pine);font-weight:600;font-size:14px;padding:5px 11px;border-radius:999px}
+
+/* informação */
+.info{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.info{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.card h3{font-size:19px;color:var(--pine)}
+.card dl{margin:12px 0 0;display:grid;gap:8px}
+.card dt{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.card dd{margin:0 0 6px;font-weight:500}
+.card p{margin-top:10px;color:var(--muted);font-size:15.5px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15.5px}
+
+/* contacto */
+.dark{background:var(--pine);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--sun)}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--sun)}
+.ch svg{width:24px;height:24px;color:var(--sun);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--sun)}
+.qf h3{font-size:25px;color:var(--pine)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d4d0c3;border-radius:9px;background:#fbfaf5;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--pine);outline:none;box-shadow:0 0 0 3px rgba(31,58,43,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:var(--pine-3);color:#c4cfc7;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;padding:8px 12px;border-radius:8px}
+.foot .logo img{width:190px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #2c4434;font-size:13px;color:#93a399}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;color:var(--pine);border:1.5px solid #d4d0c3;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--sun);border-color:var(--sun);color:#1d1a10}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para Coimbra Camping &amp; Bungalows</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Coimbra Camping &amp; Bungalows, início"><img src="img/logo.webp" alt="Coimbra Camping &amp; Bungalows" width="343" height="61"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#bungalows">Bungalows</a>
+      <a href="#campismo">Campismo</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#informacoes">Informações</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351239086902">+351 239 086 902</a>
+    <a class="btn btn-sun" href="#contacto">Pedir reserva</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/campismo3-m.webp">
+    <img src="img/campismo3.webp" alt="Caminho do parque com árvores, caravanas e autocaravanas no Coimbra Camping" width="1024" height="683" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Parque de Campismo de Coimbra</p>
+    <h1>Campismo e bungalows com vista para a Serra da Lousã</h1>
+    <p class="lead">Um parque com 70.000 m² e capacidade para 750 hóspedes: bungalows equipados, espaços para tendas, caravanas e autocaravanas, piscina, ténis e restaurante.</p>
+    <div class="ctas">
+      <a class="btn btn-sun" href="#contacto">Pedir reserva</a>
+      <a class="btn btn-line" href="tel:+351239086902"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 239 086 902</a>
+    </div>
+  </div>
+  <p class="cap">Fotografia do parque</p>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><span><b>Aberto todo o ano</b><span>De 1 de janeiro a 31 de dezembro, 24 horas</span></span></li>
+    <li><span><b>10 bungalows</b><span>Para casal e para grupos, totalmente equipados</span></span></li>
+    <li><span><b>70.000 m²</b><span>Capacidade para 750 hóspedes</span></span></li>
+    <li><img src="img/clean-safe.webp" alt="" width="104" height="105"><span><b>Clean &amp; Safe</b><span>Selo do Turismo de Portugal</span></span></li>
+  </ul>
+</div>
+
+<section class="sec" id="bungalows">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Alojamento</p>
+      <h2>Bungalows para 2, 4, 5 ou 6 pessoas</h2>
+      <p class="intro">Para quem gosta de acampar, mas prefere mais conforto: portas com fechadura, janelas com cortinas, proteção da chuva, do vento e do calor, e cozinha para preparar as refeições.</p>
+    </div>
+    <div class="bgs">
+      <article class="bg">
+        <img src="img/bung2-m.webp" alt="Bungalow de 2 pessoas com alpendre amarelo" width="560" height="492" loading="lazy">
+        <div class="tx"><h3>Bungalow 2 pessoas</h3><p>1 quarto com cama de casal e WC privativo.</p><p class="price">desde <b>60 €</b> por noite</p></div>
+      </article>
+      <article class="bg">
+        <img src="img/bung4-m.webp" alt="Bungalow de 4 pessoas" width="560" height="492" loading="lazy">
+        <div class="tx"><h3>Bungalow 4 pessoas</h3><p>1 quarto de casal e 1 quarto com duas camas individuais ou beliche. WC privativo.</p><p class="price">desde <b>73,50 €</b> por noite</p></div>
+      </article>
+      <article class="bg">
+        <img src="img/bung5-m.webp" alt="Bungalow de 5 pessoas" width="560" height="492" loading="lazy">
+        <div class="tx"><h3>Bungalow 5 pessoas</h3><p>1 quarto de casal e 1 quarto com cama individual e beliche. WC privativo.</p><p class="price">desde <b>86,50 €</b> por noite</p></div>
+      </article>
+      <article class="bg">
+        <img src="img/bung6-m.webp" alt="Bungalow de 6 pessoas" width="560" height="492" loading="lazy">
+        <div class="tx"><h3>Bungalow 6 pessoas</h3><p>1 quarto de casal, 1 quarto com duas camas individuais, 1 quarto com beliche e 2 WC privativos.</p><p class="price">desde <b>94 €</b> por noite</p></div>
+      </article>
+    </div>
+    <div class="incl">
+      <h3>Em todos os bungalows</h3>
+      <ul>
+        <li>Cozinha com equipamentos básicos</li><li>Eletricidade</li><li>TV</li><li>Wi-Fi</li><li>Roupa de cama e toalhas</li><li>Estacionamento privativo</li><li>Acesso gratuito à piscina</li>
+      </ul>
+    </div>
+    <p class="note">Preços de época baixa do preçário de 2026 (1 de janeiro a 14 de março e 15 de outubro a 22 de dezembro).</p>
+  </div>
+</section>
+
+<section class="sec alt" id="campismo">
+  <div class="wrap camp">
+    <div class="camp-ph">
+      <img src="img/campismo2-m.webp" alt="Vista do parque de campismo com a serra ao fundo" width="720" height="480" loading="lazy">
+      <img src="img/alveolos4-m.webp" alt="Caravanas instaladas entre árvores" width="720" height="479" loading="lazy">
+      <img src="img/campismo1-m.webp" alt="Relvado com pinheiros no parque" width="720" height="405" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">Campismo</p>
+      <h2>Tendas, caravanas e autocaravanas</h2>
+      <p class="intro">Instale a sua tenda e ligue-se à natureza num espaço amplo, com muitos serviços.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Espaços planos e com condições próprias para caravanas e autocaravanas</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fácil acesso às instalações sanitárias, à zona de churrasco e à zona de merendas</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Eletricidade e chuveiros</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check-in 24 horas</span></li>
+      </ul>
+      <div class="ctas"><a class="btn btn-sun" href="#contacto">Pedir lugar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">No parque</p>
+      <h2>Atividades para campistas e não campistas</h2>
+      <p class="intro">Do desporto ao descanso, sem sair do parque. E o centro histórico de Coimbra está à espera de ser visitado.</p>
+    </div>
+    <div class="svcs">
+      <figure class="svc" style="margin:0"><img src="img/piscina-m.webp" alt="Piscina do parque" width="560" height="393" loading="lazy"><span>Piscina</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/restaurante-m.webp" alt="Esplanada do restaurante" width="560" height="393" loading="lazy"><span>Restaurante</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/tenis-m.webp" alt="Campo de ténis" width="560" height="393" loading="lazy"><span>Ténis</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/parque-infantil-m.webp" alt="Parque infantil" width="560" height="393" loading="lazy"><span>Parque infantil</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/ginasio-m.webp" alt="Ginásio com vista para as árvores" width="560" height="393" loading="lazy"><span>Ginásio</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/churrasco-m.webp" alt="Zona de churrasco coberta" width="560" height="393" loading="lazy"><span>Zona de churrasco</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/merendas-m.webp" alt="Mesas da zona de merendas" width="560" height="393" loading="lazy"><span>Zona de merendas</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/minigolfe.webp" alt="Mini golfe" width="520" height="280" loading="lazy"><span>Mini golfe</span></figure>
+      <figure class="svc" style="margin:0"><img src="img/bilhar-m.webp" alt="Mesa de bilhar" width="560" height="393" loading="lazy"><span>Bilhar</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="informacoes">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Antes de chegar</p>
+      <h2>Informações úteis</h2>
+    </div>
+    <div class="info">
+      <div class="card">
+        <h3>Horários</h3>
+        <dl>
+          <dt>Campismo</dt><dd>Check-in 24 h · Check-out das 08:00 às 12:00</dd>
+          <dt>Bungalows</dt><dd>Check-in das 15:00 às 21:00 · Check-out até às 12:00</dd>
+          <dt>Silêncio</dt><dd>Das 23:00 às 08:00</dd>
+          <dt>Sala de convívio</dt><dd>Das 08:00 às 00:00</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Como chegar</h3>
+        <p>Rua da Escola, Alto do Areeiro<br>3030-011 Santo António dos Olivais, Coimbra</p>
+        <p>GPS: N40°11’20’’ W008°23’58’’</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Coimbra%20Camping%20%26%20Bungalows%2C%20Rua%20da%20Escola%2C%20Alto%20do%20Areeiro%2C%20Coimbra" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      </div>
+      <div class="card">
+        <h3>A rede Ar Puro Campings</h3>
+        <p>O Coimbra Camping faz parte de uma rede de parques de campismo e bungalows:</p>
+        <ul><li>Lisboa Camping &amp; Bungalows</li><li>Barra Camping &amp; Bungalows</li><li>Torreira Camping &amp; Bungalows</li></ul>
+        <p>Registo Nacional de Turismo n.º 822.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Reservas</p>
+      <h2>Envie as datas, nós tratamos do resto</h2>
+      <p class="intro">Diga quantas pessoas são, as datas e se prefere bungalow ou lugar de campismo.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351239086902"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone (rede fixa)</small><b>+351 239 086 902</b></span></a>
+        <a class="ch" href="mailto:reservas@coimbracamping.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>Reservas</small><b>reservas@coimbracamping.com</b></span></a>
+        <a class="ch" href="mailto:geral@coimbracamping.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>Geral</small><b>geral@coimbracamping.com</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form" action="mailto:reservas@coimbracamping.com" method="post" enctype="text/plain">
+      <h3>Pedido de reserva</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Chegada<input name="chegada" type="date"></label>
+        <label>Saída<input name="saida" type="date"></label>
+      </div>
+      <div class="row">
+        <label>Alojamento
+          <select name="alojamento">
+            <option>Bungalow 2 pessoas</option>
+            <option>Bungalow 4 pessoas</option>
+            <option>Bungalow 5 pessoas</option>
+            <option>Bungalow 6 pessoas</option>
+            <option>Campismo: tenda</option>
+            <option>Campismo: caravana</option>
+            <option>Campismo: autocaravana</option>
+          </select>
+        </label>
+        <label>Pessoas<input name="pessoas" type="number" min="1" inputmode="numeric"></label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Crianças, animais, tamanho da tenda ou da caravana..."></textarea></label>
+      <button class="btn btn-sun" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo.webp" alt="Coimbra Camping &amp; Bungalows" width="343" height="61" loading="lazy"></span>
+      <p><a href="tel:+351239086902">+351 239 086 902</a> · <a href="mailto:geral@coimbracamping.com">geral@coimbracamping.com</a></p>
+      <p>RNT n.º 822 · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial do Coimbra Camping &amp; Bungalows. Fotos e textos do site coimbracamping.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351239086902"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:reservas@coimbracamping.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Reservar</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nE-mail: '+v('email')+'\nChegada: '+v('chegada')+'\nSaída: '+v('saida')+'\nAlojamento: '+v('alojamento')+'\nPessoas: '+v('pessoas')+'\n\n'+v('mensagem');
+  location.href='mailto:reservas@coimbracamping.com?subject='+encodeURIComponent('Pedido de reserva — '+v('alojamento'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

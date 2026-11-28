@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="fr-LU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Café Restaurant Am'inette · Spécialités françaises et portugaises à Schifflange</title>
+<meta name="description" content="Café-restaurant à Schifflange : spécialités françaises et portugaises, plat du jour à 15 € le midi, deux terrasses, coin bar ouvert de 6h00 à 1h00. Fermé le mercredi.">
+<meta name="theme-color" content="#1c1915">
+<link rel="icon" href="img/logo.webp">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bar-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/bar.webp" media="(min-width:761px)">
+<style>
+:root{
+  --ink:#1c1915; --ink-2:#26221d; --ink-3:#342f28;
+  --gold:#9a6f1c; --gold-d:#7d5914; --gold-l:#d9b061; --gold-xl:#f5ecd8;
+  --text:#221f1a; --muted:#625b50; --muted-d:#c9bfae;
+  --paper:#faf6ee; --line:#e6dccb; --white:#fff;
+  --r:14px;
+  --head:"Fraunces",Georgia,serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--text);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--gold-l);outline-offset:3px}
+
+.demo-bar{background:#000;color:#d8cfbd;font-size:13px;line-height:1.4;text-align:center;padding:7px 16px}
+
+.btn{font-family:inherit;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:var(--gold-d)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.btn-dark{border-color:var(--ink);color:var(--ink)}
+.btn-dark:hover{background:var(--ink);color:#fff}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(28,25,21,.97);border-bottom:1px solid #3a342c}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-width:0}
+.brand img{width:52px;height:52px;flex:none}
+.brand b{font-family:var(--head);font-size:20px;line-height:1.1;white-space:nowrap}
+.brand small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-l);font-family:var(--body);font-weight:600}
+.nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:#eee6d6}
+.nav a:hover{color:var(--gold-l)}
+.top .btn{min-height:44px;padding:0 18px;font-size:14px;flex:none}
+@media (min-width:980px){.nav{display:flex}}
+@media (max-width:420px){.brand b{font-size:17px}.brand img{width:44px;height:44px}.top .btn{padding:0 14px}}
+@media (max-width:359px){.brand small{display:none}}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero-ph{position:relative;min-height:300px}
+.hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-tx{padding:36px 0 44px}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(82svh,700px)}
+  .hero-tx{padding-top:72px;padding-bottom:72px;align-self:center}
+  .hero-ph{order:2;min-height:0}
+}
+.hero .wrap-l{padding-left:16px;padding-right:16px}
+@media (min-width:900px){.hero .wrap-l{padding-left:max(24px,calc((100vw - 1160px)/2));padding-right:48px}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--gold-l);flex:none}
+.hero h1{font-size:clamp(36px,6vw,64px);margin:16px 0 18px;max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--gold-l)}
+.hero .lead{font-size:clamp(17px,1.8vw,20px);max-width:520px;color:#e9e1d2}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.motto{margin-top:26px;font-family:var(--head);font-style:italic;font-size:20px;color:var(--gold-l)}
+.motto span{font-family:var(--body);font-style:normal;font-size:14px;color:#b9ae9b;display:block;margin-top:2px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+/* faixa */
+.facts{background:var(--gold-xl);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:24px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid var(--gold);padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-size:clamp(22px,3.4vw,30px);line-height:1.1;color:var(--ink)}
+.facts span{font-size:15px;color:var(--muted)}
+
+/* secções */
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,110px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.sec h2{font-size:clamp(30px,4.8vw,48px);margin-top:10px;color:var(--ink)}
+.intro{max-width:620px;margin-top:14px;color:var(--muted)}
+.dark{background:var(--ink);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--gold-l)}
+.dark .intro{color:var(--muted-d)}
+
+/* plat du jour */
+.menu-grid{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);margin-top:40px;align-items:start}
+@media (min-width:900px){.menu-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px}}
+.offers{display:grid;gap:16px}
+.offer{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:baseline}
+.offer h3{font-size:22px;color:var(--ink)}
+.offer .price{font-family:var(--head);font-size:34px;color:var(--gold);line-height:1}
+.offer p{grid-column:1/-1;color:var(--muted);font-size:16.5px}
+.offer .when{grid-column:1/-1;font-weight:700;font-size:15px;color:var(--ink)}
+.note{background:var(--ink-2);color:#efe7d8;border-radius:var(--r);padding:20px 24px;font-size:16.5px}
+.note b{color:var(--gold-l)}
+.menu-ph{position:relative}
+.menu-ph img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover}
+.menu-ph figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+
+/* maison */
+.about{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+.about-tx p{margin-top:16px;color:var(--muted-d)}
+.about-tx p strong{color:#fff}
+.points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.points li{display:flex;gap:12px;align-items:flex-start;color:#eee6d6}
+.points svg{width:22px;height:22px;color:var(--gold-l);flex:none;margin-top:3px}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:var(--ink-3)}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.gal .wide{grid-column:span 2}
+.gal .wide img{aspect-ratio:16/10}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);color:var(--ink);font-weight:700;font-size:12.5px;padding:5px 11px;border-radius:999px;max-width:calc(100% - 20px)}
+
+/* horaires */
+.hours{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:36px}
+@media (min-width:760px){.hours{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hcard{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:var(--r);padding:22px 24px;min-width:0}
+.hcard h3{font-size:21px;color:var(--ink)}
+.hcard dl{margin:14px 0 0;display:grid;gap:8px}
+.hcard dt{font-weight:700;font-size:15px;color:var(--ink)}
+.hcard dd{margin:0;color:var(--muted);font-size:16.5px}
+.closed{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;font-size:15.5px}
+.closed svg{width:18px;height:18px;color:var(--gold-l)}
+
+/* contact */
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:28px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:border-color .2s ease,transform .2s ease;min-width:0}
+.ch:hover{border-color:var(--gold-l);transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:var(--gold-l);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+@media (max-width:420px){.ch{padding:14px;gap:12px}.ch b{font-size:15.5px}}
+form.qf{background:#fff;color:var(--text);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:15px;border-top:6px solid var(--gold)}
+.qf h3{font-size:26px;color:var(--ink)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #d9cfbd;border-radius:9px;background:#fdfbf6;color:var(--text);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(154,111,28,.2)}
+.qf .row{display:grid;gap:15px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#110f0c;color:#c3b9a7;padding:44px 0 120px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot .brand b{font-size:19px}
+.foot a{color:#fff}
+.legal{margin-top:18px;font-size:13.5px;color:#9a907f}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #2b2620;font-size:13px;color:#958b7a}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.22)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--ink);border:1.5px solid #d9cfbd;min-width:0;padding:0 6px}
+.mbar a.go{background:var(--gold);border-color:var(--gold);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:359px){.mbar a{font-size:13.5px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Aller au contenu</a>
+<div class="demo-bar">Prévia preparada por Eduardo Nogueira para Café Restaurant Am'inette</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Café Restaurant Am'inette, accueil">
+      <img src="img/logo.webp" alt="Logo Café Am'inette" width="240" height="240">
+      <span><b>Am'inette</b><small>Café · Restaurant</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#plat-du-jour">Plat du jour</a>
+      <a href="#maison">La maison</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+352621182685">Réserver</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Présentation">
+  <div class="hero-grid">
+    <div class="hero-ph">
+      <picture>
+        <source media="(max-width:760px)" srcset="img/bar-m.webp">
+        <img src="img/bar.webp" alt="Le bar du Café Am'inette, avec ses suspensions colorées" width="1400" height="1050" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero-tx wrap-l">
+      <p class="eyebrow">Café-restaurant · Schifflange</p>
+      <h1>Spécialités françaises et <em>portugaises</em></h1>
+      <p class="lead">Une ambiance rustique et chaleureuse, un plat du jour à 15&nbsp;€ au déjeuner, deux terrasses et un coin bar pour vos boissons et cocktails.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="tel:+352621182685"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Réserver une table</a>
+        <a class="btn btn-line" href="#plat-du-jour">Voir le plat du jour</a>
+      </div>
+      <p class="motto">«&nbsp;Onde se está bem&nbsp;»<span>Là où l'on se sent bien</span></p>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>15&nbsp;€</b><span>Plat du jour au déjeuner, avec soupe ou dessert</span></li>
+    <li><b>18&nbsp;€</b><span>Plat du jour au dîner, mar., jeu., ven. et sam.</span></li>
+    <li><b>6h00–1h00</b><span>Bar et snack-bar, sans interruption</span></li>
+    <li><b>2 terrasses</b><span>À l'avant et à l'arrière du restaurant</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="plat-du-jour">
+  <div class="wrap">
+    <p class="kicker rv">Plat du jour</p>
+    <h2 class="rv">Cuisine portugaise et française, midi et soir</h2>
+    <p class="intro rv">Savourez une cuisine portugaise et française. Pour les plats spéciaux, les tarifs sont indiqués sur notre carte du mois.</p>
+    <div class="menu-grid">
+      <div class="offers">
+        <article class="offer rv">
+          <h3>Déjeuner</h3><span class="price">15&nbsp;€</span>
+          <span class="when">12h00 – 14h00, les jours d'ouverture</span>
+          <p>Plat du jour, avec soupe ou dessert.</p>
+        </article>
+        <article class="offer rv">
+          <h3>Dîner</h3><span class="price">18&nbsp;€</span>
+          <span class="when">18h00 – 21h00, mardi, jeudi, vendredi et samedi</span>
+          <p>Plat du jour du soir.</p>
+        </article>
+        <p class="note rv"><b>Déjeuner du dimanche :</b> réservation au plus tard la veille, au +352 621 182 685.</p>
+      </div>
+      <figure class="menu-ph rv">
+        <img src="img/rissois-m.webp" srcset="img/rissois-m.webp 541w, img/rissois.webp 901w" sizes="(min-width:900px) 460px, 100vw" alt="Vitrine du comptoir du Café Am'inette" width="901" height="1200" loading="lazy">
+        <figcaption>Au comptoir du Café Am'inette.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="maison">
+  <div class="wrap about">
+    <div class="about-tx">
+      <p class="kicker rv">La maison</p>
+      <h2 class="rv">On se donne rendez-vous chez Am'inette</h2>
+      <p class="rv">Chez Am'inette, on se donne rendez-vous dans une <strong>ambiance rustique et chaleureuse</strong>. Le café-restaurant dispose aussi d'un coin bar pour vos boissons et cocktails.</p>
+      <ul class="points rv">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Deux terrasses, à l'arrière et à l'avant du restaurant.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Une salle à réserver pour vos événements.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Bar et snack-bar ouverts de 6h00 à 1h00 sans interruption.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Au 30 avenue de la Libération, à Schifflange, depuis 2018.</span></li>
+      </ul>
+    </div>
+    <div class="gal rv">
+      <figure class="wide"><img src="img/bar-m.webp" srcset="img/bar-m.webp 720w, img/bar.webp 1400w" sizes="(min-width:900px) 540px, 100vw" alt="Le bar et ses suspensions colorées" width="1400" height="1050" loading="lazy"><figcaption>Le bar</figcaption></figure>
+      <figure><img src="img/sala-m.webp" srcset="img/sala-m.webp 533w, img/sala.webp 889w" sizes="(min-width:900px) 270px, 50vw" alt="La salle du restaurant, tables dressées" width="889" height="1200" loading="lazy"><figcaption>La salle</figcaption></figure>
+      <figure><img src="img/balcao-m.webp" srcset="img/balcao-m.webp 546w, img/balcao.webp 910w" sizes="(min-width:900px) 270px, 50vw" alt="Le comptoir et la carte des cocktails" width="910" height="1200" loading="lazy"><figcaption>Le comptoir</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="horaires">
+  <div class="wrap">
+    <p class="kicker rv">Horaires</p>
+    <h2 class="rv">Quand nous trouver</h2>
+    <div class="hours">
+      <div class="hcard rv">
+        <h3>Bar et snack-bar</h3>
+        <dl><dt>Les jours d'ouverture</dt><dd>06h00 – 01h00, sans interruption</dd></dl>
+      </div>
+      <div class="hcard rv">
+        <h3>Cuisine</h3>
+        <dl><dt>Déjeuner</dt><dd>12h00 – 14h00</dd><dt>Dîner</dt><dd>18h00 – 21h00, mardi, jeudi, vendredi et samedi</dd></dl>
+      </div>
+      <div class="hcard rv">
+        <h3>À savoir</h3>
+        <dl><dt>Cuisine fermée</dt><dd>Lundi soir et dimanche soir</dd><dt>Dimanche midi</dt><dd>Réservation au plus tard la veille</dd></dl>
+      </div>
+    </div>
+    <p class="closed rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Fermé le mercredi</p>
+  </div>
+</section>
+
+<section class="sec dark" id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker rv">Contact</p>
+      <h2 class="rv">Réservez une table ou notre salle</h2>
+      <p class="intro rv">Contactez-nous pour réserver une table ou notre salle pour un événement.</p>
+      <div class="chs">
+        <a class="ch rv" href="tel:+352621182685"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Propriétaire · Réservations</small><b>+352 621 182 685</b></span></a>
+        <a class="ch rv" href="tel:+35226378901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg><span><small>Restaurant</small><b>+352 26 37 89 01</b></span></a>
+        <a class="ch rv" href="mailto:cafeamminette@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>E-mail</small><b>cafeamminette@gmail.com</b></span></a>
+        <a class="ch rv" href="https://www.google.com/maps/search/?api=1&amp;query=30+Avenue+de+la+Lib%C3%A9ration+3850+Schifflange" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Adresse · Itinéraire</small><b>30 Avenue de la Libération, L-3850 Schifflange</b></span></a>
+      </div>
+    </div>
+    <form class="qf rv" id="qf" novalidate>
+      <h3>Demande de réservation</h3>
+      <div class="row">
+        <label>Nom<input name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label>Date<input name="date" type="date"></label>
+        <label>Personnes<select name="pers"><option>1–2</option><option>3–4</option><option>5–8</option><option>Plus de 8 / salle</option></select></label>
+      </div>
+      <label>Message<textarea name="msg" rows="4" placeholder="Déjeuner, dîner, événement…"></textarea></label>
+      <button class="btn btn-gold" type="submit">Envoyer la demande</button>
+      <p class="small">Le message s'ouvre dans votre application e-mail. Pour le dimanche midi, réservez au plus tard la veille.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="brand"><img src="img/logo.webp" alt="" width="240" height="240"><span><b>Café Restaurant Am'inette</b><small>Onde se está bem</small></span></span>
+      <span>30 Avenue de la Libération · L-3850 Schifflange · <a href="tel:+35226378901">+352 26 37 89 01</a></span>
+    </div>
+    <p class="legal">RCS Luxembourg B224259 · TVA LU30262424</p>
+    <p class="demo">Prévia preparada por Eduardo Nogueira, com os textos e as fotos do site atual do Café Restaurant Am'inette. Não é o site oficial.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contact rapide">
+  <a href="tel:+35226378901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="mailto:cafeamminette@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</a>
+  <a class="go" href="tel:+352621182685"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Réserver</a>
+</nav>
+
+<script>
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+document.getElementById('qf').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target;
+  const corpo=`Nom : ${f.nom.value}\nTéléphone : ${f.tel.value}\nDate : ${f.date.value}\nPersonnes : ${f.pers.value}\n\n${f.msg.value}`;
+  location.href='mailto:cafeamminette@gmail.com?subject='+encodeURIComponent('Réservation - '+f.nom.value)+'&body='+encodeURIComponent(corpo);
+});
+</script>
+</body>
+</html>
