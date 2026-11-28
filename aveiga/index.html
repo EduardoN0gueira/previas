@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A.Veiga Casamentos Mágicos · Animação de casamentos e eventos em Santa Maria da Feira</title>
+<meta name="description" content="Música, animação, extras e aluguer de viaturas clássicas para casamentos e eventos. A.Veiga Casamentos Mágicos, Vergada, Santa Maria da Feira. Mais de 25 anos de experiência.">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:761px)">
+<style>
+:root{
+  --ink:#0d0c0a; --ink-2:#17150f; --ink-3:#221f17;
+  --gold:#c9a45c; --gold-d:#a8853f; --gold-xl:#f4ead3;
+  --cream:#faf7f0; --text:#221f19; --muted:#6a6355; --muted-d:#b9b1a0; --line:#e7e0d0;
+  --r:14px;
+  --head:"Cormorant Garamond",Georgia,serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:16.5px;line-height:1.65;color:var(--text);background:var(--cream);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.005em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.ribbon{background:#000;color:#bdb4a2;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35;border-bottom:1px solid #2a261d}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s ease,transform .2s ease,color .2s ease;font-family:var(--body);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-gold{background:var(--gold);color:#16130c}
+.btn-gold:hover{background:#d8b56e}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(13,12,10,.96);backdrop-filter:blur(8px);border-bottom:1px solid #2a261d}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:74px}
+.brand{flex:0 1 auto;min-width:0}
+.brand img{width:132px}
+.nav{display:none;gap:28px;font-weight:500;font-size:14.5px;color:#e6dfcf}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--gold)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--gold)}
+.top .btn{min-height:42px;padding:0 18px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:380px){.brand img{width:112px}.top .btn{padding:0 14px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--ink);isolation:isolate;overflow:hidden;min-height:min(88svh,740px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:62% 40%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,7,5,.2) 0%,rgba(8,7,5,.55) 45%,rgba(8,7,5,.94) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(8,7,5,.92) 0%,rgba(8,7,5,.7) 42%,rgba(8,7,5,.08) 78%)}}
+.hero .wrap{padding:120px 0 calc(100px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:96px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-xl)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--gold);flex:none}
+.hero h1{font-size:clamp(40px,7vw,76px);margin:16px 0 18px;max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .lead{font-size:clamp(16px,2vw,18.5px);max-width:540px;color:#e9e3d6}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:430px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--ink-2);color:#fff;border-top:1px solid #2a261d}
+.facts ul{list-style:none;margin:0;padding:24px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(22px,3.4vw,30px);line-height:1.1;color:var(--gold)}
+.facts span{font-size:14px;color:var(--muted-d)}
+
+section{scroll-margin-top:78px}
+.sec{padding:clamp(64px,9vw,110px) 0}
+.kicker{font-weight:700;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d)}
+.sec h2{font-size:clamp(32px,5vw,52px);margin-top:10px;color:var(--ink)}
+.intro{max-width:620px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:40px}
+.alt{background:#fff}
+
+/* serviços */
+.svc-grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.svc img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.svc .tx{padding:20px 22px 24px}
+.svc h3{font-size:28px;color:var(--ink)}
+.svc p{color:var(--muted);font-size:15px;margin-top:6px}
+.tags{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+.tags li{background:var(--gold-xl);color:#4d3f1f;border-radius:999px;padding:4px 11px;font-size:13.5px}
+
+/* frota */
+.dark{background:var(--ink);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--gold)}
+.dark .intro{color:var(--muted-d)}
+.cars{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:860px){.cars{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+.car{margin:0;position:relative;border-radius:12px;overflow:hidden;background:var(--ink-3);min-width:0}
+.car img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.car figcaption{padding:10px 12px 12px;font-size:14.5px;font-weight:600;color:#efe8d8}
+.car figcaption small{display:block;font-weight:400;color:var(--muted-d);font-size:12.5px}
+.more{margin-top:26px;color:var(--muted-d);font-size:15px;max-width:760px}
+
+/* momentos */
+.mom{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.mom img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+@media (min-width:860px){.mom{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.mom img:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+
+/* prémios */
+.awards{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.awards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.aw{border:1px solid var(--line);background:#fff;border-radius:var(--r);padding:22px 24px;min-width:0}
+.aw b{display:block;font-family:var(--head);font-size:26px;line-height:1.15;color:var(--ink)}
+.aw span{color:var(--muted);font-size:15px}
+.about{display:grid;gap:36px;align-items:center;grid-template-columns:minmax(0,1fr);margin-bottom:46px}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.about img{border-radius:var(--r);width:100%;aspect-ratio:3/2;object-fit:cover}
+.about p+p{margin-top:14px}
+.about p{color:var(--muted)}
+.quote{font-family:var(--head);font-style:italic;font-size:clamp(24px,3vw,30px);color:var(--ink);line-height:1.25;margin-top:18px}
+
+/* contacto */
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--gold)}
+.ch svg{width:24px;height:24px;color:var(--gold);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--text);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:5px solid var(--gold)}
+.qf h3{font-size:30px;color:var(--ink)}
+.qf label{display:grid;gap:6px;font-size:14.5px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d9d1bf;border-radius:9px;background:#fcfaf5;color:var(--text);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--gold-d);outline:none;box-shadow:0 0 0 3px rgba(201,164,92,.25)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:13.5px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#000;color:#b9b1a0;padding:40px 0 120px;font-size:14.5px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:120px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #2a261d;font-size:13px;color:#8d8576}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,12,10,.97);border-top:1px solid #2a261d}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;color:#f1ead9;border:1.5px solid #3a3426;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--gold);border-color:var(--gold);color:#16130c}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:13px;gap:4px}.mbar svg{width:16px;height:16px}}
+@media (max-width:330px){.mbar svg{display:none}}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para A.Veiga Casamentos Mágicos</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="A.Veiga Casamentos Mágicos, início"><img src="img/logo.webp" alt="A.Veiga Casamentos Mágicos" width="290" height="150"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#viaturas">Viaturas</a>
+      <a href="#momentos">Momentos</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351912928185">+351 912 928 185</a>
+    <a class="btn btn-gold" href="#contacto">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="Noivos a beijar-se entre cascatas de faíscas" width="1600" height="1084" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Animação de casamentos e eventos</p>
+    <h1>Tudo para um dia <em>mágico</em></h1>
+    <p class="lead">Música, animação, extras e viaturas clássicas contratados de uma só vez, com uma equipa que se dedica a casamentos há mais de 25 anos.</p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="#contacto">Pedir orçamento</a>
+      <a class="btn btn-line" href="tel:+351912928185"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar agora</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>+25 anos</b><span>dedicados à animação de casamentos</span></li>
+    <li><b>+1200</b><span>opiniões no Casamentos.pt</span></li>
+    <li><b>Wedding Awards</b><span>Casamentos.pt, de 2021 a 2025</span></li>
+    <li><b>Tudo num só</b><span>música, animação, extras e viaturas</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços</p>
+      <h2>Um só contacto para a festa inteira</h2>
+      <p class="intro">Os noivos contratam de uma só vez vários elementos indispensáveis ao casamento, da cerimónia ao fim da noite.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <img src="img/pista.webp" alt="Convidados a dançar de braços no ar" width="900" height="610" loading="lazy">
+        <div class="tx">
+          <h3>Música</h3>
+          <p>Para a cerimónia, o copo d'água e a festa.</p>
+          <ul class="tags"><li>Cantores</li><li>DJs / Bailarico</li><li>Coreografias</li><li>Violinistas</li><li>Saxofonistas</li><li>Coro Igreja / Civil</li><li>Jogos animados</li><li>SunSet</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <img src="img/baloes.webp" alt="Noivos e convidados numa largada de balões cor-de-rosa e brancos" width="900" height="610" loading="lazy">
+        <div class="tx">
+          <h3>Animação</h3>
+          <p>Momentos-surpresa para adultos e crianças.</p>
+          <ul class="tags"><li>Stand up comedy</li><li>Animação infantil</li><li>Intrusos</li><li>Mágicos</li><li>Largada de balões</li><li>Balões com LEDs</li><li>Insufláveis</li><li>Mascotes</li><li>Danças de salão</li><li>Caricaturistas</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <img src="img/bolo.webp" alt="Noivos junto ao bolo, com um coração de luzes ao fundo" width="900" height="600" loading="lazy">
+        <div class="tx">
+          <h3>Extras</h3>
+          <p>Os detalhes que ficam nas fotografias.</p>
+          <ul class="tags"><li>PhotoBooth</li><li>PhotoBooth espelho</li><li>Video Booth 360º</li><li>Foto Phone Print</li><li>Telefone AudioBook</li><li>Sparkles</li><li>Cascatas e repuxos de fogo</li><li>Pirotecnia</li><li>Árvores em tela</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="viaturas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Aluguer de viaturas</p>
+      <h2>Chegar como nos filmes</h2>
+      <p class="intro">Clássicos, limousines e carrinhas pão de forma para todo o tipo de eventos.</p>
+    </div>
+    <div class="cars">
+      <figure class="car"><img src="img/bentley.webp" alt="Noivos junto a um Bentley de 1962" width="720" height="417" loading="lazy"><figcaption>Bentley 1962</figcaption></figure>
+      <figure class="car"><img src="img/mustang.webp" alt="Noiva sentada num Ford Mustang descapotável vermelho" width="720" height="384" loading="lazy"><figcaption>Ford Mustang</figcaption></figure>
+      <figure class="car"><img src="img/paoforma.webp" alt="Noivos junto a uma carrinha pão de forma vermelha e branca" width="720" height="390" loading="lazy"><figcaption>Pão de Forma Red</figcaption></figure>
+      <figure class="car"><img src="img/charrete.webp" alt="Charrete branca puxada por dois cavalos pretos" width="720" height="385" loading="lazy"><figcaption>Charrete<small>ver distância</small></figcaption></figure>
+      <figure class="car"><img src="img/limousine.webp" alt="Limousine branca" width="720" height="385" loading="lazy"><figcaption>Limousine Clássica</figcaption></figure>
+      <figure class="car"><img src="img/carocha.webp" alt="Noivos a sair de um Carocha azul" width="720" height="506" loading="lazy"><figcaption>Carocha do Amor</figcaption></figure>
+    </div>
+    <p class="more">Também: Rolls Royce Silver, Jaguar Branco, Bentley Prata, Chevrolet Phaeton, Citroën arrastadeira, Hudson, Dodge 1947, Opel Olímpio, Porsche Boxster, sidecar, mais três carrinhas pão de forma e transfer em autocarro (sob consulta de km).</p>
+  </div>
+</section>
+
+<section class="sec" id="momentos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Momentos</p>
+      <h2>Um lugar, um dia, uma paixão</h2>
+    </div>
+    <div class="mom">
+      <img src="img/baloes.webp" alt="Largada de balões à saída da igreja" width="900" height="610" loading="lazy">
+      <img src="img/luzes.webp" alt="Espetáculo noturno com tecido de LEDs e fogo" width="800" height="422" loading="lazy">
+      <img src="img/mesa.webp" alt="Animador com um boneco de peluche diante da mesa dos noivos" width="800" height="422" loading="lazy">
+      <img src="img/pista.webp" alt="Pista de dança cheia" width="900" height="610" loading="lazy">
+      <img src="img/bolo.webp" alt="Corte do bolo com coração de luzes" width="900" height="600" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="sobre">
+  <div class="wrap">
+    <div class="about">
+      <img src="img/mustang.webp" alt="Noiva no Ford Mustang vermelho" width="720" height="384" loading="lazy">
+      <div>
+        <p class="kicker">Sobre nós</p>
+        <h2>Uma equipa dinâmica e qualificada</h2>
+        <p style="margin-top:16px">Dedicados à animação de eventos, com mais de 25 anos de experiência na área de casamentos, oferecemos aos noivos a solução ideal para contratar de uma só vez vários elementos indispensáveis ao casamento.</p>
+        <p>Realizamos todo o tipo de eventos, porque cada festa deve ser única.</p>
+        <p class="quote">Sonhe… O resto é connosco!</p>
+      </div>
+    </div>
+    <div class="awards">
+      <div class="aw"><b>Recomendado pelo Casamentos.pt</b><span>Mais de 1200 opiniões de noivos</span></div>
+      <div class="aw"><b>Wedding Awards</b><span>Casamentos.pt: 2021, 2022, 2023, 2024 e 2025</span></div>
+      <div class="aw"><b>ExpoNoivos</b><span>Prémio Excelência 2025 · Menção Honrosa 2023</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Pedir orçamento</p>
+      <h2>Conte-nos como imagina o seu dia</h2>
+      <p class="intro">Diga a data, o local e o que procura. Respondemos com uma proposta à medida.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351912928185"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel</small><b>+351 912 928 185</b></span></a>
+        <a class="ch" href="https://wa.me/351912928185" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span><small>WhatsApp</small><b>Enviar mensagem</b></span></a>
+        <a class="ch" href="mailto:a.veiga@casamentosmagicos.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>a.veiga@casamentosmagicos.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Central%20da%20Vergada%2C%204535%20Santa%20Maria%20da%20Feira" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Morada</small><b>Rua Central da Vergada, 4535 Vergada, Santa Maria da Feira</b></span></a>
+      </div>
+    </div>
+    <form class="qf" action="mailto:a.veiga@casamentosmagicos.com" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Data do evento<input name="data" type="date"></label>
+        <label>Tipo de evento
+          <select name="evento"><option>Casamento</option><option>Batizado</option><option>Aniversário</option><option>Evento de empresa</option><option>Outro</option></select>
+        </label>
+      </div>
+      <label>Local / quinta<input name="local"></label>
+      <label>O que procura<textarea name="mensagem" rows="3" placeholder="Música, animação, viatura, photobooth..."></textarea></label>
+      <button class="btn btn-gold" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="A.Veiga Casamentos Mágicos" width="290" height="150" loading="lazy">
+      <p><a href="tel:+351912928185">+351 912 928 185</a> · <a href="mailto:a.veiga@casamentosmagicos.com">a.veiga@casamentosmagicos.com</a></p>
+      <p><a href="https://www.facebook.com/pages/AVeiga-Casamentos-M%C3%A1gicos/170744242978912" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/a.veigacasamentosmagicos/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/channel/UC2XEpzZnTpeX4ONTyP6aqsA" target="_blank" rel="noopener">YouTube</a> · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da A.Veiga Casamentos Mágicos. Fotos e textos do site casamentosmagicos.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351912928185"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351912928185" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="go" href="#contacto">Orçamento</a>
+</nav>
+</body>
+</html>

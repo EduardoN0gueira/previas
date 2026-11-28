@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aqui n'al-deia · Turismo rural em São João dos Caldeireiros, Mértola</title>
+<meta name="description" content="Turismo rural familiar a 12 km de Mértola, junto ao Guadiana: seis quartos duplos com WC privado, pequeno-almoço, piscina de água salgada e jardim. Estadia mínima de 2 noites.">
+<meta name="theme-color" content="#1f4f9a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:761px)">
+<style>
+:root{
+  --blue:#1f4f9a; --blue-d:#163b75; --blue-xl:#e9f0fb;
+  --ochre:#d99a2b; --ochre-d:#b97f17; --ochre-xl:#fbf1dc;
+  --lime:#f8f6f1; --white:#fff; --ink:#1c2430; --muted:#5b6472; --line:#e5e1d8;
+  --r:16px;
+  --head:"Fraunces",Georgia,serif;
+  --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--lime);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+
+.ribbon{background:var(--blue-d);color:#d6e1f3;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:700}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15.5px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s ease,transform .2s ease,color .2s ease;font-family:var(--body);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-ochre{background:var(--ochre);color:#1f1606}
+.btn-ochre:hover{background:var(--ochre-d)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--blue)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand span.logo{width:52px;height:52px;border-radius:12px;background:var(--blue);display:grid;place-items:center;flex:none}
+.brand span.logo img{width:42px}
+.brand b{font-family:var(--head);font-size:21px;color:var(--blue);white-space:nowrap}
+.brand small{display:block;font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--blue)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1000px){.nav{display:flex}}
+@media (max-width:400px){.brand small{display:none}.brand b{font-size:18px}.brand span.logo{width:44px;height:44px}.brand span.logo img{width:36px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--blue);isolation:isolate;overflow:hidden;min-height:min(88svh,720px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,26,52,.1) 0%,rgba(12,26,52,.45) 45%,rgba(12,26,52,.9) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(12,26,52,.88) 0%,rgba(12,26,52,.62) 42%,rgba(12,26,52,.05) 78%)}}
+.hero .wrap{padding:120px 0 calc(100px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f7e7c3}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--ochre);flex:none}
+.hero h1{font-size:clamp(38px,6.6vw,68px);margin:16px 0;max-width:14ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#e8eef8}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:430px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--blue);color:#fff}
+.facts ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;display:flex;gap:12px;align-items:flex-start}
+.facts img{width:44px;height:44px;flex:none;border-radius:50%;background:#fff}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(18px,3vw,23px);line-height:1.2}
+.facts span{font-size:14.5px;color:#cfdcf1}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,110px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ochre-d)}
+.sec h2{font-size:clamp(30px,4.8vw,48px);margin-top:10px;color:var(--blue-d)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.casa{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+.casa-ph{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.casa-ph img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.casa-ph img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.casa p+p{margin-top:14px}
+.casa p{color:var(--muted)}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:11px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--blue);margin-top:3px}
+
+.rooms{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.room{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-width:0}
+.alt .room{background:var(--lime)}
+.room img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.room .tx{padding:16px 18px 20px}
+.room h3{font-size:20px;color:var(--blue-d)}
+.room p{font-size:15px;color:var(--muted);margin-top:4px}
+.names{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.names span{background:var(--blue-xl);color:var(--blue-d);border-radius:999px;padding:6px 13px;font-size:14.5px}
+
+.price{margin-top:30px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.price{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.pcard{background:var(--ochre-xl);border-radius:var(--r);padding:22px 24px;min-width:0}
+.pcard h3{font-size:19px;color:var(--blue-d)}
+.pcard p{color:#4a4433;font-size:15px;margin-top:4px}
+.pcard table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.pcard td{padding:7px 0;border-top:1px solid rgba(0,0,0,.08)}
+.pcard td:last-child{text-align:right;font-weight:700;color:var(--blue-d);white-space:nowrap}
+.note{margin-top:14px;font-size:14px;color:var(--muted)}
+
+.acts{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.acts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1060px){.acts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.act{position:relative;border-radius:var(--r);overflow:hidden;background:var(--blue-d);color:#fff;min-width:0;min-height:300px;display:flex;align-items:flex-end;isolation:isolate}
+.act img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.act::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,22,44,0) 30%,rgba(10,22,44,.88) 100%)}
+.act .tx{padding:18px 20px}
+.act h3{font-size:21px}
+.act p{font-size:14.5px;color:#dbe5f4;margin-top:4px}
+
+.info{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:28px}
+@media (min-width:760px){.info{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.card h3{font-size:19px;color:var(--blue-d)}
+.card p,.card li{color:var(--muted);font-size:15.5px}
+.card p{margin-top:8px}
+.card ul{margin:10px 0 0;padding-left:18px}
+
+.dark{background:var(--blue-d);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#f2c56e}
+.dark .intro{color:#cfdcf1}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--ochre)}
+.ch svg{width:24px;height:24px;color:#f2c56e;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#bcd0ee}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--ochre)}
+.qf h3{font-size:26px;color:var(--blue-d)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d6d2c6;border-radius:9px;background:#fbfaf7;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(31,79,154,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#10284f;color:#bcd0ee;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #23406f;font-size:13px;color:#93a8cb}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;color:var(--blue-d);border:1.5px solid #d6d2c6;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--ochre);border-color:var(--ochre);color:#1f1606}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:13px;gap:4px}.mbar svg{width:16px;height:16px}}
+@media (max-width:330px){.mbar svg{display:none}}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para Aqui n'al-deia</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Aqui n'al-deia, início"><span class="logo"><img src="img/logo.webp" alt="" width="178" height="130"></span><span><b>Aqui n'al-deia</b><small>Turismo rural · Mértola</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#casa">A casa</a>
+      <a href="#quartos">Quartos e preços</a>
+      <a href="#atividades">Atividades</a>
+      <a href="#informacoes">Informações</a>
+      <a href="#reservar">Contactos</a>
+    </nav>
+    <a class="btn btn-ochre" href="#reservar">Pedir reserva</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="Casa branca com barra azul e porta azul, num pátio com flores" width="1600" height="1200" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">São João dos Caldeireiros · Mértola</p>
+    <h1>Venha com vagar para desfrutar</h1>
+    <p class="lead">Turismo rural familiar a 12 km de Mértola, na margem direita do Guadiana: seis quartos, pequeno-almoço, piscina de água salgada e o espírito da aldeia vivido na primeira pessoa.</p>
+    <div class="ctas">
+      <a class="btn btn-ochre" href="#reservar">Pedir reserva</a>
+      <a class="btn btn-line" href="#quartos">Ver quartos e preços</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><span><b>6 quartos duplos</b><span>Todos com WC privado e Wi-Fi</span></span></li>
+    <li><span><b>Piscina de água salgada</b><span>Jardim e pequena horta</span></span></li>
+    <li><span><b>45 min do Algarve</b><span>Azenhas do Guadiana e Mina de S. Domingos perto</span></span></li>
+    <li><img src="img/clean-safe.webp" alt="" width="120" height="120"><span><b>Clean &amp; Safe</b><span>Selo do Turismo de Portugal</span></span></li>
+  </ul>
+</div>
+
+<section class="sec" id="casa">
+  <div class="wrap casa">
+    <div class="casa-ph">
+      <img src="img/piscina.webp" alt="Piscina com espreguiçadeiras e a casa ao fundo" width="900" height="675" loading="lazy">
+      <img src="img/jardim.webp" alt="Caminho de pedra entre canteiros floridos" width="800" height="600" loading="lazy">
+      <img src="img/sala.webp" alt="Sala com teto de canas e armário antigo" width="800" height="600" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">A casa</p>
+      <h2>A s(o)ul experience</h2>
+      <p style="margin-top:16px">Uma unidade de turismo rural que se destaca pela sua natural inserção na aldeia, através dos seus saberes e fazeres, e que homenageia o património que a rodeia. Quem nos visita envolve-se diretamente e fica com o "espírito" da aldeia.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Alojamento com pequeno-almoço</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ar condicionado em todas as divisões e Wi-Fi grátis, também na piscina</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Um quarto preparado para hóspedes com mobilidade reduzida</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Adequado a crianças · estacionamento livre e grátis</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="quartos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Quartos e preços</p>
+      <h2>Seis quartos, seis histórias da aldeia</h2>
+      <p class="intro">Todos com WC privado, Wi-Fi, máquina de café Delta, jarro elétrico, chá, águas e biscoitos. Dois têm cama extra fixa em mezanine.</p>
+    </div>
+    <div class="rooms">
+      <article class="room"><img src="img/quarto1.webp" alt="Quarto do Cante, com cama de ferro branca" width="700" height="525" loading="lazy"><div class="tx"><h3>Quarto 1 · Quarto do Cante</h3><p>Cama de casal e cama extra fixa · 12,23 m²</p></div></article>
+      <article class="room"><img src="img/quarto3.webp" alt="Quarto Jardins Selvagens" width="700" height="525" loading="lazy"><div class="tx"><h3>Quarto 3 · Jardins Selvagens</h3><p>Cama de casal · 11,47 m²</p></div></article>
+      <article class="room"><img src="img/quarto6.webp" alt="Quarto Chocalhos e rebanhos" width="700" height="525" loading="lazy"><div class="tx"><h3>Quarto 6 · Chocalhos e rebanhos</h3><p>Cama de casal · 12,08 m²</p></div></article>
+    </div>
+    <div class="names">
+      <span>Quarto 2 · Lenda da Moura Encantada</span><span>Quarto 4 · O céu escuro da minha aldeia</span><span>Quarto 5 · Fauna ao redor (twin, mobilidade reduzida, berço)</span>
+    </div>
+    <div class="price">
+      <div class="pcard">
+        <h3>Quartos 3, 4, 5 e 6</h3><p>Cama de casal · por quarto, por noite</p>
+        <table><tr><td>Janeiro a maio · outubro a dezembro</td><td>85 €</td></tr><tr><td>Junho e setembro</td><td>90 €</td></tr><tr><td>Julho e agosto</td><td>100 €</td></tr></table>
+      </div>
+      <div class="pcard">
+        <h3>Quartos 1 e 2</h3><p>Cama de casal e cama extra fixa · por quarto, por noite</p>
+        <table><tr><td>Janeiro a maio · outubro a dezembro</td><td>125 €</td></tr><tr><td>Junho e setembro</td><td>130 €</td></tr><tr><td>Julho e agosto</td><td>140 €</td></tr></table>
+      </div>
+    </div>
+    <p class="note">Preços com IVA, válidos até 31 de dezembro de 2026. Estadia mínima de 2 noites. Cama extra 40 €; berço gratuito (quarto 5). Festival Islâmico: tarifa especial.</p>
+  </div>
+</section>
+
+<section class="sec" id="atividades">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">O que fazer</p>
+      <h2>Sinta o pulsar da natureza</h2>
+      <p class="intro">Caminhadas, passeios de bicicleta e a paisagem à mesa. Programas a dois ou em família, ao fim de semana ou nas férias.</p>
+    </div>
+    <div class="acts">
+      <div class="act"><img src="img/ceu.webp" alt="Via Láctea sobre um moinho" width="800" height="600" loading="lazy"><div class="tx"><h3>O céu da minha aldeia</h3><p>Céu escuro para ver a Via Láctea; a lua e os anéis de Saturno ao telescópio.</p></div></div>
+      <div class="act"><img src="img/esteva.webp" alt="Flor branca do campo com a aldeia ao fundo" width="700" height="525" loading="lazy"><div class="tx"><h3>Jardins selvagens</h3><p>Flora das serras e da ribeira, e a fauna que protegemos: águia imperial ibérica, abutre negro.</p></div></div>
+      <div class="act"><img src="img/aldeia.webp" alt="Igreja branca da aldeia sob céu azul" width="800" height="600" loading="lazy"><div class="tx"><h3>Aldeia do Cante</h3><p>Conhecer os grupos corais da aldeia e assistir ao ensaio.</p></div></div>
+      <div class="act"><img src="img/cantaros.webp" alt="Cântaros coloridos num muro caiado" width="700" height="525" loading="lazy"><div class="tx"><h3>Culinária e tradição</h3><p>Produtos locais e confeção regional; geocaching e observação de aves.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="informacoes">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0">
+      <p class="kicker">Antes de chegar</p>
+      <h2>Informações úteis</h2>
+    </div>
+    <div class="info">
+      <div class="card"><h3>Como chegar</h3><p>Rua Matias Celorico Palma, 2 CP33<br>7750-513 São João dos Caldeireiros, Mértola</p><p>37°36'46.9"N 7°47'22.6"W</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=37.613028%2C-7.789611" target="_blank" rel="noopener">Abrir no mapa</a></p></div>
+      <div class="card"><h3>Regras da casa</h3><ul><li>Estadia mínima de 2 noites</li><li>Não são permitidos animais</li><li>Adequado a crianças</li><li>Estacionamento livre e grátis</li></ul></div>
+      <div class="card"><h3>Acessibilidade</h3><p>O quarto 5, com duas camas individuais (pode ficar cama de casal), tem WC preparado para mobilidade reduzida. Cadeira de duche a pedido.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="reservar">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Reservas</p>
+      <h2>Diga-nos as datas</h2>
+      <p class="intro">Respondemos no prazo de 48 horas. Marcação sujeita às vagas disponíveis.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351931741110"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel</small><b>+351 931 741 110</b></span></a>
+        <a class="ch" href="https://wa.me/351931741110" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span><small>WhatsApp</small><b>Enviar mensagem</b></span></a>
+        <a class="ch" href="mailto:geral@aquinaldeia.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@aquinaldeia.pt</b></span></a>
+      </div>
+    </div>
+    <form class="qf" action="mailto:geral@aquinaldeia.pt" method="post" enctype="text/plain">
+      <h3>Pedido de reserva</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Entrada<input name="entrada" type="date"></label>
+        <label>Saída<input name="saida" type="date"></label>
+      </div>
+      <label>Quarto
+        <select name="quarto"><option>Quarto com cama de casal</option><option>Quarto twin (1 cama de casal ou 2 de solteiro)</option><option>Quarto com cama de casal + cama extra</option></select>
+      </label>
+      <label>Observações<textarea name="mensagem" rows="3" placeholder="N.º de quartos, crianças, berço..."></textarea></label>
+      <button class="btn btn-ochre" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <p><b style="color:#fff">Aqui n'al-deia</b> · Turismo Rural · Mértola</p>
+      <p><a href="tel:+351931741110">+351 931 741 110</a> · <a href="mailto:geral@aquinaldeia.pt">geral@aquinaldeia.pt</a></p>
+      <p><a href="https://www.facebook.com/aquinaldeia" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/aquinaldeia" target="_blank" rel="noopener">Instagram</a> · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial do Aqui n'al-deia. Fotos e textos do site aquinaldeia.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351931741110"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351931741110" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="go" href="#reservar">Reservar</a>
+</nav>
+</body>
+</html>
