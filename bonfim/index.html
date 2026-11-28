@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escola de Condução Bonfim · Setúbal, desde 1999</title>
+<meta name="description" content="Escola de Condução Bonfim, em Setúbal desde 1999: carta de ligeiros e motociclos, app para marcar aulas, revalidação na hora, aulas para encartados e programa de condução sem medo.">
+<meta name="theme-color" content="#2f3a33">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/fachada-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/fachada.webp" media="(min-width:761px)">
+<style>
+:root{
+  --green:#6fb02a; --green-d:#579020; --green-xl:#eef7e4;
+  --char:#25302a; --char-2:#323f37; --char-3:#18201b;
+  --ink:#1c241f; --muted:#5a645e; --muted-d:#c2ccc5;
+  --paper:#f6f8f4; --line:#e2e7df;
+  --r:16px;
+  --head:"Outfit",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
+.ribbon{background:var(--char-3);color:#cdd6cf;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--char)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{min-width:0;flex:0 1 auto}
+.brand img{width:110px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--green-d)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--char)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:96px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--char);isolation:isolate;overflow:hidden;min-height:min(82svh,680px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(24,32,27,.15) 0%,rgba(24,32,27,.6) 45%,rgba(24,32,27,.95) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(24,32,27,.94) 0%,rgba(24,32,27,.7) 42%,rgba(24,32,27,.08) 80%)}}
+.hero .wrap{padding:120px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#e3f2d2}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--green);flex:none}
+.hero h1{font-size:clamp(34px,6vw,60px);margin:16px 0;max-width:15ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#e5ece6}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--green)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(18px,3vw,24px);line-height:1.15;color:#fff}
+.facts span{font-size:14.5px;color:#f0f8e6}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-d)}
+.sec h2{font-size:clamp(28px,4.6vw,44px);margin-top:10px;color:var(--char)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.why{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.why{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.alt .card{background:var(--paper)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--green-xl);display:grid;place-items:center;color:var(--green-d);margin-bottom:12px}
+.card .ic svg{width:23px;height:23px}
+.card h3{font-size:20px;color:var(--char)}
+.card p{margin-top:8px;color:var(--muted);font-size:15.5px}
+
+.split{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.ph{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ph img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.ph img:first-child{grid-column:span 2;aspect-ratio:16/8}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--green-d);margin-top:2px}
+
+.svcs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.app{background:var(--char);color:#fff;border-radius:var(--r);padding:clamp(24px,4vw,40px);display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-items:center;margin-top:34px}
+@media (min-width:860px){.app{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.app h3{font-size:clamp(22px,3vw,28px)}
+.app p{color:#d5ddd7;margin-top:8px}
+.app ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.app li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 14px;font-size:15px}
+
+.dark{background:var(--char);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#a9dd73}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--green)}
+.ch svg{width:24px;height:24px;color:#a9dd73;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--green)}
+.qf h3{font-size:25px;color:var(--char)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d4dbd0;border-radius:10px;background:#fafcf8;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--green-d);outline:none;box-shadow:0 0 0 3px rgba(111,176,42,.22)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:var(--char-3);color:#c2ccc5;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;border-radius:10px;padding:6px 12px}
+.foot .logo img{width:96px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #2c372f;font-size:13px;color:#8e9a92}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;color:var(--char);border:1.5px solid #d4dbd0;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--green);border-color:var(--green);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Escola de Condução Bonfim</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Escola de Condução Bonfim, início"><img src="img/logo.webp" alt="Escola Bonfim" width="129" height="70"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#escola">A escola</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#app">App de aulas</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351265539966">265 539 966</a>
+    <a class="btn btn-green" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/fachada-m.webp">
+    <img src="img/fachada.webp" alt="Fachada da Escola de Condução Bonfim, em Setúbal" width="1600" height="666" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Escola de condução · Setúbal</p>
+    <h1>Criamos condutores com sucesso desde 1999</h1>
+    <p class="lead">Carta de ligeiros e motociclos com e-learning, sala virtual e simuladores. Marque e desmarque as suas aulas na nossa app, de segunda a sábado, das 9h às 21h.</p>
+    <div class="ctas">
+      <a class="btn btn-green" href="#contacto">Pedir inscrição</a>
+      <a class="btn btn-line" href="tel:+351265539966"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 265 539 966</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 1999</b><span>Uma escola de referência em Setúbal</span></li>
+    <li><b>Seg. a sáb.</b><span>Aulas das 9h às 21h</span></li>
+    <li><b>App própria</b><span>Para marcar e desmarcar aulas</span></li>
+    <li><b>Revalidação na hora</b><span>Na plataforma credenciada pelo IMT</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="escola">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">O que nos diferencia</p>
+      <h2>Mais do que um lugar onde se aprende a conduzir</h2>
+      <p class="intro">Preparamos os alunos para tirarem a carta e para serem condutores defensivos. A Escola Bonfim apoia a missão “zero vítimas na estrada”, defendida pela ANIECA.</p>
+    </div>
+    <div class="why">
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><h3>Instrutores qualificados</h3><p>Profissionais experientes, sempre atualizados com o Código da Estrada.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6M8 11h6"/></svg></span><h3>Currículo abrangente</h3><p>Regras de trânsito, condução defensiva, assistência à condução e manutenção do veículo.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>Tecnologia</h3><p>Simuladores de ligeiros e motociclos, sala virtual, e-learning e avaliação contínua online.</p></div>
+      <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Flexibilidade</h3><p>Ensino adaptado a cada aluno, com horários de segunda a sábado, das 9h às 21h.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap split">
+    <div class="ph">
+      <img src="img/sala-m.webp" alt="Sala de aulas teóricas da escola" width="800" height="451" loading="lazy">
+      <img src="img/rececao-m.webp" alt="Receção da Escola Bonfim" width="800" height="346" loading="lazy">
+      <img src="img/motos-m.webp" alt="Motas de instrução à porta da escola" width="800" height="519" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">A escola</p>
+      <h2>Transparência e competência, há mais de 25 anos</h2>
+      <p class="intro">Desde 1999 que a Escola de Condução Bonfim ganha a confiança dos alunos de Setúbal. Na Av. Independência das Colónias tem salas de teoria, receção e motas e carros de instrução à porta.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Carta de ligeiros e de motociclos</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ensino à distância e sala virtual</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Simuladores de condução</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços</p>
+      <h2>Para quem vai tirar a carta e para quem já a tem</h2>
+    </div>
+    <div class="svcs">
+      <div class="card"><h3>Revalidação da carta</h3><p>Feita na hora, na plataforma credenciada pelo IMT. Traga atestado médico, documento de identificação e carta.</p></div>
+      <div class="card"><h3>Atestados médicos</h3><p>O atestado obrigatório para obter ou renovar a carta de condução.</p></div>
+      <div class="card"><h3>Condução sem medo</h3><p>Programa para quem deixou de conduzir por medo, com acompanhamento de uma psicóloga.</p></div>
+      <div class="card"><h3>Aulas para encartados</h3><p>Aulas práticas para recuperar a confiança ao volante, passo a passo.</p></div>
+      <div class="card"><h3>Carta caducada</h3><p>Deixou passar o prazo de revalidação? Preparamos a formação e damos o carro para o exame.</p></div>
+      <div class="card"><h3>Conversão para carta portuguesa</h3><p>Se precisa de exame para trocar a sua carta, preparamos a formação e o veículo.</p></div>
+    </div>
+
+    <div class="app" id="app">
+      <div>
+        <h3>Marque as suas aulas com um toque</h3>
+        <p>A escola desenvolveu uma aplicação para Android e iOS: os alunos marcam e desmarcam aulas quando lhes dá jeito.</p>
+      </div>
+      <ul>
+        <li>Marcação e desmarcação de aulas</li>
+        <li>Avisos de vagas disponíveis</li>
+        <li>Total autonomia para o aluno</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Inscrições</p>
+      <h2>Visite-nos ou fale connosco</h2>
+      <p class="intro">Diga o que procura e respondemos com os passos, os documentos e os horários.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351265539966"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>265 539 966</b></span></a>
+        <a class="ch" href="mailto:geral@escolabonfim.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@escolabonfim.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Escola%20de%20Condu%C3%A7%C3%A3o%20Bonfim%2C%20Av.%20Independ%C3%AAncia%20das%20Col%C3%B3nias%2030C%2C%20Set%C3%BAbal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Av. Independência das Colónias 30C, 2900-407 Setúbal</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de informação</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>O que procura
+        <select name="interesse">
+          <option>Carta de ligeiros</option>
+          <option>Carta de motociclos</option>
+          <option>Revalidação da carta</option>
+          <option>Atestado médico</option>
+          <option>Condução sem medo</option>
+          <option>Aulas para encartados</option>
+          <option>Carta caducada / conversão</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Horários que lhe dão jeito, dúvidas..."></textarea></label>
+      <button class="btn btn-green" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo.webp" alt="Escola Bonfim" width="129" height="70" loading="lazy"></span>
+      <p><a href="tel:+351265539966">265 539 966</a> · <a href="mailto:geral@escolabonfim.com">geral@escolabonfim.com</a></p>
+      <p><a href="https://www.instagram.com/escoladeconducaobonfim" target="_blank" rel="noopener">Instagram</a> · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Escola de Condução Bonfim. Fotos e textos do site escolabonfim.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351265539966"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@escolabonfim.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nInteresse: '+v('interesse')+'\n\n'+v('mensagem');
+  location.href='mailto:geral@escolabonfim.com?subject='+encodeURIComponent('Pedido de informação — '+v('interesse'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

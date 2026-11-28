@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Auto Formadora · Escola de condução em Viseu (Abraveses)</title>
+<meta name="description" content="Escola de condução Auto Formadora, em Abraveses, Viseu, desde 2001: motociclos (A1, A2, A), ligeiros (B) e ligeiros com reboque (BE). Revalidação, 2.ª via e substituição da carta.">
+<meta name="theme-color" content="#16245c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/frota-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/frota.webp" media="(min-width:761px)">
+<style>
+:root{
+  --navy:#16245c; --navy-2:#1e3178; --navy-3:#0f1a45;
+  --yel:#f5c400; --yel-d:#d9ab00; --yel-xl:#fff7d6;
+  --red:#b3261e;
+  --ink:#1a1d29; --muted:#565b6b; --muted-d:#c5cbe0;
+  --paper:#f5f6fa; --line:#e1e4ee;
+  --r:14px;
+  --head:"Archivo",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.1;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+
+.ribbon{background:var(--navy-3);color:#cdd3ea;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-yel{background:var(--yel);color:#1a1600}
+.btn-yel:hover{background:var(--yel-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+
+.top{position:sticky;top:0;z-index:40;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{min-width:0;flex:0 1 auto}
+.brand img{width:190px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:#e6e9f5}
+.nav a:hover{color:var(--yel)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:#fff}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:150px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--navy);isolation:isolate;overflow:hidden;min-height:min(84svh,700px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:60% 55%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,26,69,.1) 0%,rgba(15,26,69,.55) 45%,rgba(15,26,69,.94) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(15,26,69,.95) 0%,rgba(15,26,69,.72) 42%,rgba(15,26,69,.05) 78%)}}
+.hero .wrap{padding:120px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f3eccb}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--yel);flex:none}
+.hero h1{font-size:clamp(34px,6.2vw,62px);margin:16px 0;max-width:15ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#e3e7f5}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--yel)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(18px,3vw,24px);line-height:1.15;color:var(--navy-3)}
+.facts span{font-size:14.5px;color:#4a4220}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.sec h2{font-size:clamp(28px,4.6vw,44px);margin-top:10px;color:var(--navy)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.cats{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cat img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.cat .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:flex-start;background:var(--navy);color:#fff;font-family:var(--head);font-weight:800;font-size:15px;padding:4px 11px;border-radius:7px;letter-spacing:.02em}
+.cat h3{font-size:22px;color:var(--navy)}
+.cat p{color:var(--muted);font-size:15.5px}
+.cat ul{margin:0;padding-left:18px;color:var(--ink);font-size:15px}
+.cat li{margin:3px 0}
+.note{margin-top:18px;font-size:14.5px;color:var(--muted)}
+.docs{margin-top:28px;background:var(--yel-xl);border-radius:var(--r);padding:22px 24px}
+.docs h3{font-size:19px;color:var(--navy)}
+.docs ul{margin:12px 0 0;padding-left:20px;color:#3d3720;font-size:15.5px}
+
+.school{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.school{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.ph{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ph img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.ph img:first-child{grid-column:span 2;aspect-ratio:2/1}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--red);margin-top:2px}
+
+.svcs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.alt .card{background:var(--paper)}
+.card h3{font-size:20px;color:var(--navy)}
+.card p{margin-top:8px;color:var(--muted);font-size:15.5px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal img:first-child{grid-column:span 2}
+@media (min-width:760px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal img:first-child{grid-column:auto}}
+.gal img{border-radius:10px;width:100%;aspect-ratio:4/3;object-fit:cover}
+
+.dark{background:var(--navy);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--yel)}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--yel)}
+.ch svg{width:24px;height:24px;color:var(--yel);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.addr{margin-top:22px;color:var(--muted-d);font-size:15.5px}
+.addr a{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--yel)}
+.qf h3{font-size:25px;color:var(--navy)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d3d7e3;border-radius:9px;background:#fafbfd;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(22,36,92,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:var(--navy-3);color:#c5cbe0;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:170px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #26336a;font-size:13px;color:#8f98bd}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;color:var(--navy);border:1.5px solid #d3d7e3;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--yel);border-color:var(--yel);color:#1a1600}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Auto Formadora</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Auto Formadora, início"><img src="img/logo.webp" alt="Auto Formadora, escola de condução" width="300" height="96"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#categorias">Categorias</a>
+      <a href="#escola">A escola</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351232451427">232 451 427</a>
+    <a class="btn btn-yel" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/frota-m.webp">
+    <img src="img/frota.webp" alt="Dois carros de instrução da Auto Formadora estacionados" width="1200" height="900" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Escola de condução · Abraveses, Viseu</p>
+    <h1>Tire a carta em Viseu com quem ensina desde 2001</h1>
+    <p class="lead">Motociclos (A1, A2 e A), ligeiros (B) e ligeiros com reboque (BE). Sala de teoria com sistema multimédia e sala para treinar simulações de exame.</p>
+    <div class="ctas">
+      <a class="btn btn-yel" href="#contacto">Pedir inscrição</a>
+      <a class="btn btn-line" href="tel:+351232451427"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 232 451 427</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 2001</b><span>Alvará n.º 1001, no Bairro do Vale</span></li>
+    <li><b>8 veículos</b><span>Licenciados para o ensino, 3 deles motociclos</span></li>
+    <li><b>30 lugares</b><span>Na sala de teoria, com sistema multimédia</span></li>
+    <li><b>Categoria BE</b><span>Ligeiros com reboque, a partir dos 18 anos</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="categorias">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Ensino teórico e prático</p>
+      <h2>Escolha a sua categoria</h2>
+      <p class="intro">Pode inscrever-se até 6 meses antes de ter a idade mínima e começar já a preparação.</p>
+    </div>
+    <div class="cats">
+      <article class="cat">
+        <img src="img/moto-m.webp" alt="Motociclo de instrução da escola" width="760" height="511" loading="lazy">
+        <div class="tx">
+          <span class="tag">A1 · A2 · A</span>
+          <h3>Motociclos</h3>
+          <ul>
+            <li>A1 (até 125 cm³ e 11 kW): a partir dos 16 anos, com autorização dos pais</li>
+            <li>A2: a partir dos 18 anos</li>
+            <li>A: aos 24 anos, ou aos 20 com 2 anos de A2</li>
+          </ul>
+        </div>
+      </article>
+      <article class="cat">
+        <img src="img/ligeiro-m.webp" alt="Carro de instrução com a placa L de Viseu" width="720" height="669" loading="lazy">
+        <div class="tx">
+          <span class="tag">B</span>
+          <h3>Ligeiros</h3>
+          <p>Automóveis até 9 lugares e 3500 kg. Idade mínima: 18 anos.</p>
+          <p>Com a carta B pode ainda conduzir tratores agrícolas simples e, a partir dos 25 anos, motociclos até 125 cm³.</p>
+        </div>
+      </article>
+      <article class="cat">
+        <img src="img/reboque-m.webp" alt="Jipe da escola com reboque para a categoria BE" width="760" height="507" loading="lazy">
+        <div class="tx">
+          <span class="tag">BE</span>
+          <h3>Ligeiros com reboque</h3>
+          <p>Conjuntos de um carro da categoria B com reboque até 3500 kg. Idade mínima: 18 anos.</p>
+          <p>As aulas são dadas com o jipe e o reboque da própria escola.</p>
+        </div>
+      </article>
+    </div>
+    <div class="docs">
+      <h3>O que precisa para se inscrever na categoria B</h3>
+      <ul>
+        <li>Cartão de Cidadão (ou outro documento de identificação) e Número de Identificação Fiscal</li>
+        <li>Atestado médico (Mod. 922 INCM)</li>
+        <li>Uma fotografia atual, tipo passe, a cores e com fundo liso</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="escola">
+  <div class="wrap school">
+    <div class="ph">
+      <img src="img/sala-m.webp" alt="Sala de teoria com quadros de sinais e projetor" width="720" height="355" loading="lazy">
+      <img src="img/rececao-m.webp" alt="Receção e sala de espera da escola" width="760" height="507" loading="lazy">
+      <img src="img/fachada-m.webp" alt="Fachada da Auto Formadora em Abraveses" width="760" height="432" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">A escola</p>
+      <h2>Rigor, transparência e competitividade</h2>
+      <p class="intro">A Auto Formadora nasceu em 2001 no Bairro do Vale, em Abraveses, fundada por um instrutor com experiência desde 1974. A missão: formar condutores, mudar mentalidades e promover a condução segura, económica e defensiva.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sala de teoria para 30 formandos, com sala de código virtual</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sala multimédia para treinar simulações de exame</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sala de espera confortável e secretaria</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>8 veículos licenciados: carros, motociclos e conjunto com reboque</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Já tem carta?</p>
+      <h2>Tratamos também da sua carta de condução</h2>
+    </div>
+    <div class="svcs">
+      <div class="card">
+        <h3>Revalidação</h3>
+        <p>Para continuar a conduzir depois do prazo de validade.</p>
+        <ul><li>Carta de condução original</li><li>Documento de identificação e NIF</li><li>Fotografia tipo passe e atestado médico</li></ul>
+      </div>
+      <div class="card">
+        <h3>2.ª via</h3>
+        <p>Se a carta se perdeu, foi roubada ou está destruída.</p>
+        <ul><li>Documento de identificação</li><li>Fotografia tipo passe, a cores</li></ul>
+      </div>
+      <div class="card">
+        <h3>Substituição</h3>
+        <p>Mudança de nome, de morada, nova categoria ou carta em mau estado.</p>
+        <ul><li>Fotografia tipo passe</li><li>Atestado médico, quando necessário</li></ul>
+      </div>
+    </div>
+    <div class="gal" style="margin-top:34px">
+      <img src="img/carros-m.webp" alt="Carros de instrução no parque da escola" width="760" height="507" loading="lazy">
+      <img src="img/sala2-m.webp" alt="Sala de teoria com computadores e quadros de sinais" width="760" height="391" loading="lazy">
+      <img src="img/caixa-m.webp" alt="Alavanca de velocidades de um carro de instrução" width="720" height="480" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Inscrições</p>
+      <h2>Diga-nos que carta quer tirar</h2>
+      <p class="intro">Ligue, mande mensagem ou deixe o pedido no formulário. Respondemos com os passos e os documentos para a sua categoria.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351232451427"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>232 451 427</b></span></a>
+        <a class="ch" href="tel:+351968600894"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>968 600 894</b></span></a>
+        <a class="ch" href="https://wa.me/351968600894" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/></svg><span><small>WhatsApp</small><b>968 600 894</b></span></a>
+        <a class="ch" href="mailto:autoformadora_1001@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>autoformadora_1001@hotmail.com</b></span></a>
+      </div>
+      <p class="addr">Rua 9 de Julho, Lt. 35, Loja D, Bairro do Vale<br>3515-156 Abraveses, Viseu · <a href="https://www.google.com/maps/search/?api=1&amp;query=Auto%20Formadora%20Escola%20de%20Condu%C3%A7%C3%A3o%2C%20Rua%209%20de%20Julho%2C%20Abraveses%2C%20Viseu" target="_blank" rel="noopener">Abrir no mapa</a></p>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de inscrição</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Categoria
+          <select name="categoria">
+            <option>B · Ligeiros</option>
+            <option>A1 · Motociclos até 125 cm³</option>
+            <option>A2 · Motociclos</option>
+            <option>A · Motociclos</option>
+            <option>BE · Ligeiros com reboque</option>
+            <option>Revalidação / 2.ª via / substituição</option>
+          </select>
+        </label>
+        <label>Idade<input name="idade" type="number" min="15" inputmode="numeric"></label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Horário que lhe dá jeito, dúvidas sobre documentos..."></textarea></label>
+      <button class="btn btn-yel" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Auto Formadora" width="300" height="96" loading="lazy">
+      <p><a href="tel:+351232451427">232 451 427</a> · <a href="tel:+351968600894">968 600 894</a> · <a href="mailto:autoformadora_1001@hotmail.com">autoformadora_1001@hotmail.com</a></p>
+      <p>Alvará n.º 1001 · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Auto Formadora. Fotos e textos do site autoformadora.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351232451427"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351968600894" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/></svg>WhatsApp</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nCategoria: '+v('categoria')+'\nIdade: '+v('idade')+'\n\n'+v('mensagem');
+  location.href='mailto:autoformadora_1001@hotmail.com?subject='+encodeURIComponent('Pedido de inscrição — '+v('categoria'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

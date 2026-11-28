@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LeiriDrive · Escola de condução em Leiria</title>
+<meta name="description" content="Escola de Condução LeiriDrive, em Leiria (Aldeamento Santa Clara): ligeiros e motociclos, formação profissional de motoristas (CAM, ADR, Tacógrafos, TCC) e revalidação da carta.">
+<meta name="theme-color" content="#3b1f66">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/frota-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/frota.webp" media="(min-width:761px)">
+<style>
+:root{
+  --pur:#3b1f66; --pur-2:#4e2a85; --pur-3:#28134a;
+  --mag:#c0267e; --mag-d:#a01d68; --blue:#2f7fd1;
+  --lil:#f3eefb;
+  --ink:#1e1a28; --muted:#5d566b; --muted-d:#cfc6e3;
+  --paper:#f7f5fb; --line:#e6e1ef;
+  --r:16px;
+  --head:"Sora",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.12;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+
+.ribbon{background:var(--pur-3);color:#d6cdea;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-mag{background:var(--mag);color:#fff}
+.btn-mag:hover{background:var(--mag-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--pur)}
+
+.top{position:sticky;top:0;z-index:40;background:var(--pur);border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{min-width:0;flex:0 1 auto}
+.brand img{width:140px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:#ece6f7}
+.nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:#fff}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:118px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--pur);isolation:isolate;overflow:hidden;min-height:min(82svh,680px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:58% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(40,19,74,.15) 0%,rgba(40,19,74,.6) 45%,rgba(40,19,74,.95) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(40,19,74,.95) 0%,rgba(40,19,74,.75) 40%,rgba(40,19,74,.08) 78%)}}
+.hero .wrap{padding:120px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f0e6ff}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--mag);flex:none}
+.hero h1{font-size:clamp(32px,5.8vw,58px);margin:16px 0;max-width:16ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#ebe4f7}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid var(--mag);padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(16px,2.6vw,20px);line-height:1.2;color:var(--pur)}
+.facts span{font-size:14.5px;color:var(--muted)}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mag)}
+.sec h2{font-size:clamp(28px,4.6vw,44px);margin-top:10px;color:var(--pur)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.cats{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cat .pic{background:linear-gradient(180deg,#fff 0%,var(--lil) 100%);padding:14px 14px 0}
+.cat img{width:100%;aspect-ratio:5/3;object-fit:contain}
+.cat .tx{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{align-self:flex-start;background:var(--pur);color:#fff;font-family:var(--head);font-weight:700;font-size:14px;padding:3px 11px;border-radius:999px}
+.cat h3{font-size:20px;color:var(--pur)}
+.cat p{color:var(--muted);font-size:15.5px}
+.cat .age{margin-top:auto;font-weight:600;color:var(--ink);font-size:15px}
+.note{margin-top:18px;font-size:14.5px;color:var(--muted)}
+
+.split{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.ph{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.ph img{border-radius:14px;width:100%;object-fit:cover;aspect-ratio:16/8}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--mag);margin-top:2px}
+
+.forms{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.forms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.forms{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;min-width:0}
+.alt .card{background:var(--paper)}
+.card .ab{font-family:var(--head);font-weight:800;font-size:14px;color:var(--mag);letter-spacing:.06em}
+.card h3{font-size:18.5px;color:var(--pur);margin-top:4px}
+.card p{margin-top:8px;color:var(--muted);font-size:15.5px}
+
+.svcs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.dark{background:var(--pur);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ff9fd1}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:#ff9fd1}
+.ch svg{width:24px;height:24px;color:#ff9fd1;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.hours{margin-top:22px;display:grid;gap:4px;color:var(--muted-d);font-size:15.5px}
+.hours b{color:#fff;font-weight:600}
+.hours a{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--mag)}
+.qf h3{font-size:25px;color:var(--pur)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d9d2e6;border-radius:10px;background:#fbfafd;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--pur);outline:none;box-shadow:0 0 0 3px rgba(59,31,102,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:var(--pur-3);color:#cfc6e3;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:130px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #3e2764;font-size:13px;color:#9e92b8}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;color:var(--pur);border:1.5px solid #d9d2e6;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--mag);border-color:var(--mag);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Escola de Condução LeiriDrive</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="LeiriDrive, início"><img src="img/logo.webp" alt="LeiriDrive, Escola de Condução" width="480" height="211"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#ensino">Ensino</a>
+      <a href="#formacao">Formação</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#escola">Quem somos</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351969209810">969 209 810</a>
+    <a class="btn btn-mag" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/frota-m.webp">
+    <img src="img/frota.webp" alt="Carros e motas de instrução da LeiriDrive à porta da escola" width="1600" height="750" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Escola de condução · Leiria</p>
+    <h1>Carta de ligeiros e de mota, a dois passos da ESTG</h1>
+    <p class="lead">Ensino de automóveis ligeiros e motociclos, formação profissional de motoristas e, em parceria com o IMT, revalidação e substituição da carta de condução.</p>
+    <div class="ctas">
+      <a class="btn btn-mag" href="#contacto">Pedir inscrição</a>
+      <a class="btn btn-line" href="tel:+351969209810"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 969 209 810</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Ligeiros e motociclos</b><span>Categorias B, A1, A2 e A</span></li>
+    <li><b>Formação profissional</b><span>CAM, ADR, Tacógrafos, TCC e mais</span></li>
+    <li><b>Parceria com o IMT</b><span>Revalidação, substituição e 2.ª via</span></li>
+    <li><b>Aldeamento Santa Clara</b><span>Junto ao AKI, perto da ESTG</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="ensino">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Ensino da condução</p>
+      <h2>Escolha a sua categoria</h2>
+      <p class="intro">Pode inscrever-se e começar a formação 6 meses antes de ter a idade mínima.</p>
+    </div>
+    <div class="cats">
+      <article class="cat">
+        <div class="pic"><img src="img/carro-b.webp" alt="Carro de instrução LeiriDrive" width="704" height="420" loading="lazy"></div>
+        <div class="tx"><span class="tag">B</span><h3>Automóveis ligeiros</h3><p>A carta mais procurada, com aulas teóricas e práticas.</p><p class="age">Idade mínima: 18 anos</p></div>
+      </article>
+      <article class="cat">
+        <div class="pic"><img src="img/moto-a1.webp" alt="Mota de instrução para a categoria A1" width="560" height="334" loading="lazy"></div>
+        <div class="tx"><span class="tag">A1</span><h3>Motociclos até 125 cm³</h3><p>Até 11 kW de potência. Com autorização de quem exerce o poder paternal.</p><p class="age">Idade mínima: 16 anos</p></div>
+      </article>
+      <article class="cat">
+        <div class="pic"><img src="img/moto-a2.webp" alt="Mota de instrução para a categoria A2" width="560" height="334" loading="lazy"></div>
+        <div class="tx"><span class="tag">A2</span><h3>Motociclos até 35 kW</h3><p>Potência máxima de 35 kW e relação peso/potência inferior a 0,2 kW/kg.</p><p class="age">Idade mínima: 18 anos</p></div>
+      </article>
+      <article class="cat">
+        <div class="pic"><img src="img/moto-a.webp" alt="Mota de instrução para a categoria A" width="560" height="334" loading="lazy"></div>
+        <div class="tx"><span class="tag">A</span><h3>Motociclos sem restrição</h3><p>Sem limite de cilindrada nem de potência.</p><p class="age">24 anos, ou 20 com 2 anos de A2</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="formacao">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Formação profissional</p>
+      <h2>Formação para quem conduz por profissão</h2>
+      <p class="intro">Cursos para motoristas de mercadorias, de passageiros e de transporte de crianças, e para operadores de empilhadores.</p>
+    </div>
+    <div class="forms">
+      <div class="card"><span class="ab">CAM</span><h3>Certificação de Aptidão para Motoristas</h3></div>
+      <div class="card"><span class="ab">ADR</span><h3>Transporte de Matérias Perigosas</h3></div>
+      <div class="card"><span class="ab">TACÓGRAFOS</span><h3>Gestão de Tempos de Condução e Repouso</h3></div>
+      <div class="card"><span class="ab">TCC</span><h3>Transporte Coletivo de Crianças</h3></div>
+      <div class="card"><span class="ab">SOE</span><h3>Segurança na Operação de Empilhadores</h3></div>
+      <div class="card"><span class="ab">CDE</span><h3>Condução Defensiva e Económica</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Já tem carta?</p>
+      <h2>Serviços para condutores</h2>
+      <div class="svcs" style="margin-top:28px">
+        <div class="card"><h3>Aulas de treino</h3><p>Tem carta mas não conduz, ou sente receio no trânsito? Aulas para ganhar confiança e automatismos.</p></div>
+        <div class="card"><h3>Revalidação da carta</h3><p>Tratamos do processo em parceria com o IMT.</p></div>
+        <div class="card"><h3>Substituição da carta</h3><p>Mudança de dados ou carta em mau estado.</p></div>
+        <div class="card"><h3>2.ª via da carta</h3><p>Se a carta se perdeu, foi roubada ou ficou destruída.</p></div>
+      </div>
+    </div>
+    <div class="ph">
+      <img src="img/carro-escola-m.webp" alt="Duas alunas a ver o motor de um carro de instrução da LeiriDrive" width="760" height="428" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="escola">
+  <div class="wrap split">
+    <div class="ph">
+      <img src="img/espaco-m.webp" alt="Receção e sala de espera da LeiriDrive" width="800" height="375" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">Quem somos</p>
+      <h2>Um espaço moderno para aprender com calma</h2>
+      <p class="intro">A LeiriDrive fica no Aldeamento Santa Clara, junto ao AKI. É a escola de condução mais próxima da ESTG, o que ajuda a conciliar as aulas da faculdade com as aulas de código e de condução.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Primeiras aulas práticas num ambiente rodoviário calmo e controlado</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Depois, treino no trânsito do centro da cidade</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Instalações equipadas com tecnologia para um ensino mais interativo</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Qualidade, rigor e transparência</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Inscrições</p>
+      <h2>Fale connosco</h2>
+      <p class="intro">Diga que carta ou formação procura. Respondemos com os documentos e os horários.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351969209810"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>969 209 810</b></span></a>
+        <a class="ch" href="tel:+351244802164"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>244 802 164</b></span></a>
+        <a class="ch" href="https://wa.me/351969209810" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/></svg><span><small>WhatsApp</small><b>969 209 810</b></span></a>
+        <a class="ch" href="mailto:leiridrive@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>leiridrive@gmail.com</b></span></a>
+      </div>
+      <div class="hours">
+        <p><b>Secretaria</b></p>
+        <p>Segunda a sexta: 10:00–12:00 e 14:00–20:00</p>
+        <p>Sábado: 10:00–13:00</p>
+        <p style="margin-top:10px">Rua da Quinta, Lote 108, Fração C, Aldeamento Santa Clara<br>2400-845 Leiria · <a href="https://www.google.com/maps/search/?api=1&amp;query=Escola%20de%20Condu%C3%A7%C3%A3o%20LeiriDrive%2C%20Leiria" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      </div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de inscrição</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>O que procura
+        <select name="interesse">
+          <option>Carta B · Ligeiros</option>
+          <option>Carta A1 · Motociclos até 125 cm³</option>
+          <option>Carta A2 · Motociclos</option>
+          <option>Carta A · Motociclos</option>
+          <option>Formação profissional (CAM, ADR, TCC...)</option>
+          <option>Aulas de treino</option>
+          <option>Revalidação / substituição / 2.ª via</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Horários, dúvidas sobre documentos..."></textarea></label>
+      <button class="btn btn-mag" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="LeiriDrive" width="480" height="211" loading="lazy">
+      <p><a href="tel:+351969209810">969 209 810</a> · <a href="tel:+351244802164">244 802 164</a> · <a href="mailto:leiridrive@gmail.com">leiridrive@gmail.com</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Escola de Condução LeiriDrive. Fotos e textos do site leiridrive.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351969209810"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351969209810" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6z"/></svg>WhatsApp</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nInteresse: '+v('interesse')+'\n\n'+v('mensagem');
+  location.href='mailto:leiridrive@gmail.com?subject='+encodeURIComponent('Pedido de inscrição — '+v('interesse'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
