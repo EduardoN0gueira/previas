@@ -366,3 +366,6 @@ footer{background:#0b0b0b;color:#cfcfcf;padding:64px 0 120px;font-size:15px}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* 28/11: evita 1 px de rolagem lateral nos celulares de 360 px */
+.contact>*{min-width:0}.ch>*{min-width:0}
