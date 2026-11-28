@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quiroprático em Lisboa e na Parede · Advanced Spinal Care</title>
+<meta name="description" content="Quiroprática em Lisboa (Marquês de Pombal) e na Parede (linha de Cascais). Exame, diagnóstico e primeiro tratamento numa só consulta, normalmente no próprio dia. Mais de 30 anos de prática.">
+<meta name="theme-color" content="#FBF6EC">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/capa-m.jpg" media="(max-width:860px)">
+<link rel="preload" as="image" href="img/capa.jpg" media="(min-width:861px)">
+<style>
+:root{
+  --cream:#FBF6EC; --cream-d:#F3EADA; --paper:#fff;
+  --ink:#17181C; --ink-2:#2C2D30; --muted:#6E6150;
+  --clay:#A85C30; --clay-d:#8E4E24; --clay-l:#F4E4D6;
+  --green:#3F8A4B; --green-d:#2F6B39; --green-l:#E3EFE3;
+  --line:#E6DCCB; --dark:#1D1E22;
+  --r:18px;
+  --serif:"Newsreader",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,system-ui,sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-family:var(--sans);font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-clay{background:var(--clay);color:#FBF6EC}
+.btn-clay:hover{background:var(--clay-d)}
+.btn-line{border-color:rgba(23,24,28,.35);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink);background:var(--ink);color:var(--cream)}
+.btn-light{border-color:rgba(251,246,236,.5);color:var(--cream)}
+.btn-light:hover{background:var(--cream);color:var(--ink)}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(251,246,236,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:44px;height:44px;border-radius:50%;flex:none}
+.brand b{font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.1;white-space:nowrap}
+.nav{display:none;gap:24px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--clay)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--clay-d);white-space:nowrap}
+.top .btn{min-height:42px;padding:0 16px;font-size:13px;flex:none}
+@media (min-width:1080px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand b{font-size:16px}.top .btn{padding:0 12px;font-size:12px}}
+@media (max-width:340px){.brand b{display:none}}
+
+/* capa */
+.hero{padding:0 0 56px}
+.hero-grid{display:grid;gap:0}
+.hero-ph{position:relative;margin:0 -16px;overflow:hidden;min-width:0}
+.hero-ph img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:60% 30%}
+.hero-ph::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(180deg,rgba(251,246,236,0),var(--cream))}
+.hero-tx{min-width:0;margin-top:-28px;position:relative}
+@media (min-width:861px){
+  .hero{padding:56px 0 88px}
+  .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+  .hero-ph{order:2;margin:0;border-radius:28px}
+  .hero-ph img{aspect-ratio:4/5;object-position:58% 30%}
+  .hero-ph::after{display:none}
+  .hero-tx{margin-top:0}
+}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--clay-d)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--clay)}
+.hero h1{font-size:clamp(40px,7vw,76px);margin:16px 0 18px;font-weight:300}
+.hero h1 em{font-style:italic;color:var(--green)}
+.hero .lead{font-family:var(--serif);font-size:clamp(19px,2.2vw,23px);line-height:1.45;color:var(--ink-2);max-width:34ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:440px){.ctas .btn{flex:1 1 100%}}
+.ticks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:8px;font-size:15.5px;color:var(--muted)}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks svg{width:18px;height:18px;color:var(--green);flex:none;margin-top:3px}
+
+/* faixa */
+.facts{background:var(--dark);color:var(--cream)}
+.facts ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1;color:#fff}
+.facts span{font-size:14.5px;color:#CFC4B2}
+
+/* secções */
+section{scroll-margin-top:72px}
+.sec{padding:clamp(64px,9vw,112px) 0}
+.kicker{font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--clay-d)}
+.sec h2{font-size:clamp(34px,5.2vw,56px);margin-top:12px;font-weight:300}
+.sec h2 em{font-style:italic;color:var(--green)}
+.intro{max-width:620px;margin-top:16px;color:var(--muted);font-size:18px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:40px}
+.head > *{min-width:0}
+.alt{background:var(--paper)}
+.dark{background:var(--dark);color:var(--cream)}
+.dark .kicker{color:#E0AE3C}
+.dark .intro{color:#CFC4B2}
+
+/* resumo */
+.sum{display:grid;gap:14px}
+@media (min-width:760px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sum article{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px 24px 26px;min-width:0}
+.sum h3{font-size:24px;color:var(--clay-d)}
+.sum p{margin-top:8px;color:var(--ink-2)}
+
+/* quiroprática */
+.chiro{display:grid;gap:40px}
+@media (min-width:960px){.chiro{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px}}
+.chiro .big{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.35;margin-top:20px;color:var(--ink-2)}
+.pts{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.pts li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pts .n{font-family:var(--serif);font-size:22px;color:var(--clay)}
+.pts h3{font-size:22px}
+.pts p{margin-top:6px;color:var(--muted)}
+
+/* cuidados */
+.cares{display:grid;gap:14px}
+@media (min-width:640px){.cares{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.cares{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.care{display:flex;flex-direction:column;gap:10px;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 24px;text-decoration:none;min-width:0;transition:transform .25s ease,border-color .25s ease,background-color .25s ease}
+.care:hover{transform:translateY(-3px);border-color:var(--clay);background:#fff}
+.care .n{font-family:var(--serif);font-size:15px;color:var(--clay)}
+.care h3{font-size:24px}
+.care p{color:var(--muted);font-size:15.5px;flex:1}
+.care .more{font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--green-d)}
+
+/* factos */
+.stats{display:grid;gap:14px}
+@media (min-width:760px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stat{border:1px solid rgba(251,246,236,.16);border-radius:var(--r);padding:26px;min-width:0}
+.stat b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(46px,7vw,64px);line-height:1;color:#E0AE3C}
+.stat p{margin-top:12px;color:#E8DFCF}
+.laws{display:grid;gap:14px;margin-top:14px}
+@media (min-width:760px){.laws{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.laws p{background:rgba(251,246,236,.06);border-radius:var(--r);padding:22px 24px;color:#E8DFCF;min-width:0}
+.laws i{display:block;font-family:var(--serif);font-size:22px;color:#E0AE3C;margin-bottom:6px}
+
+/* quiroprático */
+.about{display:grid;gap:40px;align-items:center}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}}
+.about-ph{position:relative;max-width:440px}
+.about-ph img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.about-ph figcaption{margin-top:10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.about-tx{min-width:0}
+.about-tx p{margin-top:16px;color:var(--ink-2);font-size:18px}
+.about-tx blockquote{margin:26px 0 0;padding:4px 0 4px 22px;border-left:3px solid var(--clay);font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.4vw,26px);line-height:1.4;color:var(--ink)}
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
+.creds div{background:var(--green-l);border-radius:14px;padding:16px 14px;min-width:0}
+.creds b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;color:var(--green-d)}
+.creds span{display:block;margin-top:6px;font-size:13.5px;line-height:1.35;color:var(--ink-2)}
+
+/* preços */
+.offer{display:grid;gap:18px}
+@media (min-width:900px){.offer{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px}}
+.offer-card{background:var(--clay);color:var(--cream);border-radius:24px;padding:clamp(26px,5vw,44px);min-width:0}
+.offer-card .kicker{color:#FBE3CC}
+.price{display:flex;align-items:baseline;gap:16px;margin:16px 0 10px}
+.price s{font-family:var(--serif);font-size:30px;opacity:.65}
+.price b{font-family:var(--serif);font-weight:300;font-size:clamp(68px,12vw,96px);line-height:1}
+.offer-card p{color:#FBEBDD}
+.offer-card .btn{margin-top:24px;background:var(--cream);color:var(--clay-d)}
+.offer-card .btn:hover{background:#fff}
+.table{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,36px);min-width:0}
+.table h3{font-size:26px}
+.rows{margin-top:14px}
+.rows div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rows div:last-child{border-bottom:0}
+.rows span{color:var(--ink-2);min-width:0}
+.rows b{font-family:var(--serif);font-weight:500;font-size:22px;white-space:nowrap}
+.table .small{margin-top:12px;font-size:14.5px;color:var(--muted)}
+
+/* clínicas */
+.clinics{display:grid;gap:18px}
+@media (min-width:900px){.clinics{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
+.clinic{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:18px;min-width:0}
+.clinic h3{font-size:clamp(32px,4.4vw,42px)}
+.clinic .sub{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--green-d);margin-top:4px}
+.clinic address{font-style:normal;color:var(--ink-2)}
+.hours{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;font-size:15.5px;border-bottom:1px solid var(--line)}
+.hours div:last-child{border-bottom:0}
+.hours div.on{background:var(--green-l)}
+.hours div.on b{color:var(--green-d)}
+.hours span{color:var(--muted)}
+.hours b{font-weight:500;text-align:right;min-width:0}
+.hours span{flex:none}
+.clinic .how{color:var(--muted);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+.clinic .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.clinic .acts .btn{min-height:46px;font-size:13px;padding:0 18px}
+@media (max-width:440px){.clinic .acts .btn{flex:1 1 100%}}
+
+/* depoimentos */
+.vids{display:grid;gap:14px}
+@media (min-width:760px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vids figure{margin:0;min-width:0}
+.vids img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+.vids figcaption{margin-top:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.vids figcaption b{font-family:var(--serif);font-weight:400;font-size:24px}
+.vids figcaption span{color:var(--muted);font-size:15px}
+
+/* perguntas */
+.faq{display:grid;gap:10px;max-width:880px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-family:var(--serif);font-size:21px;line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-size:24px;color:var(--clay);flex:none;transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px;color:var(--ink-2)}
+.faq details p + p{margin-top:-8px}
+
+/* contacto */
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+.contact > *{min-width:0}
+.chs{display:grid;gap:10px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:14px;background:rgba(251,246,236,.06);border:1px solid rgba(251,246,236,.14);text-decoration:none;color:var(--cream);transition:border-color .2s ease,transform .2s ease;min-width:0}
+.ch:hover{border-color:#E0AE3C;transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:#E0AE3C;flex:none}
+.ch > span{min-width:0}
+.ch small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#CFC4B2}
+.ch b{font-weight:500;font-size:17px;overflow-wrap:anywhere}
+@media (max-width:400px){.ch{padding:14px;gap:12px}.ch b{font-size:15.5px}}
+
+footer{background:#121316;color:#BDB3A2;padding:44px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot .brand b{color:var(--cream)}
+.foot a{color:var(--cream)}
+.foot address{font-style:normal}
+.demo{margin-top:28px;padding-top:18px;border-top:1px solid #2A2B30;font-size:13px;color:#8F8778}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.3fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,236,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:999px;text-decoration:none;font-weight:500;font-size:14px;color:var(--ink);border:1.5px solid #D8CCB8;white-space:nowrap}
+.mbar a.go{background:var(--clay);border-color:var(--clay);color:#FBF6EC}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Advanced Spinal Care, início"><img src="img/logo.png" alt="" width="192" height="192"><b>Advanced Spinal Care</b></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#quiropratica">Quiroprática</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="#quiropratico">O quiroprático</a>
+      <a href="#clinicas">Clínicas</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="top-tel" href="tel:+351210210194">210 210 194</a>
+    <a class="btn btn-clay" href="https://www.advancedspinalcare.pt/bookings">Marcar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap hero-grid">
+    <picture class="hero-ph">
+      <source media="(max-width:860px)" srcset="img/capa-m.jpg">
+      <img src="img/capa.jpg" alt="Quiroprático a examinar a coluna cervical de uma paciente" width="1600" height="900" fetchpriority="high">
+    </picture>
+    <div class="hero-tx">
+      <p class="eyebrow">Quiroprática · Lisboa e Parede</p>
+      <h1>A verdadeira saúde começa <em>na coluna</em></h1>
+      <p class="lead">Dores nas costas que o acordam de noite? Cervical, ciática? A maioria dos novos pacientes é vista no próprio dia, em Lisboa ou na Parede.</p>
+      <div class="ctas">
+        <a class="btn btn-clay" href="https://www.advancedspinalcare.pt/bookings">Marcar consulta</a>
+        <a class="btn btn-line" href="tel:+351210210194"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 210 210 194</a>
+      </div>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mais de 30 anos de prática · tratamento no mesmo dia</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Exame, diagnóstico e primeiro tratamento numa só consulta</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Receção com IA, em qualquer língua, 24 horas por dia</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>30+</b><span>anos de prática</span></li>
+    <li><b>4</b><span>países onde exerceu</span></li>
+    <li><b>2</b><span>clínicas: Lisboa e Parede</span></li>
+    <li><b>80€</b><span>1.ª consulta para residentes</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="resumo">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Em resumo</p>
+        <h2 class="rv">O essencial, <em>numa página</em></h2>
+      </div>
+    </div>
+    <div class="sum">
+      <article class="rv"><h3>O que é</h3><p>Quiroprática: tratamento não invasivo e sem medicação da causa mecânica da dor na coluna, a articulação fixa, com um ajuste que leva menos de um segundo.</p></article>
+      <article class="rv"><h3>Onde e quando</h3><p>Lisboa, Marquês de Pombal: segunda, quarta e sexta. Parede, linha de Cascais: terça e quinta. Fecha para almoço das 13h30 às 15h30 e ao fim de semana. Normalmente com tratamento no mesmo dia.</p></article>
+      <article class="rv"><h3>A primeira consulta</h3><p>Exame físico, diagnóstico e primeiro tratamento numa só consulta, 30 a 45 minutos. 80€ para residentes em Portugal, 50€ para crianças, salvo contra-indicação.</p></article>
+      <article class="rv"><h3>Língua</h3><p>Consultas em inglês ou português. Perguntas respondidas em qualquer língua, 24 horas por dia, no +351 210 210 194.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="quiropratica">
+  <div class="wrap chiro">
+    <div>
+      <p class="kicker rv">O que é a quiroprática?</p>
+      <h2 class="rv">Movimento, devolvido à articulação <em>que o perdeu</em></h2>
+      <p class="big rv">A quiroprática diagnostica a fixação articular como a principal causa mecânica da dor na coluna, e trata-a diretamente com ajustes, em vez de medicação ou terapia passiva prolongada.</p>
+    </div>
+    <ol class="pts">
+      <li class="rv"><span class="n">01</span><div><h3>Uma profissão de saúde regulada</h3><p>Trata das disfunções dos sistemas musculoesquelético e nervoso e dos seus efeitos na saúde geral. Está registada em Portugal desde 2012.</p></div></li>
+      <li class="rv"><span class="n">02</span><div><h3>O ajuste</h3><p>Uma força de alta velocidade e baixa amplitude aplicada diretamente a uma articulação para melhorar o seu movimento e função, com a mão ou com um instrumento próprio.</p></div></li>
+      <li class="rv"><span class="n">03</span><div><h3>Uma abordagem natural e manual</h3><p>Examinamos, diagnosticamos e tratamos a causa mecânica da dor, e aconselhamos exercício, postura e estilo de vida, sem medicamentos e sem cirurgia.</p></div></li>
+      <li class="rv"><span class="n">04</span><div><h3>Quatro a cinco anos de formação</h3><p>Uma licenciatura a tempo inteiro numa universidade acreditada, com ortopedia, neurologia, biomecânica, patologia e radiologia, além das técnicas de ajuste.</p></div></li>
+      <li class="rv"><span class="n">05</span><div><h3>Um forte historial de segurança</h3><p>Amplamente reconhecida como uma das opções não invasivas e sem medicação mais seguras para dor nas costas, cervical, articular e dores de cabeça. Nenhum tratamento é isento de risco, mas aqui os riscos são muito pequenos.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="cuidados">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Cuidados</p>
+        <h2 class="rv">O que a quiroprática <em>pode fazer</em></h2>
+      </div>
+      <p class="intro rv">A maior parte da dor na coluna é mecânica, e a mecânica corrige-se. Comece onde está a sua dúvida.</p>
+    </div>
+    <div class="cares">
+      <a class="care rv" href="https://www.advancedspinalcare.pt/pain-relief"><span class="n">01</span><h3>Alívio da dor</h3><p>Dor nas costas, cervical, ombro e dor referida, tratada na articulação, não no sintoma.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/health-wellbeing"><span class="n">02</span><h3>Saúde e bem-estar</h3><p>Uma coluna que se move bem sustenta o funcionamento de todo o corpo, dia após dia.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/children-s-health"><span class="n">03</span><h3>Saúde das crianças</h3><p>Postura e sintomas na infância, examinados cedo e com suavidade. Crianças até aos 15 anos pagam 50€ na consulta inicial.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/enhance-performance"><span class="n">04</span><h3>Melhorar o desempenho</h3><p>Movimento completo e simétrico para o desporto: golfe, surf, corrida.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/injury-prevention"><span class="n">05</span><h3>Prevenção de lesões</h3><p>Encontrar e libertar a fixação antes de se tornar lesão.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/degeneration-prevention"><span class="n">06</span><h3>Prevenção da degeneração</h3><p>O bico de papagaio é resultado, não causa. Movimento mantido hoje é degeneração evitada dentro de vinte anos.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/stressmanagement"><span class="n">07</span><h3>Stress no trabalho</h3><p>Secretárias, ecrãs e viagens longas: colunas sentadas, posturas mantidas, e a tensão que acumulam.</p><span class="more">Saber mais</span></a>
+      <a class="care rv" href="https://www.advancedspinalcare.pt/golfdoctor"><span class="n">08</span><h3>Golf Doctor</h3><p>O swing é rotação, e a rotação é articulações. Coluna, ancas e ombros a rodar livremente e de forma simétrica.</p><span class="more">Saber mais</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="factos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Alguns factos sobre a dor nas costas</p>
+        <h2 class="rv">A dor é o aviso, a articulação é a causa</h2>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat rv"><b>70–80%</b><p>das pessoas terá dor lombar ao longo da vida.</p></div>
+      <div class="stat rv"><b>40–50%</b><p>terá dor cervical ao longo da vida.</p></div>
+      <div class="stat rv"><b>70%+</b><p>da dor na coluna tem causas mecânicas, normalmente articulações e ligamentos. O espasmo muscular é uma resposta secundária.</p></div>
+    </div>
+    <div class="laws">
+      <p class="rv"><i>I.</i>Quando a causa é a fixação articular, nenhum diagnóstico correto aparece em raios-X, nem em exames que não mostram movimento.</p>
+      <p class="rv"><i>II.</i>A degeneração da coluna, o bico de papagaio, é o resultado a longo prazo da fixação articular, não a sua causa.</p>
+      <p class="rv"><i>III.</i>Restaurar e manter o movimento correto nas articulações da coluna é a resposta para a maior parte da dor, não a medicação, não os alongamentos, não “fortalecer o core”.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quiropratico">
+  <div class="wrap about">
+    <figure class="about-ph rv">
+      <img src="img/adam.jpg" alt="Adam Fischer, quiroprático da Advanced Spinal Care" width="650" height="1200" loading="lazy">
+      <figcaption>Adam Fischer, D.C. · Macquarie University, 1994</figcaption>
+    </figure>
+    <div class="about-tx">
+      <p class="kicker rv">Sobre o quiroprático</p>
+      <h2 class="rv">O meu nome é <em>Adam Fischer</em></h2>
+      <p class="rv">Licenciei-me na Macquarie University, em Sydney, Austrália, em 1994. Desde então, há mais de trinta anos, exerço como quiroprático na Austrália, no Reino Unido, no Brasil e, há mais de sete anos, em Portugal.</p>
+      <blockquote class="rv">O que me acompanha é uma convicção: a maior parte da dor na coluna é mecânica, e a mecânica corrige-se. Não se disfarça, não se alonga à volta, corrige-se.</blockquote>
+      <div class="creds rv">
+        <div><b>30+</b><span>anos de prática</span></div>
+        <div><b>4</b><span>países onde exerceu</span></div>
+        <div><b>1994</b><span>Doutor em Quiroprática</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="precos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Preços</p>
+        <h2 class="rv">Sem surpresas, <em>antes de marcar</em></h2>
+      </div>
+      <p class="intro rv">Não precisa de cartão para marcar. Pagamento em dinheiro, Multibanco ou MBWay.</p>
+    </div>
+    <div class="offer">
+      <div class="offer-card rv">
+        <p class="kicker">Oferta novo cliente</p>
+        <div class="price"><s>100€</s><b>80€</b></div>
+        <p>Exame físico, diagnóstico e primeiro tratamento numa só consulta, para residentes em Portugal com NIF, salvo contra-indicação. 30 a 45 minutos.</p>
+        <a class="btn" href="https://www.advancedspinalcare.pt/bookings">Marcar a 1.ª consulta</a>
+      </div>
+      <div class="table rv">
+        <h3>Tabela de consultas</h3>
+        <div class="rows">
+          <div><span>Consulta inicial, adultos dos 15 aos 65 anos</span><b>100€</b></div>
+          <div><span>Consulta inicial, residentes em Portugal com NIF</span><b>80€</b></div>
+          <div><span>Consulta inicial, maiores de 65, reforma por invalidez ou estudantes</span><b>90€</b></div>
+          <div><span>Consulta inicial, crianças até aos 15 anos</span><b>50€</b></div>
+          <div><span>Seguimento, adultos</span><b>50€</b></div>
+          <div><span>Seguimento, maiores de 65, incapacidade ou estudantes</span><b>45€</b></div>
+          <div><span>Seguimento, crianças</span><b>25€</b></div>
+        </div>
+        <p class="small">Pacotes pré-pagos de 10 visitas têm descontos adicionais. Turistas e não residentes: primeira consulta de urgência, 30 a 45 minutos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="clinicas">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">As clínicas</p>
+        <h2 class="rv">Duas clínicas, <em>dias próprios</em></h2>
+      </div>
+      <p class="intro rv">Servimos Lisboa, Carcavelos, Estoril, Cascais e Oeiras. As primeiras consultas estão limitadas a três blocos por sessão, para que cada visita mantenha o tempo completo de exame.</p>
+    </div>
+    <div class="clinics">
+      <article class="clinic rv">
+        <div>
+          <h3>Lisboa</h3>
+          <p class="sub">Marquês de Pombal</p>
+        </div>
+        <address>Praça Marquês de Pombal, 14, Ed. Spaces, Sala 221, 1250-162 Lisboa</address>
+        <div class="hours" aria-label="Horário de Lisboa">
+          <div class="on"><span>Segunda</span><b>10h00–13h30 · 15h30–19h00</b></div>
+          <div><span>Terça</span><b>—</b></div>
+          <div class="on"><span>Quarta</span><b>10h00–13h30 · 15h30–19h00</b></div>
+          <div><span>Quinta</span><b>—</b></div>
+          <div class="on"><span>Sexta</span><b>10h00–13h30 · 15h30–19h00</b></div>
+        </div>
+        <p class="how">Metro Marquês de Pombal, linhas azul e amarela, com Avenida e Rato a poucos minutos a pé. Prático para a hora de almoço ou logo depois do trabalho.</p>
+        <div class="chips" aria-label="Tratado em Lisboa"><span>Dor lombar</span><span>Dor cervical</span><span>Dor ciática</span><span>Dores de cabeça</span><span>Dor no ombro e braço</span><span>Postura na secretária</span><span>Stress e tensão</span><span>Degeneração da coluna</span></div>
+        <div class="acts">
+          <a class="btn btn-clay" href="https://www.advancedspinalcare.pt/bookings">Marcar em Lisboa</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=38.7255835,-9.1488177" target="_blank" rel="noopener">Abrir no Maps</a>
+        </div>
+      </article>
+      <article class="clinic rv">
+        <div>
+          <h3>Parede</h3>
+          <p class="sub">Linha de Cascais</p>
+        </div>
+        <address>Praça Mário Azevedo Gomes, 270 B, 2775-240 Parede</address>
+        <div class="hours" aria-label="Horário da Parede">
+          <div><span>Segunda</span><b>—</b></div>
+          <div class="on"><span>Terça</span><b>09h00–13h30 · 15h30–19h00</b></div>
+          <div><span>Quarta</span><b>—</b></div>
+          <div class="on"><span>Quinta</span><b>09h00–13h30 · 15h30–19h00</b></div>
+          <div><span>Sábado</span><b>Só por marcação</b></div>
+        </div>
+        <p class="how">A poucos minutos da estação de Parede, na linha de Cascais, com autocarros locais e estacionamento fácil. Conveniente para Carcavelos, São Pedro, Estoril e Cascais, sem entrar em Lisboa.</p>
+        <div class="chips" aria-label="Tratado na Parede"><span>Dor lombar</span><span>Dor cervical</span><span>Dor ciática</span><span>Lesões desportivas</span><span>Surf e corrida</span><span>Postura das crianças</span></div>
+        <div class="acts">
+          <a class="btn btn-clay" href="https://www.advancedspinalcare.pt/bookings">Marcar na Parede</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=38.6919405,-9.3580618" target="_blank" rel="noopener">Abrir no Maps</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="depoimentos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Depoimentos</p>
+        <h2 class="rv">Nas suas <em>próprias palavras</em></h2>
+      </div>
+      <p class="intro rv">Depoimentos filmados de clientes da clínica, em português e em inglês.</p>
+    </div>
+    <div class="vids">
+      <figure class="rv"><img src="img/ines.jpg" alt="Inês a gravar o seu depoimento" width="854" height="480" loading="lazy"><figcaption><b>Inês</b><span>36 anos · em português</span></figcaption></figure>
+      <figure class="rv"><img src="img/bianca.jpg" alt="Bianca a gravar o seu depoimento" width="854" height="480" loading="lazy"><figcaption><b>Bianca</b><span>37 anos · em inglês</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="perguntas">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Perguntas frequentes</p>
+        <h2 class="rv">Preços, horários, <em>segurança</em></h2>
+      </div>
+      <p class="intro rv">Se a sua pergunta não estiver aqui, ligue +351 210 210 194 e pergunte em qualquer língua, a qualquer hora.</p>
+    </div>
+    <div class="faq">
+      <details class="rv"><summary>O que acontece na primeira consulta?</summary><p>Preenche um formulário com os seus dados, explica a razão da visita e o historial dos sintomas, faz um exame físico para chegar a um diagnóstico, e apresenta raios-X ou outros exames que tenha. O diagnóstico, o prognóstico e o plano de tratamento são explicados. Com o seu consentimento, e se o quiroprático considerar adequado, recebe o primeiro tratamento.</p></details>
+      <details class="rv"><summary>O que levar à primeira consulta?</summary><p>Só na primeira consulta, será pedido que fique em roupa interior ou calções para que as costas possam ser observadas; às senhoras é dado um robe. Traga um par de calções e quaisquer exames relevantes.</p></details>
+      <details class="rv"><summary>De quantas consultas vou precisar?</summary><p>Depende do que pretende do tratamento e de si. Só para alívio da dor, geralmente entre 2 e 15 tratamentos. A idade, o historial e o estilo de vida contam: os jovens costumam precisar de menos, um historial longo demora mais, e as pessoas ativas resolvem mais depressa do que as sedentárias. Isto é explicado na consulta inicial.</p></details>
+      <details class="rv"><summary>Quanto tempo duram as consultas?</summary><p>As consultas iniciais levam 30 a 60 minutos. As consultas de seguimento levam 10 a 20 minutos. Um ajuste quiroprático leva menos de um segundo, e por isso vários podem ser feitos em poucos minutos.</p></details>
+      <details class="rv"><summary>O tratamento dói?</summary><p>Geralmente não. Algumas técnicas podem causar um desconforto ligeiro e breve, e as técnicas são adaptadas a pacientes muito jovens ou idosos. Ocasionalmente há algum desconforto até 24 horas depois do primeiro ou segundo tratamento, como voltar a fazer exercício depois de muito tempo.</p></details>
+      <details class="rv"><summary>A quiroprática é segura?</summary><p>É amplamente reconhecida como uma das terapias não invasivas e sem medicação mais seguras para dor nas costas, cervical, articular, dores de cabeça e outras queixas neuromusculoesqueléticas. Nenhum tratamento é totalmente isento de efeitos adversos, mas os riscos são muito pequenos.</p></details>
+      <details class="rv"><summary>Fisio, osteo ou quiro?</summary><p>Terapeutas diferentes chegam frequentemente a diagnósticos diferentes. A quiroprática normalmente diagnostica a fixação articular e trata-a com ajustes; a fisioterapia tende para o músculo e tecidos moles; a osteopatia usa um leque mais amplo de mobilizações. Com febre, trauma, perda de peso ou dor noturna, primeiro o seu médico: encaminhamos.</p></details>
+      <details class="rv"><summary>A quiroprática é coberta por seguro?</summary><p>Com seguro português, tanto quanto sabemos não, mas é melhor confirmar com a sua seguradora. Com seguro internacional, é possível, depende do país, da companhia e da apólice.</p></details>
+      <details class="rv"><summary>Como marco, cancelo ou remarco?</summary><p>Online, no botão Marcar de qualquer página. Ou ligue +351 210 210 194 e fale com a Zyra, a receção com IA, em qualquer língua, 24 horas por dia; também por WhatsApp, com o seu nome, a hora marcada e se pretende cancelar ou remarcar.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker rv">Tratamento no mesmo dia</p>
+      <h2 class="rv">Descubra hoje como a quiroprática pode melhorar a sua vida</h2>
+      <p class="intro rv">Marque online a qualquer hora, ou fale com a Zyra, a receção com IA da clínica, em qualquer língua, 24 horas por dia, 365 dias por ano.</p>
+      <div class="ctas rv"><a class="btn btn-clay" href="https://www.advancedspinalcare.pt/bookings">Marcar consulta</a></div>
+    </div>
+    <div class="chs">
+      <a class="ch rv" href="tel:+351210210194"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Clínica · Zyra 24/7</small><b>+351 210 210 194</b></span></a>
+      <a class="ch rv" href="https://wa.me/351210210194" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span><small>WhatsApp · voz ou texto</small><b>Enviar mensagem</b></span></a>
+      <a class="ch rv" href="tel:+351914105094"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Diretamente ao quiroprático · chamada, SMS, WhatsApp</small><b>+351 914 105 094</b></span></a>
+      <a class="ch rv" href="https://www.google.com/maps/search/?api=1&amp;query=38.7255835,-9.1488177" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Lisboa · seg, qua, sex</small><b>Praça Marquês de Pombal, 14, Sala 221</b></span></a>
+      <a class="ch rv" href="https://www.google.com/maps/search/?api=1&amp;query=38.6919405,-9.3580618" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Parede · ter, qui</small><b>Praça Mário Azevedo Gomes, 270 B</b></span></a>
+      <a class="ch rv" href="https://www.instagram.com/advanced.spinal.care/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><small>Instagram</small><b>@advanced.spinal.care</b></span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#" aria-label="Advanced Spinal Care, voltar ao início"><img src="img/logo.png" alt="" width="192" height="192" loading="lazy"><b>Advanced Spinal Care</b></a>
+      <address>Lisboa · Parede · <a href="tel:+351210210194">+351 210 210 194</a></address>
+      <p>© 2026 Advanced Spinal Care</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da Advanced Spinal Care. Fotos e textos do site advancedspinalcare.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351210210194"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351210210194" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+  <a class="go" href="https://www.advancedspinalcare.pt/bookings">Marcar</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+})();
+</script>
+</body>
+</html>
