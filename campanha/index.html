@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escola de Condução Campanhã · Ligeiros e motociclos no Porto</title>
+<meta name="description" content="Escola de Condução Campanhã, na Rua Pinto Bessa, no Porto: motociclos (A1, A2, A), ligeiros (B), aulas de treino para quem tem medo de conduzir, revalidação e 2.ª via da carta.">
+<meta name="theme-color" content="#2b1670">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/carros-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/carros.webp" media="(min-width:761px)">
+<style>
+:root{
+  --p:#3a1d8e; --p-d:#2b1670; --p-3:#1c0e4d; --p-xl:#f1edfb;
+  --o:#f28c00; --o-d:#d97a00;
+  --ink:#1d1a2b; --muted:#5c5870; --muted-d:#cfc8ea;
+  --paper:#f7f6fb; --line:#e3e0ef;
+  --r:16px;
+  --head:"Outfit",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+
+.ribbon{background:var(--p-3);color:#cfc8ea;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-o{background:var(--o);color:#1f1300}
+.btn-o:hover{background:var(--o-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--p-d)}
+
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 6px 20px -16px rgba(28,14,77,.5)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:62px;flex:none}
+.brand span{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand b{font-family:var(--head);font-weight:800;font-size:22px;color:var(--p);letter-spacing:.02em}
+.brand small{font-size:11.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--p)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--p)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:50px}.brand b{font-size:19px}.brand small{font-size:10px;letter-spacing:.03em}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--p-3);isolation:isolate;overflow:hidden;min-height:min(84svh,700px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:55% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,14,77,.05) 0%,rgba(28,14,77,.55) 45%,rgba(28,14,77,.95) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(28,14,77,.95) 0%,rgba(28,14,77,.7) 42%,rgba(28,14,77,.05) 80%)}}
+.hero .wrap{padding:120px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffd9a6}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--o);flex:none}
+.hero h1{font-size:clamp(34px,6.2vw,62px);margin:16px 0;max-width:14ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#e6e1f6}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--p)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;color:#fff}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid var(--o);padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(18px,2.8vw,23px);line-height:1.15}
+.facts span{font-size:14.5px;color:#d8d1f2}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--o-d)}
+.sec h2{font-size:clamp(28px,4.6vw,44px);margin-top:10px;color:var(--p-d)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.cats{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1040px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.tag{align-self:flex-start;background:var(--p);color:#fff;font-family:var(--head);font-weight:700;font-size:16px;padding:4px 12px;border-radius:999px}
+.cat h3{font-size:21px;color:var(--p-d)}
+.cat p{color:var(--muted);font-size:15.5px}
+.cat .age{margin-top:auto;font-size:14.5px;color:var(--ink);background:var(--p-xl);border-radius:10px;padding:8px 12px}
+.photos2{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);margin-top:28px}
+@media (min-width:700px){.photos2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.photos2 img{width:100%;border-radius:var(--r);aspect-ratio:16/10;object-fit:cover}
+.docs{margin-top:22px;background:#fff7ea;border-radius:var(--r);padding:20px 24px;border:1px solid #f6dfb9}
+.docs h3{font-size:19px;color:var(--p-d)}
+.docs p{margin-top:8px;color:#4c3b1e;font-size:15.5px}
+
+.fear{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.fear{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.fear img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.chips li{background:var(--p-xl);color:var(--p-d);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+.fear .note{margin-top:20px;font-weight:600;color:var(--ink)}
+
+.svcs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.card h3{font-size:20px;color:var(--p-d)}
+.card p{margin-top:8px;color:var(--muted);font-size:15.5px}
+
+.mvv{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:34px}
+@media (min-width:860px){.mvv{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mvv div{background:#fff;border-radius:var(--r);padding:22px 24px;border:1px solid var(--line);min-width:0}
+.mvv h3{font-size:18px;color:var(--o-d);text-transform:uppercase;letter-spacing:.08em}
+.mvv p{margin-top:8px;color:var(--muted);font-size:15.5px}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal img:first-child{grid-column:span 2}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal img:first-child{grid-column:span 2;grid-row:span 2}}
+.gal img{border-radius:12px;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+
+.dark{background:var(--p-3);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ffc36e}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--o)}
+.ch svg{width:24px;height:24px;color:#ffc36e;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.addr{margin-top:22px;color:var(--muted-d);font-size:15.5px}
+.addr a{color:#fff}
+.hrs{margin-top:18px;color:var(--muted-d);font-size:15.5px}
+.hrs b{color:#fff;font-weight:600}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--o)}
+.qf h3{font-size:25px;color:var(--p-d)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d6d2e6;border-radius:10px;background:#fbfaff;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--p);outline:none;box-shadow:0 0 0 3px rgba(58,29,142,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#140a38;color:#cfc8ea;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:90px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #2b1f5e;font-size:13px;color:#9b93bf}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;color:var(--p-d);border:1.5px solid #d6d2e6;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--o);border-color:var(--o);color:#1f1300}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Escola de Condução Campanhã</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Escola de Condução Campanhã, início"><img src="img/logo.webp" alt="" width="360" height="296"><span><b>CAMPANHÃ</b><small>Escola de condução</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#categorias">Categorias</a>
+      <a href="#treino">Aulas de treino</a>
+      <a href="#cartas">Cartas</a>
+      <a href="#escola">A escola</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351225371767">225 371 767</a>
+    <a class="btn btn-o" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/carros-m.webp">
+    <img src="img/carros.webp" alt="Dois carros de instrução da Escola de Condução Campanhã" width="1000" height="562" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Ligeiros e motociclos · Porto</p>
+    <h1>Deixe-se conduzir pela nossa experiência</h1>
+    <p class="lead">Escola de condução na Rua Pinto Bessa, em Campanhã. Cartas de mota (A1, A2, A) e de carro (B), aulas de treino para todos os condutores e tratamos da revalidação da carta.</p>
+    <div class="ctas">
+      <a class="btn btn-o" href="#contacto">Pedir inscrição</a>
+      <a class="btn btn-line" href="tel:+351225371767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 225 371 767</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>A1 · A2 · A · B</b><span>Motociclos e ligeiros</span></li>
+    <li><b>Aulas de treino</b><span>Para todos os condutores</span></li>
+    <li><b>Até às 21h</b><span>Secretaria à 3.ª e à 5.ª feira</span></li>
+    <li><b>Sábado de manhã</b><span>Das 9h00 às 12h30</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="categorias">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Categorias de ensino</p>
+      <h2>Que carta quer tirar?</h2>
+      <p class="intro">Ensino teórico e prático com uma equipa com vasta experiência na condução de ligeiros e motociclos.</p>
+    </div>
+    <div class="cats">
+      <article class="cat"><span class="tag">A1</span><h3>Motociclos até 125 cm³</h3><p>E triciclos até 15 kW.</p><p class="age">A partir dos 16 anos, com autorização escrita dos pais</p></article>
+      <article class="cat"><span class="tag">A2</span><h3>Motociclos até 35 kW</h3><p>O passo seguinte para motos de maior potência.</p><p class="age">A partir dos 18 anos</p></article>
+      <article class="cat"><span class="tag">A</span><h3>Motociclos</h3><p>Sem limite de potência.</p><p class="age">24 anos, ou 2 anos de carta A2</p></article>
+      <article class="cat"><span class="tag">B</span><h3>Ligeiros</h3><p>Automóveis ligeiros, reboque até 750 kg e, com mais de 25 anos, motociclos até 125 cm³.</p><p class="age">A partir dos 18 anos</p></article>
+    </div>
+    <div class="photos2">
+      <img src="img/motos-m.webp" alt="Três motas de instrução da escola" width="760" height="507" loading="lazy">
+      <img src="img/sala-m.webp" alt="Sala de teoria com projetor" width="760" height="407" loading="lazy">
+    </div>
+    <div class="docs">
+      <h3>O que traz para a inscrição</h3>
+      <p>1 fotografia, atestado médico, Cartão de Cidadão e contribuinte. Na categoria A1 junta-se a certidão de nascimento e, se for menor, a declaração dos pais.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="treino">
+  <div class="wrap fear">
+    <img src="img/secretaria-m.webp" alt="Secretaria da escola com a montra para a rua" width="760" height="483" loading="lazy">
+    <div>
+      <p class="kicker">Aulas de treino</p>
+      <h2>Não deixe de conduzir por medo</h2>
+      <p class="intro">Temos aulas de treino para todos os condutores. Quando se senta ao volante sente:</p>
+      <ul class="chips">
+        <li>tremores</li><li>boca seca</li><li>ritmo cardíaco acelerado</li><li>vertigens</li><li>dores de barriga</li><li>músculos tensos</li>
+      </ul>
+      <p class="note">Este distúrbio aparece em muitos condutores. Fale connosco e marcamos as aulas ao seu ritmo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cartas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Cartas de condução</p>
+      <h2>Tratamos da sua carta aqui</h2>
+      <p class="intro">O IMT permite que a Escola de Condução Campanhã trate destes processos, sem ir a outro lado.</p>
+    </div>
+    <div class="svcs">
+      <div class="card"><h3>Revalidação</h3><p>Pode revalidar até 6 meses antes do aniversário. Carta caducada dá coima.</p></div>
+      <div class="card"><h3>Alteração de elementos</h3><p>Mudança de dados da carta.</p></div>
+      <div class="card"><h3>2.ª via</h3><p>Se perdeu a carta ou ficou danificada.</p></div>
+      <div class="card"><h3>Substituição</h3><p>Troca da carta de condução.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="escola">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">A escola</p>
+      <h2>Uma referência local pela qualidade do ensino</h2>
+      <p class="intro">Apostamos na formação de condutores responsáveis e cientes do seu papel na estrada, com um ensino que desenvolve uma condução segura.</p>
+    </div>
+    <div class="gal">
+      <img src="img/rececao-m.webp" alt="Receção da escola com o mural de um carro amarelo" width="760" height="483" loading="lazy">
+      <img src="img/entrada-m.webp" alt="Entrada da escola vista de dentro" width="760" height="505" loading="lazy">
+      <img src="img/computadores-m.webp" alt="Computadores para testes de código" width="760" height="506" loading="lazy">
+      <img src="img/gabinete-m.webp" alt="Gabinete com mesa de reuniões" width="500" height="651" loading="lazy">
+      <img src="img/sala-m.webp" alt="Sala de teoria" width="760" height="407" loading="lazy">
+    </div>
+    <div class="mvv">
+      <div><h3>Missão</h3><p>Formar condutores responsáveis, com aptidões e comportamentos baseados numa condução segura.</p></div>
+      <div><h3>Visão</h3><p>Ser uma escola de referência local, bem-sucedida pela qualidade do ensino que ministra.</p></div>
+      <div><h3>Valores</h3><p>Competência, disponibilidade, profissionalismo, qualidade e responsabilidade.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Inscrições</p>
+      <h2>Fale connosco</h2>
+      <p class="intro">Ligue ou deixe o pedido no formulário. Respondemos com os passos para a sua categoria.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351225371767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>225 371 767</b></span></a>
+        <a class="ch" href="tel:+351964334915"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>964 334 915</b></span></a>
+        <a class="ch" href="tel:+351912324371"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>912 324 371</b></span></a>
+        <a class="ch" href="mailto:geral@escoladeconducaocampanha.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@escoladeconducaocampanha.pt</b></span></a>
+      </div>
+      <p class="addr">R. Pinto Bessa, 215 · 4300-431 Porto · <a href="https://www.google.com/maps/search/?api=1&amp;query=Escola%20de%20Condu%C3%A7%C3%A3o%20Campanh%C3%A3%2C%20Rua%20Pinto%20Bessa%20215%2C%20Porto" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      <p class="hrs"><b>Secretaria:</b> 2.ª a 6.ª, 9h00–13h00 e 14h30–20h00 (3.ª e 5.ª até às 21h00) · Sábado, 9h00–12h30</p>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de inscrição</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Categoria
+        <select name="categoria">
+          <option>B · Ligeiros</option>
+          <option>A1 · Motociclos até 125 cm³</option>
+          <option>A2 · Motociclos</option>
+          <option>A · Motociclos</option>
+          <option>Aulas de treino</option>
+          <option>Revalidação / 2.ª via / substituição</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Horário que lhe dá jeito, dúvidas..."></textarea></label>
+      <button class="btn btn-o" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Escola de Condução Campanhã" width="360" height="296" loading="lazy">
+      <p><a href="tel:+351225371767">225 371 767</a> · <a href="tel:+351964334915">964 334 915</a> · <a href="mailto:geral@escoladeconducaocampanha.pt">geral@escoladeconducaocampanha.pt</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Escola de Condução Campanhã. Fotos e textos do site escoladeconducaocampanha.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351225371767"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@escoladeconducaocampanha.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nCategoria: '+v('categoria')+'\n\n'+v('mensagem');
+  location.href='mailto:geral@escoladeconducaocampanha.pt?subject='+encodeURIComponent('Pedido de inscrição — '+v('categoria'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

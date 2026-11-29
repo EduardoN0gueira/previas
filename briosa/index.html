@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escola de Condução Briosa · Coimbra</title>
+<meta name="description" content="Escola de Condução Briosa, na Rua Carlos Seixas, em Coimbra: ciclomotor, motociclos, ligeiros e pesados, centro de formação CAM e TCC reconhecido pelo IMT e revalidação da carta.">
+<meta name="theme-color" content="#24262c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/frota-m.webp">
+<style>
+:root{
+  --c:#24262c; --c-2:#33363e; --c-3:#17181c;
+  --a:#f5a800; --a-d:#d99400; --a-xl:#fff6e0;
+  --v:#5b2a86;
+  --ink:#1c1d22; --muted:#5d606a; --muted-d:#c4c6cd;
+  --paper:#f7f6f3; --line:#e6e3dc;
+  --r:16px;
+  --head:"Sora",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.12;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+
+.ribbon{background:var(--c-3);color:#c4c6cd;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-a{background:var(--a);color:#1f1600}
+.btn-a:hover{background:var(--a-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--c)}
+
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 6px 20px -16px rgba(0,0,0,.45)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+.brand img{width:112px;flex:none}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--v)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--c)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:96px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{background:var(--c);color:#fff;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;border:46px solid rgba(245,168,0,.12)}
+.hero .wrap{position:relative;display:grid;gap:34px;grid-template-columns:minmax(0,1fr);padding:48px 0 56px;align-items:center}
+@media (min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;padding:80px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--a)}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--a);flex:none}
+.hero h1{font-size:clamp(34px,5.6vw,58px);margin:16px 0}
+.hero h1 em{font-style:normal;color:var(--a)}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:#dcdde2}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;border-radius:20px;aspect-ratio:4/3;object-fit:cover;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.hero figcaption{position:absolute;left:14px;bottom:14px;background:rgba(23,24,28,.85);color:#fff;font-size:14px;padding:8px 12px;border-radius:10px;max-width:calc(100% - 28px)}
+
+.facts{background:var(--a)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;color:#1f1600}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid #1f1600;padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(17px,2.6vw,22px);line-height:1.15}
+.facts span{font-size:14.5px;color:#4a3a10}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--v)}
+.sec h2{font-size:clamp(28px,4.4vw,42px);margin-top:10px;color:var(--c)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.fleet{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.fleet{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.fleet{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.veh{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.veh img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.veh div{padding:16px 18px 18px}
+.veh .tag{display:inline-block;background:var(--c);color:var(--a);font-family:var(--head);font-weight:700;font-size:14px;padding:3px 10px;border-radius:8px}
+.veh h3{font-size:19px;margin-top:8px;color:var(--c)}
+.cats-line{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.cats-line span{background:var(--a-xl);border:1px solid #f3dda5;color:#3d2e05;font-weight:600;font-size:15px;padding:6px 14px;border-radius:999px}
+
+.form-wrap{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.form-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.form-wrap>img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}
+.cards{display:grid;gap:12px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+.card h3{font-size:18px;color:var(--c)}
+.card p{margin-top:4px;color:var(--muted);font-size:15.5px}
+
+.rooms{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.room{min-width:0}
+.room img{width:100%;border-radius:var(--r);aspect-ratio:4/3;object-fit:cover}
+.room h3{font-size:20px;margin-top:14px;color:var(--c)}
+.room p{color:var(--muted);font-size:15.5px;margin-top:4px}
+.time{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:40px}
+@media (min-width:760px){.time{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.time div{border-top:3px solid var(--a);padding-top:14px;min-width:0}
+.time b{font-family:var(--head);font-size:26px;color:var(--c)}
+.time p{color:var(--muted);font-size:15.5px;margin-top:4px}
+
+.dark{background:var(--c);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--a)}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--a)}
+.ch svg{width:24px;height:24px;color:var(--a);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.addr{margin-top:22px;color:var(--muted-d);font-size:15.5px}
+.addr a{color:#fff}
+.place{margin-top:22px;border-radius:var(--r);overflow:hidden}
+.place img{width:100%;aspect-ratio:16/9;object-fit:cover}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--a)}
+.qf h3{font-size:25px;color:var(--c)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d9d6cf;border-radius:10px;background:#fbfaf8;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--v);outline:none;box-shadow:0 0 0 3px rgba(91,42,134,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:var(--c-3);color:#c4c6cd;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .lg{background:#fff;border-radius:10px;padding:8px 12px}
+.foot .lg img{width:100px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #2c2e35;font-size:13px;color:#8d9099}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;color:var(--c);border:1.5px solid #d9d6cf;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--a);border-color:var(--a);color:#1f1600}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Escola de Condução Briosa</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Escola de Condução Briosa, início"><img src="img/logo.webp" alt="Escola de Condução Briosa" width="139" height="86"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#cartas">Cartas</a>
+      <a href="#formacao">CAM e TCC</a>
+      <a href="#escola">A escola</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351239401452">239 401 452</a>
+    <a class="btn btn-a" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Escola de condução · Coimbra</p>
+      <h1>Dedicação e <em>Competência</em> ao volante</h1>
+      <p class="lead">Na Rua Carlos Seixas, em Coimbra. Ensinamos a conduzir motociclos, ligeiros e pesados, formamos motoristas profissionais (CAM e TCC) e tratamos da revalidação da sua carta.</p>
+      <div class="ctas">
+        <a class="btn btn-a" href="#contacto">Pedir inscrição</a>
+        <a class="btn btn-line" href="tel:+351239401452"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 239 401 452</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/frota-m.webp" alt="Dois Peugeot de instrução da Briosa, um laranja e um azul" width="720" height="540" fetchpriority="high">
+      <figcaption>Viaturas de instrução da Briosa</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>AM a C</b><span>Do ciclomotor ao pesado</span></li>
+    <li><b>CAM e TCC</b><span>Centro de formação reconhecido pelo IMT</span></li>
+    <li><b>2 salas</b><span>24 e 32 lugares</span></li>
+    <li><b>Membro da ANIECA</b><span>Associação das escolas de condução</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="cartas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Cartas de condução</p>
+      <h2>Aprenda na viatura em que vai fazer exame</h2>
+      <p class="intro">Cada categoria tem a sua viatura de instrução, identificada com as cores da escola.</p>
+      <div class="cats-line"><span>AM</span><span>A1</span><span>A2</span><span>A</span><span>B</span><span>C</span></div>
+    </div>
+    <div class="fleet">
+      <article class="veh"><img src="img/clio-m.webp" alt="Renault Clio de instrução" width="720" height="540" loading="lazy"><div><span class="tag">B</span><h3>Renault Clio 1.5 dCi</h3></div></article>
+      <article class="veh"><img src="img/juke-m.webp" alt="Nissan Juke de instrução" width="720" height="540" loading="lazy"><div><span class="tag">B</span><h3>Nissan Juke 1.5 dCi</h3></div></article>
+      <article class="veh"><img src="img/peugeot-m.webp" alt="Peugeot 207 vermelho de instrução" width="720" height="540" loading="lazy"><div><span class="tag">B</span><h3>Peugeot 207</h3></div></article>
+      <article class="veh"><img src="img/moto-a-m.webp" alt="Yamaha XJ600 de instrução" width="720" height="540" loading="lazy"><div><span class="tag">A</span><h3>Yamaha XJ600</h3></div></article>
+      <article class="veh"><img src="img/moto-a2-m.webp" alt="Honda NX400 Falcon de instrução" width="720" height="540" loading="lazy"><div><span class="tag">A2</span><h3>Honda NX400 Falcon</h3></div></article>
+      <article class="veh"><img src="img/moto-a1-m.webp" alt="Honda XLR125 de instrução" width="720" height="540" loading="lazy"><div><span class="tag">A1</span><h3>Honda XLR125</h3></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="formacao">
+  <div class="wrap form-wrap">
+    <img src="img/pesado-m.webp" alt="Camião de instrução da Briosa" width="900" height="675" loading="lazy">
+    <div>
+      <p class="kicker">Centro de formação</p>
+      <h2>Para quem conduz por profissão</h2>
+      <p class="intro">Desde 2008 o centro de formação da Briosa é reconhecido pelo IMT.</p>
+      <div class="cards">
+        <div class="card"><h3>CAM</h3><p>Certificado de Aptidão para Motorista.</p></div>
+        <div class="card"><h3>TCC</h3><p>Transporte Coletivo de Crianças.</p></div>
+        <div class="card"><h3>Pesados de mercadorias</h3><p>Carta da categoria C.</p></div>
+        <div class="card"><h3>Revalidação da carta</h3><p>Tratamos do processo na escola.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="escola">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">A escola</p>
+      <h2>Instalações pensadas para aprender</h2>
+      <p class="intro">A Briosa é da Carvalho, Brites &amp; Pires, Lda., com receção, sala de instrução teórica e sala de exames na Rua Carlos Seixas.</p>
+    </div>
+    <div class="rooms">
+      <div class="room"><img src="img/sala1-m.webp" alt="Sala 1, de instrução teórica" width="720" height="540" loading="lazy"><h3>Sala 1 · 24 lugares</h3><p>Instrução teórica.</p></div>
+      <div class="room"><img src="img/sala2-m.webp" alt="Sala 2, de exames e instrução teórica" width="720" height="540" loading="lazy"><h3>Sala 2 · 32 lugares</h3><p>Exames e instrução teórica.</p></div>
+    </div>
+    <div class="time">
+      <div><b>1999</b><p>Criação da empresa Carvalho, Brites &amp; Pires, Lda.</p></div>
+      <div><b>2002</b><p>Início da atividade da escola.</p></div>
+      <div><b>2008</b><p>Centro de formação TCC reconhecido pelo IMT.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Inscrições</p>
+      <h2>Fale connosco</h2>
+      <p class="intro">Ligue, escreva ou passe pela escola. Dizemos-lhe os documentos e os passos para a sua categoria.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351239401452"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>239 401 452 · 239 050 214</b></span></a>
+        <a class="ch" href="tel:+351913002798"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>913 002 798</b></span></a>
+        <a class="ch" href="mailto:mail@ecbriosa.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>mail@ecbriosa.com</b></span></a>
+      </div>
+      <p class="addr">Rua Carlos Seixas, n.º 163 · 3030-177 Coimbra · <a href="https://www.google.com/maps/search/?api=1&amp;query=Escola%20de%20Condu%C3%A7%C3%A3o%20Briosa%2C%20Rua%20Carlos%20Seixas%20163%2C%20Coimbra" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      <div class="place"><img src="img/fachada-m.webp" alt="Entrada da Escola de Condução Briosa" width="720" height="540" loading="lazy"></div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de inscrição</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Interesse
+        <select name="interesse">
+          <option>B · Ligeiros</option>
+          <option>AM / A1 / A2 / A · Motociclos</option>
+          <option>C · Pesados de mercadorias</option>
+          <option>CAM</option>
+          <option>TCC</option>
+          <option>Revalidação da carta</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Dúvidas, horário que lhe dá jeito..."></textarea></label>
+      <button class="btn btn-a" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="lg"><img src="img/logo.webp" alt="Escola de Condução Briosa" width="139" height="86" loading="lazy"></span>
+      <p><a href="tel:+351239401452">239 401 452</a> · <a href="mailto:mail@ecbriosa.com">mail@ecbriosa.com</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Escola de Condução Briosa. Fotos e textos do site ecbriosa.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351239401452"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:mail@ecbriosa.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nInteresse: '+v('interesse')+'\n\n'+v('mensagem');
+  location.href='mailto:mail@ecbriosa.com?subject='+encodeURIComponent('Pedido de inscrição — '+v('interesse'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

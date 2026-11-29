@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escola de Condução Costa Cabral · Porto, desde 1978</title>
+<meta name="description" content="Escola de Condução Costa Cabral, na Rua de Costa Cabral, no Porto, desde 1978: motociclos (A1, A2, A) e ligeiros (B), formação para encartados, revalidação e documentação.">
+<meta name="theme-color" content="#1d3b1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/frota-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/frota.webp" media="(min-width:761px)">
+<style>
+:root{
+  --g:#3fa535; --g-d:#2f8a27; --g-xl:#eef8ea;
+  --dk:#16251a; --dk-2:#1d3b1f;
+  --ink:#1b201c; --muted:#59615a; --muted-d:#c7d3c8;
+  --paper:#f6f8f5; --line:#e0e6df;
+  --r:14px;
+  --head:"Barlow Condensed",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.05;margin:0;letter-spacing:.005em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+
+.ribbon{background:#0d160f;color:#c4d0c5;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-g{background:var(--g);color:#fff}
+.btn-g:hover{background:var(--g-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--dk)}
+
+.top{position:sticky;top:0;z-index:40;background:var(--dk);border-bottom:3px solid var(--g)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:70px}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:#fff;line-height:1;min-width:0}
+.brand b{font-family:var(--head);font-size:27px;letter-spacing:.04em;text-transform:uppercase}
+.brand small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9fd497;margin-top:4px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:#dfe8df}
+.nav a:hover{color:#9fd497}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:#fff}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand b{font-size:22px}.brand small{font-size:10px;letter-spacing:.14em}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--dk);isolation:isolate;overflow:hidden;min-height:min(84svh,700px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,22,15,.05) 0%,rgba(13,22,15,.5) 42%,rgba(13,22,15,.94) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(13,22,15,.95) 0%,rgba(13,22,15,.72) 40%,rgba(13,22,15,.05) 78%)}}
+.hero .wrap{padding:120px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#d4ecd0}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--g);flex:none}
+.hero h1{font-size:clamp(40px,7vw,72px);margin:16px 0;max-width:13ch;text-transform:uppercase}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#e2eae2}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--g);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(22px,3.4vw,30px);line-height:1.05;text-transform:uppercase}
+.facts span{font-size:14.5px;color:#eaf6e7}
+
+section{scroll-margin-top:74px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--g-d)}
+.sec h2{font-size:clamp(34px,5.2vw,54px);margin-top:10px;color:var(--dk);text-transform:uppercase}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.cats{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cat img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.cat .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:flex-start;background:var(--dk);color:#fff;font-family:var(--head);font-weight:700;font-size:17px;padding:3px 11px;border-radius:7px;letter-spacing:.04em}
+.cat h3{font-size:28px;color:var(--dk);text-transform:uppercase}
+.cat p{color:var(--muted);font-size:15.5px}
+.cat ul{margin:0;padding-left:18px;font-size:15px}
+.cat li{margin:3px 0}
+.docs{margin-top:28px;background:var(--g-xl);border-radius:var(--r);padding:22px 24px;border-left:5px solid var(--g)}
+.docs h3{font-size:24px;color:var(--dk);text-transform:uppercase}
+.docs p{margin-top:8px;color:#384238;font-size:15.5px}
+
+.school{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.school{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.ph{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ph img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.ph img:first-child{grid-column:span 2;aspect-ratio:2/1}
+.quote{margin-top:22px;padding:18px 20px;background:var(--paper);border-radius:12px;color:#384238;font-size:16px}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--g);margin-top:2px}
+
+.svcs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0;border-top:4px solid var(--g)}
+.card h3{font-size:24px;color:var(--dk);text-transform:uppercase}
+.card p{margin-top:8px;color:var(--muted);font-size:15.5px}
+
+.hours{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
+.hours table{width:100%;border-collapse:collapse;font-size:15px;min-width:0}
+.hours th,.hours td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.hours th{font-weight:600;color:var(--dk);background:var(--g-xl)}
+.hours tr:last-child td{border-bottom:0}
+@media (max-width:560px){.hours table,.hours tbody,.hours tr,.hours td{display:block}.hours thead{display:none}.hours tr{padding:10px 0;border-bottom:1px solid var(--line)}.hours td{border:0;padding:4px 16px}.hours td::before{content:attr(data-l);display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}}
+.hnote{margin-top:12px;font-size:14.5px;color:var(--muted)}
+
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:34px}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gal img{border-radius:10px;width:100%;aspect-ratio:4/3;object-fit:cover}
+
+.dark{background:var(--dk);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#9fd497}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--g)}
+.ch svg{width:24px;height:24px;color:#9fd497;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.addr{margin-top:22px;color:var(--muted-d);font-size:15.5px}
+.addr a{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--g)}
+.qf h3{font-size:30px;color:var(--dk);text-transform:uppercase}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d3dbd2;border-radius:9px;background:#fafcfa;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--g-d);outline:none;box-shadow:0 0 0 3px rgba(63,165,53,.2)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#0d160f;color:#c4d0c5;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot a{color:#fff}
+.foot .brand b{font-size:24px}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #24352a;font-size:13px;color:#8fa391}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;color:var(--dk);border:1.5px solid #d3dbd2;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--g);border-color:var(--g);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Escola de Condução Costa Cabral</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Escola de Condução Costa Cabral, início"><b>Costa Cabral</b><small>Escola de condução · Porto</small></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#categorias">Categorias</a>
+      <a href="#escola">A escola</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#horario">Horário</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351225511411">225 511 411</a>
+    <a class="btn btn-g" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/frota-m.webp">
+    <img src="img/frota.webp" alt="Frota de carros verdes de instrução da Costa Cabral estacionados em fila" width="1400" height="898" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Escola de condução · Rua de Costa Cabral, Porto</p>
+    <h1>Tire a carta no Porto com quem ensina desde 1978</h1>
+    <p class="lead">Motociclos (A1, A2 e A) e ligeiros (B). Instrutor a dar apoio em todas as aulas teóricas e sala com computadores para treinar os testes.</p>
+    <div class="ctas">
+      <a class="btn btn-g" href="#contacto">Pedir inscrição</a>
+      <a class="btn btn-line" href="tel:+351225511411"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 225 511 411</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 1978</b><span>A preferência de gerações de famílias</span></li>
+    <li><b>A1 · A2 · A · B</b><span>E as combinações A2+B e A+B</span></li>
+    <li><b>Teoria com instrutor</b><span>Apoio em todas as aulas teóricas</span></li>
+    <li><b>Aberto ao sábado</b><span>Secretaria das 10:00 às 13:00</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="categorias">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Categorias de ensino</p>
+      <h2>Moto, carro ou os dois</h2>
+      <p class="intro">Lições teóricas sem limite e lições práticas com veículos da escola. Também pode juntar moto e carro numa só inscrição (A2+B ou A+B).</p>
+    </div>
+    <div class="cats">
+      <article class="cat">
+        <img src="img/moto-verde-m.webp" alt="Mota de instrução verde com a placa L" width="600" height="682" loading="lazy">
+        <div class="tx">
+          <span class="tag">A1</span>
+          <h3>Moto até 125 cm³</h3>
+          <ul>
+            <li>Inscrição e documentação completa</li>
+            <li>Lições teóricas sem limite (mínimo de 32 horas)</li>
+            <li>12 lições práticas e aluguer de viatura de exame</li>
+          </ul>
+        </div>
+      </article>
+      <article class="cat">
+        <img src="img/moto-preta-m.webp" alt="Mota de instrução preta da escola" width="600" height="628" loading="lazy">
+        <div class="tx">
+          <span class="tag">A2 · A</span>
+          <h3>Motociclos</h3>
+          <p>Para quem quer conduzir motos de maior cilindrada. Se já tem carta de condução, a formação específica é de 9 horas.</p>
+        </div>
+      </article>
+      <article class="cat">
+        <img src="img/fachada-m.webp" alt="Edifício da escola, na Rua de Costa Cabral" width="760" height="507" loading="lazy">
+        <div class="tx">
+          <span class="tag">B</span>
+          <h3>Ligeiros</h3>
+          <ul>
+            <li>Lições teóricas sem limite (mínimo de 28 horas)</li>
+            <li>32 lições práticas</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <div class="docs">
+      <h3>Para a inscrição na categoria A1</h3>
+      <p>Cartão de Cidadão, certidão de nascimento e, para menores, autorização de quem exerce o poder paternal. Ligue-nos e dizemos-lhe o que precisa para a sua categoria.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="escola">
+  <div class="wrap school">
+    <div class="ph">
+      <img src="img/sala-m.webp" alt="Sala de teoria com mesas, quadro e televisão" width="760" height="507" loading="lazy">
+      <img src="img/computadores-m.webp" alt="Postos com computador para testes de código" width="760" height="507" loading="lazy">
+      <img src="img/secretaria-m.webp" alt="Secretaria da escola" width="760" height="507" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">A escola</p>
+      <h2>Provas dadas desde 1978</h2>
+      <p class="intro">Temos ao serviço profissionais com grande experiência no setor e dois objetivos: formar condutores com elevada qualidade e cultivar amizades.</p>
+      <p class="quote">“Temos tido ao longo da nossa atividade a preferência de gerações de famílias, que nos dão a certeza de que a amizade não é uma palavra sem sentido.”</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sala de código virtual, um sistema multimédia de ensino teórico</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Computadores para realizar testes teóricos</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Frota própria de carros e motociclos</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Já tem carta?</p>
+      <h2>Também tratamos disso</h2>
+    </div>
+    <div class="svcs">
+      <div class="card"><h3>Aulas para encartados</h3><p>Aulas práticas para quem quer atualizar e renovar os conhecimentos ao volante.</p></div>
+      <div class="card"><h3>Revalidação</h3><p>Revalidação da carta de condução nos prazos da lei.</p></div>
+      <div class="card"><h3>Agência automobilística</h3><p>Tratamos de toda a documentação.</p></div>
+      <div class="card"><h3>Sala virtual</h3><p>Ensino teórico multimédia que substitui o equipamento tradicional.</p></div>
+    </div>
+    <div class="gal">
+      <img src="img/placa-m.webp" alt="Placa da escola com o horário de funcionamento" width="760" height="507" loading="lazy">
+      <img src="img/sala2-m.webp" alt="Sala com mesas e cadeiras azuis" width="760" height="507" loading="lazy">
+      <img src="img/quadro-m.webp" alt="Quadro da frota da Costa Cabral na parede" width="760" height="507" loading="lazy">
+      <img src="img/entrada-m.webp" alt="Entrada da escola com sinalética Costa Cabral" width="500" height="750" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="horario">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Horário</p>
+      <h2>Quando pode vir</h2>
+    </div>
+    <div class="hours">
+      <table>
+        <thead><tr><th>Dias</th><th>Secretaria</th><th>Teoria</th><th>Condução</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Dias"><b>2.ª a 6.ª</b></td><td data-l="Secretaria">09:00–13:00 · 14:00–19:00</td><td data-l="Teoria">10:00–12:00 · 14:00–20:00</td><td data-l="Condução">08:00–13:00 · 14:00–20:00</td></tr>
+          <tr><td data-l="Dias"><b>Sábados</b></td><td data-l="Secretaria">10:00–13:00</td><td data-l="Teoria">11:00–13:00</td><td data-l="Condução">09:00–13:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hnote">Intervalo das 17 às 18 horas.</p>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Inscrições</p>
+      <h2>Diga-nos que carta quer tirar</h2>
+      <p class="intro">Ligue ou deixe o pedido no formulário. Respondemos com os passos e os documentos para a sua categoria.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351225511411"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>225 511 411</b></span></a>
+        <a class="ch" href="tel:+351938906769"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>938 906 769</b></span></a>
+        <a class="ch" href="tel:+351918505861"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>918 505 861</b></span></a>
+        <a class="ch" href="mailto:ec-costacabral@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>ec-costacabral@hotmail.com</b></span></a>
+      </div>
+      <p class="addr">Rua de Costa Cabral, 279, 1.º<br>4200-222 Porto · <a href="https://www.google.com/maps/search/?api=1&amp;query=41.163933%2C-8.601572" target="_blank" rel="noopener">Abrir no mapa</a></p>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de inscrição</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Categoria
+        <select name="categoria">
+          <option>B · Ligeiros</option>
+          <option>A1 · Moto até 125 cm³</option>
+          <option>A2 · Motociclos</option>
+          <option>A · Motociclos</option>
+          <option>A2+B ou A+B · Moto e carro</option>
+          <option>Aulas para encartados</option>
+          <option>Revalidação / documentação</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Horário que lhe dá jeito, dúvidas sobre documentos..."></textarea></label>
+      <button class="btn btn-g" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#"><b>Costa Cabral</b><small>Escola de condução · Porto</small></a>
+      <p><a href="tel:+351225511411">225 511 411</a> · <a href="tel:+351938906769">938 906 769</a> · <a href="mailto:ec-costacabral@hotmail.com">ec-costacabral@hotmail.com</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Escola de Condução Costa Cabral. Fotos e textos do site ec-costacabral.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351225511411"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:ec-costacabral@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nCategoria: '+v('categoria')+'\n\n'+v('mensagem');
+  location.href='mailto:ec-costacabral@hotmail.com?subject='+encodeURIComponent('Pedido de inscrição — '+v('categoria'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

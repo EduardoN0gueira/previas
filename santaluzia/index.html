@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escolas de Condução Santa Luzia · Viana do Castelo, Darque e Paços de Ferreira</title>
+<meta name="description" content="Escolas de Condução e Centro de Formação Santa Luzia, desde 1985: ciclomotor, motociclos, ligeiros, pesados e reboques, documentação da carta e formação CAM e TCC. Viana do Castelo, Darque e Paços de Ferreira.">
+<meta name="theme-color" content="#0f2f63">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/santaluzia-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/frota.webp" media="(min-width:761px)">
+<style>
+:root{
+  --n:#123a7a; --n-d:#0f2f63; --n-3:#0a1f43; --n-xl:#eef3fb;
+  --g:#e3b23c; --g-d:#c99a26;
+  --ink:#16202f; --muted:#596476; --muted-d:#c3cde0;
+  --paper:#f6f7f9; --line:#e1e5ec;
+  --r:14px;
+  --head:"Archivo",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+
+.ribbon{background:var(--n-3);color:#c3cde0;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-g{background:var(--g);color:#1d1503}
+.btn-g:hover{background:var(--g-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--n-d)}
+
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 6px 20px -16px rgba(10,31,67,.5)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+.brand img{width:96px;flex:none}
+.nav{display:none;gap:24px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--n)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--n)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:82px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--n-3);isolation:isolate;overflow:hidden;min-height:min(86svh,700px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,31,67,.1) 0%,rgba(10,31,67,.45) 40%,rgba(10,31,67,.95) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero picture img{object-position:50% 50%}.hero::after{background:linear-gradient(90deg,rgba(10,31,67,.95) 0%,rgba(10,31,67,.72) 45%,rgba(10,31,67,.1) 85%)}}
+.hero .wrap{padding:150px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f3d58c}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--g);flex:none}
+.hero h1{font-size:clamp(34px,6vw,60px);margin:16px 0;max-width:15ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#dde4f1}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--n)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;color:#fff}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid var(--g);padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(18px,2.8vw,23px);line-height:1.15}
+.facts span{font-size:14.5px;color:#cbd5e8}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--g-d)}
+.sec h2{font-size:clamp(28px,4.6vw,44px);margin-top:10px;color:var(--n-d)}
+.intro{max-width:660px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.cats{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 20px;min-width:0}
+.cat .tag{display:inline-block;font-family:var(--head);font-weight:800;font-size:22px;color:var(--n)}
+.cat p{margin-top:6px;color:var(--muted);font-size:15px}
+.photos3{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:26px}
+.photos3 img{width:100%;border-radius:var(--r);aspect-ratio:4/3;object-fit:cover}
+@media (min-width:760px){.photos3{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.split{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.split img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.list li::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--g);flex:none;margin-top:9px}
+
+.form-cards{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.form-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.card h3{font-size:20px;color:var(--n-d)}
+.card p{margin-top:8px;color:var(--muted);font-size:15.5px}
+.badge{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;background:var(--n-xl);border-radius:var(--r);padding:16px 20px;color:var(--n-d);font-weight:500;font-size:15.5px}
+.badge b{font-family:var(--head)}
+
+.time{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:8px}
+@media (min-width:760px){.time{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.time div{border-top:3px solid var(--g);padding-top:14px;min-width:0}
+.time b{font-family:var(--head);font-size:28px;color:var(--n)}
+.time p{color:var(--muted);font-size:15.5px;margin-top:4px}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px}
+.gal img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.dark{background:var(--n-3);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#f3d58c}
+.dark .intro{color:var(--muted-d)}
+.places{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.places{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.place{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:22px 22px 20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.place h3{font-size:22px}
+.place p{color:var(--muted-d);font-size:15.5px}
+.place .tel{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.place .tel a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;background:#fff;color:var(--n-d);text-decoration:none;font-weight:600;font-size:15px}
+.place .tel svg{width:17px;height:17px;flex:none}
+.place .map{color:#f3d58c;font-size:14.5px}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);margin-top:56px}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:22px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--g)}
+.ch svg{width:24px;height:24px;color:#f3d58c;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--g)}
+.qf h3{font-size:25px;color:var(--n-d)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d3d9e4;border-radius:10px;background:#fafbfd;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--n);outline:none;box-shadow:0 0 0 3px rgba(18,58,122,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#071631;color:#c3cde0;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .lg{background:#fff;border-radius:10px;padding:8px 12px}
+.foot .lg img{width:96px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #1c2c4d;font-size:13px;color:#8e9bb5}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;color:var(--n-d);border:1.5px solid #d3d9e4;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--g);border-color:var(--g);color:#1d1503}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para as Escolas de Condução Santa Luzia</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Escolas de Condução Santa Luzia, início"><img src="img/logo.webp" alt="Santa Luzia, escolas de condução" width="400" height="255"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#cartas">Cartas</a>
+      <a href="#documentacao">Documentação</a>
+      <a href="#formacao">Formação</a>
+      <a href="#grupo">O grupo</a>
+      <a href="#escolas">Escolas</a>
+    </nav>
+    <a class="top-tel" href="tel:+351258828040">258 828 040</a>
+    <a class="btn btn-g" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/santaluzia-m.webp">
+    <img src="img/frota.webp" alt="Viaturas de instrução das Escolas de Condução Santa Luzia" width="1400" height="583" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Desde 1985 · Alto Minho e Paços de Ferreira</p>
+    <h1>Da primeira carta à carta profissional</h1>
+    <p class="lead">Escolas de condução em Viana do Castelo, Darque e Paços de Ferreira, com Centro de Formação certificado. Ciclomotor, motociclos, ligeiros, pesados e reboques, com qualidade, responsabilidade e segurança.</p>
+    <div class="ctas">
+      <a class="btn btn-g" href="#contacto">Pedir inscrição</a>
+      <a class="btn btn-line" href="#escolas">Ver as 3 escolas</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 1985</b><span>Grupo de seis escolas</span></li>
+    <li><b>3 moradas</b><span>Viana, Darque e Paços de Ferreira</span></li>
+    <li><b>Centro de Formação</b><span>Certificado DGERT</span></li>
+    <li><b>AM a C+E</b><span>Do ciclomotor ao pesado com reboque</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="cartas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Cartas de condução</p>
+      <h2>Todas as categorias, na mesma escola</h2>
+      <p class="intro">Ensino com recurso a meios audiovisuais e postos informáticos com exames de código, para chegar ao exame com confiança.</p>
+    </div>
+    <div class="cats">
+      <div class="cat"><span class="tag">Ciclomotor</span><p>A primeira autonomia.</p></div>
+      <div class="cat"><span class="tag">A1 · A2 · A</span><p>Motociclos.</p></div>
+      <div class="cat"><span class="tag">B1</span><p>Quadriciclos, a partir dos 16 anos.</p></div>
+      <div class="cat"><span class="tag">B</span><p>Ligeiros.</p></div>
+      <div class="cat"><span class="tag">C</span><p>Pesados de mercadorias.</p></div>
+      <div class="cat"><span class="tag">D</span><p>Pesados de passageiros.</p></div>
+      <div class="cat"><span class="tag">C+E</span><p>Pesados com reboque.</p></div>
+      <div class="cat"><span class="tag">Código</span><p>Postos informáticos com exames de código.</p></div>
+    </div>
+    <div class="photos3">
+      <img src="img/mini-m.webp" alt="Mini de instrução da escola" width="760" height="570" loading="lazy">
+      <img src="img/bmw-m.webp" alt="Carro de instrução junto a um monumento em Viana do Castelo" width="760" height="570" loading="lazy">
+      <img src="img/camiao-m.webp" alt="Camião de instrução da categoria C" width="600" height="800" loading="lazy">
+      <img src="img/autocarro-m.webp" alt="Autocarro de instrução da categoria D" width="760" height="570" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="documentacao">
+  <div class="wrap split">
+    <img src="img/sala-m.webp" alt="Sala com projetor e postos informáticos" width="760" height="570" loading="lazy">
+    <div>
+      <p class="kicker">Documentação</p>
+      <h2>Tratamos da papelada da sua carta</h2>
+      <p class="intro">Não precisa de ir a outro lado. Na escola tratamos de:</p>
+      <ul class="list">
+        <li>Revalidações da carta de condução</li>
+        <li>Trocas de carta estrangeira</li>
+        <li>Transferências de propriedade</li>
+        <li>Mudanças de residência</li>
+        <li>2.ª via da carta</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="formacao">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Centro de Formação</p>
+      <h2>Formação para motoristas profissionais</h2>
+      <p class="intro">Desde 2010, o Centro de Formação Santa Luzia prepara quem conduz por profissão.</p>
+    </div>
+    <div class="form-cards">
+      <div class="card"><h3>TCC</h3><p>Transporte Coletivo de Crianças: formação inicial e complementar.</p></div>
+      <div class="card"><h3>CAM</h3><p>Certificado de Aptidão para Motorista: formação inicial e contínua.</p></div>
+      <div class="card"><h3>Tacógrafos</h3><p>Utilização correta do tacógrafo.</p></div>
+    </div>
+    <div class="badge"><b>Entidade formadora certificada pela DGERT</b><span>Área 862 · formacao@ecsantaluzia.com · 963 859 353</span></div>
+  </div>
+</section>
+
+<section class="sec alt" id="grupo">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">O grupo</p>
+      <h2>Mais de 40 anos a formar condutores</h2>
+      <p class="intro">O Grupo Santa Luzia reúne seis escolas de condução com a mesma gerência. Tudo começou em Viana do Castelo, em 1985.</p>
+    </div>
+    <div class="time">
+      <div><b>1985</b><p>Fundação da primeira escola, em Viana do Castelo.</p></div>
+      <div><b>2010</b><p>Abre o Centro de Formação Santa Luzia.</p></div>
+      <div><b>2018</b><p>Nova filial em Paços de Ferreira e certificação DGERT.</p></div>
+    </div>
+    <div class="gal">
+      <img src="img/parque-m.webp" alt="Frota de carros de instrução alinhada" width="760" height="507" loading="lazy">
+      <img src="img/computadores-m.webp" alt="Postos informáticos com exames de código" width="760" height="570" loading="lazy">
+      <img src="img/sala2-m.webp" alt="Sala de aulas" width="760" height="570" loading="lazy">
+      <img src="img/mercedes-m.webp" alt="Mercedes de instrução da escola" width="760" height="570" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="escolas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">As nossas escolas</p>
+      <h2>Escolha a mais perto de si</h2>
+    </div>
+    <div class="places">
+      <article class="place">
+        <h3>Viana do Castelo</h3>
+        <p>Rua de Aveiro, 61, 1.º Esq. (em frente à PSP)<br>4900-495 Viana do Castelo</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20de%20Aveiro%2061%2C%204900-495%20Viana%20do%20Castelo" target="_blank" rel="noopener">Abrir no mapa</a>
+        <div class="tel"><a href="tel:+351258828040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>258 828 040</a></div>
+      </article>
+      <article class="place">
+        <h3>Darque</h3>
+        <p>Av. 1.º de Maio, n.º 62 (em frente à Cidade Nova)<br>Darque, Viana do Castelo</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%201%20de%20Maio%2062%2C%20Darque" target="_blank" rel="noopener">Abrir no mapa</a>
+        <div class="tel"><a href="tel:+351258321220"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>258 321 220</a></div>
+      </article>
+      <article class="place">
+        <h3>Paços de Ferreira</h3>
+        <p>Rua Casal de Rei I, 16 (junto à rotunda do radar)<br>4590-545 Paços de Ferreira</p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Casal%20de%20Rei%20I%2016%2C%204590-545%20Pa%C3%A7os%20de%20Ferreira" target="_blank" rel="noopener">Abrir no mapa</a>
+        <div class="tel"><a href="tel:+351255187779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>255 187 779</a><a href="tel:+351936445701">936 445 701</a></div>
+      </article>
+    </div>
+
+    <div class="contact" id="contacto">
+      <div>
+        <p class="kicker">Inscrições</p>
+        <h2>Fale connosco</h2>
+        <p class="intro">Diga-nos que carta quer tirar e em que escola. Respondemos com os passos e os documentos.</p>
+        <div class="chs">
+          <a class="ch" href="mailto:info@ecsantaluzia.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>Escolas de condução</small><b>info@ecsantaluzia.com</b></span></a>
+          <a class="ch" href="mailto:formacao@ecsantaluzia.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>Centro de Formação</small><b>formacao@ecsantaluzia.com</b></span></a>
+          <a class="ch" href="tel:+351963859353"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Entidade formadora</small><b>963 859 353</b></span></a>
+        </div>
+      </div>
+      <form class="qf" id="form">
+        <h3>Pedido de inscrição</h3>
+        <div class="row">
+          <label>Nome<input name="nome" required autocomplete="name"></label>
+          <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+        </div>
+        <div class="row">
+          <label>Escola
+            <select name="escola"><option>Viana do Castelo</option><option>Darque</option><option>Paços de Ferreira</option></select>
+          </label>
+          <label>Interesse
+            <select name="interesse"><option>Carta B</option><option>Ciclomotor / A1 / A2 / A</option><option>B1</option><option>C / D / C+E</option><option>CAM / TCC / Tacógrafos</option><option>Documentação</option></select>
+          </label>
+        </div>
+        <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Dúvidas, horário que lhe dá jeito..."></textarea></label>
+        <button class="btn btn-g" type="submit">Enviar pedido</button>
+        <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="lg"><img src="img/logo.webp" alt="Grupo Santa Luzia" width="400" height="255" loading="lazy"></span>
+      <p><a href="tel:+351258828040">258 828 040</a> · <a href="mailto:info@ecsantaluzia.com">info@ecsantaluzia.com</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial das Escolas de Condução Santa Luzia. Fotos e textos do site ecsantaluzia.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351258828040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:info@ecsantaluzia.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Inscrever-me</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var to=v('interesse').indexOf('CAM')===0?'formacao@ecsantaluzia.com':'info@ecsantaluzia.com';
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nEscola: '+v('escola')+'\nInteresse: '+v('interesse')+'\n\n'+v('mensagem');
+  location.href='mailto:'+to+'?subject='+encodeURIComponent('Pedido de inscrição — '+v('interesse'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Veterinária Requinte Selvagem · Antanhol, Coimbra</title>
+<meta name="description" content="Clínica Veterinária Requinte Selvagem, em Antanhol (Coimbra): consultas, cirurgia, análises com equipamento próprio, imagiologia, vacinação e urgências 24h para cães e gatos.">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/clinica-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/clinica.webp" media="(min-width:761px)">
+<style>
+:root{
+  --b:#1f4e8c; --b-d:#183e70; --b-3:#0f2747; --b-xl:#edf3fb;
+  --k:#e4709f; --k-d:#c95a87; --k-xl:#fdeef4;
+  --ink:#1b2230; --muted:#5a6273; --muted-d:#c3cee0;
+  --paper:#f8f7f4; --line:#e4e6ea;
+  --r:18px;
+  --head:"Fraunces",Georgia,serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+
+.ribbon{background:var(--b-3);color:#c3cee0;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-k{background:var(--k);color:#fff}
+.btn-k:hover{background:var(--k-d)}
+.btn-w{background:#fff;color:var(--b-d)}
+.btn-w:hover{background:var(--b-xl)}
+.btn-b{background:var(--b);color:#fff}
+.btn-b:hover{background:var(--b-d)}
+
+.urg{background:var(--k);color:#fff;font-size:14.5px;font-weight:600;text-align:center;padding:8px 16px}
+.urg a{color:#fff}
+
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 6px 20px -16px rgba(15,39,71,.45)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:46px;flex:none}
+.brand span{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand b{font-family:var(--head);font-weight:700;font-size:20px;color:var(--b)}
+.brand small{font-size:11.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--b)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--b)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:38px}.brand b{font-size:17px}.brand small{font-size:10px;letter-spacing:.04em}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{position:relative;color:#fff;background:var(--b-3);isolation:isolate;overflow:hidden;min-height:min(82svh,680px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:50% 45%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,39,71,.05) 0%,rgba(15,39,71,.5) 42%,rgba(15,39,71,.95) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(15,39,71,.94) 0%,rgba(15,39,71,.7) 42%,rgba(15,39,71,.05) 82%)}}
+.hero .wrap{padding:150px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:90px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffc6dc}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--k);flex:none}
+.hero h1{font-size:clamp(34px,5.8vw,58px);margin:16px 0;max-width:15ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:#e1e8f3}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+
+.facts{background:var(--b)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;color:#fff}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid var(--k);padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(18px,2.8vw,23px);line-height:1.15}
+.facts span{font-size:14.5px;color:#cfdbef}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,108px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--k-d)}
+.sec h2{font-size:clamp(28px,4.4vw,44px);margin-top:10px;color:var(--b-d)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.pets{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.pets{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.duo{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.duo img{border-radius:var(--r);width:100%;aspect-ratio:3/4;object-fit:cover}
+.duo img:last-child{margin-top:36px}
+.big{font-family:var(--head);font-size:clamp(24px,3.4vw,32px);color:var(--b-d);line-height:1.25;margin-top:16px}
+.big em{font-style:normal;color:var(--k-d)}
+
+.svc{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);list-style:none;padding:0;margin:0}
+@media (min-width:600px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:960px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.svc li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:12px;min-width:0;font-weight:500}
+.svc li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--k);flex:none}
+.svc li.hl{background:var(--k-xl);border-color:#f6c9da;color:#7a2448}
+
+.team{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1080px){.team{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.pp{min-width:0}
+.pp img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r)}
+.pp h3{font-size:17px;margin-top:12px;color:var(--b-d);font-family:var(--body);font-weight:600;letter-spacing:0}
+.pp p{font-size:14px;color:var(--muted)}
+
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gal figure{margin:0;min-width:0}
+.gal img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+
+.dark{background:var(--b-3);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ffc6dc}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:var(--k)}
+.ch.red{background:rgba(228,112,159,.18);border-color:rgba(228,112,159,.55)}
+.ch svg{width:24px;height:24px;color:#ffc6dc;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.addr{margin-top:22px;color:var(--muted-d);font-size:15.5px}
+.addr a{color:#fff}
+.hrs{margin-top:22px;border-collapse:collapse;width:100%;max-width:420px;font-size:15.5px}
+.hrs td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);color:var(--muted-d)}
+.hrs td:last-child{text-align:right;color:#fff;font-weight:600}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--k)}
+.qf h3{font-size:25px;color:var(--b-d)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d4d9e2;border-radius:10px;background:#fafbfc;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--b);outline:none;box-shadow:0 0 0 3px rgba(31,78,140,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#0a1b33;color:#c3cee0;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .lg{display:flex;align-items:center;gap:10px;font-family:var(--head);font-size:19px;color:#fff}
+.foot .lg img{width:40px}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #1d3254;font-size:13px;color:#8d9bb4}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;color:var(--b-d);border:1.5px solid #d4d9e2;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--k);border-color:var(--k);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Clínica Veterinária Requinte Selvagem</div>
+<div class="urg">Urgências 24h: <a href="tel:+351910449400">910 449 400</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Clínica Veterinária Requinte Selvagem, início"><img src="img/logo.webp" alt="" width="300" height="290"><span><b>Requinte Selvagem</b><small>Clínica veterinária</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#equipa">Equipa</a>
+      <a href="#clinica">A clínica</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351239810473">239 810 473</a>
+    <a class="btn btn-k" href="#contacto">Marcar consulta</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/clinica-m.webp">
+    <img src="img/clinica.webp" alt="Edifício da Clínica Veterinária Requinte Selvagem, em Antanhol" width="1400" height="1092" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Clínica veterinária · Antanhol, Coimbra</p>
+    <h1>Cães, gatos... todos são bem-vindos</h1>
+    <p class="lead">Medicina veterinária, cirurgia geral e urgências 24h, com análises clínicas em equipamento próprio. Uma clínica dedicada exclusivamente à saúde e bem-estar do seu animal.</p>
+    <div class="ctas">
+      <a class="btn btn-k" href="tel:+351239810473"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 239 810 473</a>
+      <a class="btn btn-w" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Urgências 24h</b><span>910 449 400</span></li>
+    <li><b>Laboratório próprio</b><span>Análises clínicas na clínica</span></li>
+    <li><b>Cirurgia geral</b><span>Com sala de recobro</span></li>
+    <li><b>Aberto ao sábado</b><span>Das 11:00 às 20:00</span></li>
+  </ul>
+</div>
+
+<section class="sec">
+  <div class="wrap pets">
+    <div class="duo">
+      <img src="img/cao-m.webp" alt="Cão preto deitado na relva" width="760" height="593" loading="lazy">
+      <img src="img/gato-m.webp" alt="Gato branco e preto na clínica" width="760" height="593" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">O que nos move</p>
+      <h2>O amor pelos animais</h2>
+      <p class="big">Uma equipa de profissionais com uma característica em comum: <em>o amor pelos animais</em>.</p>
+      <p class="intro">Dispomos dos equipamentos e serviços necessários para o tratamento do seu animal de estimação: consultas, análises, nutrição e bem-estar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços veterinários</p>
+      <h2>Tudo para animais de companhia</h2>
+    </div>
+    <ul class="svc">
+      <li class="hl">Urgências 24h</li>
+      <li>Análises clínicas (equipamentos próprios)</li>
+      <li>Anestesia e controlo da dor</li>
+      <li>Cardiologia</li>
+      <li>Cirurgia geral</li>
+      <li>Dermatologia</li>
+      <li>Fisioterapia</li>
+      <li>Geriatria</li>
+      <li>Identificação eletrónica</li>
+      <li>Imagiologia</li>
+      <li>Doenças infetocontagiosas</li>
+      <li>Vacinação</li>
+      <li>Medicina interna</li>
+      <li>Medicina de prevenção</li>
+      <li>Neurologia</li>
+      <li>Odontologia</li>
+      <li>Oftalmologia</li>
+      <li>Oncologia</li>
+      <li>Pediatria</li>
+      <li>Reprodução e obstetrícia</li>
+      <li>Serviços fúnebres</li>
+      <li>Transporte e entregas</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="equipa">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">A nossa equipa</p>
+      <h2>Quem cuida do seu animal</h2>
+    </div>
+    <div class="team">
+      <div class="pp"><img src="img/lidia-m.webp" alt="Dra. Lídia Adriano com um gato ao colo" width="400" height="534" loading="lazy"><h3>Dra. Lídia Adriano</h3><p>Médica Veterinária · Diretora Clínica</p></div>
+      <div class="pp"><img src="img/ines-m.webp" alt="Dra. Inês Castel-Branco com um gato ao colo" width="400" height="534" loading="lazy"><h3>Dra. Inês Castel-Branco</h3><p>Médica Veterinária</p></div>
+      <div class="pp"><img src="img/hugo-m.webp" alt="Hugo Silva com um cão" width="400" height="534" loading="lazy"><h3>Hugo Silva</h3><p>Auxiliar de Consultório</p></div>
+      <div class="pp"><img src="img/debora-m.webp" alt="Débora Marques com um cão ao colo" width="400" height="534" loading="lazy"><h3>Débora Marques</h3><p>Auxiliar de Consultório</p></div>
+      <div class="pp"><img src="img/diana-m.webp" alt="Diana Silva com um cão" width="400" height="534" loading="lazy"><h3>Diana Silva</h3><p>Auxiliar de Consultório</p></div>
+      <div class="pp"><img src="img/joana-m.webp" alt="Joana Neves com um cão" width="400" height="534" loading="lazy"><h3>Joana Neves</h3><p>Auxiliar de Consultório</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="clinica">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">As instalações</p>
+      <h2>Por dentro da clínica</h2>
+      <p class="intro">Consultório, laboratório, sala de cirurgia, recobro e um jardim para os nossos pacientes.</p>
+    </div>
+    <div class="gal">
+      <figure><img src="img/espera-m.webp" alt="Sala de espera" width="760" height="570" loading="lazy"><figcaption>Sala de espera</figcaption></figure>
+      <figure><img src="img/consultorio-m.webp" alt="Consultório com mesa de observação" width="760" height="570" loading="lazy"><figcaption>Consultório</figcaption></figure>
+      <figure><img src="img/laboratorio-m.webp" alt="Laboratório com analisadores" width="760" height="570" loading="lazy"><figcaption>Laboratório</figcaption></figure>
+      <figure><img src="img/cirurgia-m.webp" alt="Sala de cirurgia" width="760" height="570" loading="lazy"><figcaption>Cirurgia</figcaption></figure>
+      <figure><img src="img/recobro-m.webp" alt="Recobro com jaulas de internamento" width="760" height="570" loading="lazy"><figcaption>Recobro</figcaption></figure>
+      <figure><img src="img/recobro-cao-m.webp" alt="Cão com colar no recobro" width="760" height="608" loading="lazy"><figcaption>No recobro</figcaption></figure>
+      <figure><img src="img/jardim-m.webp" alt="Jardim da clínica" width="760" height="570" loading="lazy"><figcaption>Jardim</figcaption></figure>
+      <figure><img src="img/clinica-m.webp" alt="Fachada da clínica" width="760" height="593" loading="lazy"><figcaption>Estrada da Chapeleira, 19</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Marque a consulta</h2>
+      <p class="intro">Ligue para a clínica ou deixe o pedido no formulário. Em caso de urgência, ligue diretamente para a linha 24h.</p>
+      <div class="chs">
+        <a class="ch red" href="tel:+351910449400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v6M12 22v-6M2 12h6M22 12h-6"/><circle cx="12" cy="12" r="3"/></svg><span><small>Urgências 24h</small><b>910 449 400</b></span></a>
+        <a class="ch" href="tel:+351239810473"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Clínica</small><b>239 810 473</b></span></a>
+        <a class="ch" href="mailto:info@requinteselvagem.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>info@requinteselvagem.pt</b></span></a>
+      </div>
+      <p class="addr">Estrada da Chapeleira, 19 · Antanhol, Coimbra · <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20Requinte%20Selvagem%20Antanhol" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      <table class="hrs">
+        <tr><td>Segunda a sexta</td><td>14:00–20:00</td></tr>
+        <tr><td>Sábado</td><td>11:00–20:00</td></tr>
+        <tr><td>Urgências</td><td>24 horas</td></tr>
+      </table>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de consulta</h3>
+      <div class="row">
+        <label>O seu nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Animal
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Outro</option></select>
+        </label>
+        <label>Nome do animal<input name="pet"></label>
+      </div>
+      <label>Motivo<textarea name="mensagem" rows="3" placeholder="Vacinação, consulta, cirurgia..."></textarea></label>
+      <button class="btn btn-b" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar. Para urgências, ligue 910 449 400.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="lg"><img src="img/logo.webp" alt="" width="300" height="290" loading="lazy">Requinte Selvagem</span>
+      <p><a href="tel:+351239810473">239 810 473</a> · <a href="mailto:info@requinteselvagem.pt">info@requinteselvagem.pt</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Clínica Veterinária Requinte Selvagem. Fotos e textos do site requinteselvagem.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351239810473"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a class="go" href="tel:+351910449400">Urgência 24h</a>
+  <a href="#contacto">Consulta</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nAnimal: '+v('animal')+' ('+v('pet')+')\n\n'+v('mensagem');
+  location.href='mailto:info@requinteselvagem.pt?subject='+encodeURIComponent('Pedido de consulta — '+v('animal'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
