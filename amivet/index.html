@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Amivet · Clínica veterinária em Évora, com urgências 24 horas</title>
+<meta name="description" content="Amivet, clínica veterinária em Évora desde 2007: consultas, cirurgias, análises, ecografias, oftalmologia, banhos e tosquias para animais de companhia e exóticos, com urgências 24 horas e consultas ao domicílio.">
+<meta name="theme-color" content="#0d2d8c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141c3a; --muted:#565f7d; --navy:#0d2d8c; --navy-2:#0a226b; --navy-3:#071849;
+  --yel:#f6c415; --yel-d:#dcab00; --cream:#fff8dc; --paper:#fafaf7; --line:#e6e7ee;
+  --r:18px; --font:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17.5px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.ribbon{background:var(--navy-3);color:#c2cbe8;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-yel{background:var(--yel);color:var(--navy-3)}
+.btn-yel:hover{background:var(--yel-d)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:78px}
+.brand span{font-weight:800;font-size:24px;color:var(--navy);letter-spacing:-.02em}
+.brand span i{font-style:normal;color:var(--yel-d)}
+.nav{display:none;gap:26px;font-weight:600;font-size:15.5px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--navy)}
+.top-tel{display:none;text-decoration:none;font-weight:700;font-size:15px;color:var(--navy)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{width:62px}.brand span{font-size:21px}}
+.hero{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);overflow:hidden}
+.hero .wrap{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);padding:50px 0 60px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;padding:72px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.eyebrow::before{content:"";width:26px;height:4px;border-radius:2px;background:var(--yel);flex:none}
+.hero h1{font-size:clamp(34px,5.4vw,60px);margin:16px 0;color:var(--navy-3)}
+.hero h1 span{background:linear-gradient(transparent 62%,var(--yel) 62%)}
+.hero .lead{font-size:clamp(17px,2vw,19.5px);max-width:560px;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:15.5px;color:var(--muted)}
+.stars b{color:var(--navy-3);font-size:18px}
+.stars svg{width:18px;height:18px;color:#f2a900}
+.hero-pic{margin:0;position:relative;border-radius:26px;overflow:hidden;box-shadow:0 26px 60px -30px rgba(7,24,73,.6);max-width:460px;justify-self:center;width:100%}
+.hero-pic img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 30%}
+.badge{position:absolute;left:14px;right:14px;bottom:14px;background:var(--navy);color:#fff;border-radius:14px;padding:12px 16px;display:flex;align-items:center;gap:12px;text-decoration:none}
+.badge svg{width:26px;height:26px;color:var(--yel);flex:none}
+.badge small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#b8c3ea}
+.badge b{font-size:18px}
+.facts{background:var(--navy);color:#fff}
+.facts ul{list-style:none;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-weight:800;font-size:clamp(19px,2.6vw,23px);line-height:1.2;color:var(--yel)}
+.facts span{font-size:14.5px;color:#c9d1ee}
+section{scroll-margin-top:76px}
+.sec{padding:clamp(60px,9vw,104px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--yel-d)}
+.sec h2{font-size:clamp(29px,4.4vw,44px);margin-top:10px;color:var(--navy-3)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.alt{background:#fff}
+.svcs{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:900px){.svcs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.svc .ic{width:46px;height:46px;border-radius:14px;background:var(--cream);display:grid;place-items:center;color:var(--navy)}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:18px;color:var(--navy-3)}
+.svc.urg{background:var(--navy);border-color:var(--navy);color:#fff}
+.svc.urg h3{color:#fff}
+.svc.urg .ic{background:var(--yel);color:var(--navy-3)}
+.svc.urg a{color:var(--yel);font-weight:700;text-decoration:none}
+.story{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.story{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.story .intro{max-width:none}
+.sign{border-radius:var(--r);overflow:hidden}
+.sign img{width:100%;aspect-ratio:1000/456;object-fit:cover}
+.list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{width:22px;height:22px;flex:none;color:var(--navy);margin-top:3px}
+.team{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:860px){.team{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mem{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;text-align:center;min-width:0}
+.mem .av{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-weight:800;font-size:22px;background:var(--cream);color:var(--navy)}
+.mem:nth-child(even) .av{background:var(--navy);color:var(--yel)}
+.mem h3{font-size:17px;color:var(--navy-3)}
+.mem p{font-size:14.5px;color:var(--muted)}
+.revs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:34px}
+@media (min-width:860px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rev{margin:0;background:var(--cream);border-radius:var(--r);padding:22px 24px;min-width:0}
+.rev .st{color:#e0a200;letter-spacing:2px}
+.rev blockquote{margin:8px 0 0;font-size:16.5px}
+.dark{background:var(--navy-2);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--yel)}
+.dark .intro{color:#c9d1ee}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:var(--yel)}
+.ch svg{width:24px;height:24px;color:var(--yel);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#aab5df}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+.hours{margin-top:18px;font-size:15px;color:#c9d1ee}
+.hours b{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--yel)}
+.qf h3{font-size:25px;color:var(--navy-3)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #d6dae8;border-radius:10px;background:#fcfcfe;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(13,45,140,.16)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted);font-weight:500}
+.qf .btn{width:100%}
+footer{background:var(--navy-3);color:#b6c0e3;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:#fff}
+.foot .logo img{width:64px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #1d2f6a;font-size:13px;color:#8996c4}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:700;font-size:14px;color:var(--navy);border:1.5px solid #d6dae8;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--navy);border-color:var(--navy);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Amivet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Amivet, início"><img src="img/logo.webp" alt="" width="380" height="179"><span>ami<i>vet</i></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#sobre">Sobre nós</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#equipa">Equipa</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351266098058">266 098 058</a>
+    <a class="btn btn-navy" href="tel:+351266098058">Marcar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Clínica veterinária · Évora</p>
+      <h1>Cuidados de qualidade para <span>animais de companhia e exóticos</span></h1>
+      <p class="lead">Desde 2007 em Évora, com uma equipa multidisciplinar e um serviço completo: das consultas e cirurgias à nutrição animal e à estética canina e felina.</p>
+      <div class="ctas">
+        <a class="btn btn-navy" href="tel:+351266098058"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Marcar consulta</a>
+        <a class="btn btn-line" href="tel:+351968733077">Urgências 24 h</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,6</b> no Google · 222 avaliações</p>
+    </div>
+    <figure class="hero-pic">
+      <picture><source media="(max-width:700px)" srcset="img/fachada-m.webp"><img src="img/fachada.webp" alt="Fachada da Amivet, Clínica Veterinária, em Évora" width="900" height="1200"></picture>
+      <a class="badge" href="tel:+351968733077"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><span><small>Urgências 24 horas</small><b>968 733 077</b></span></a>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 2007</b><span>Em Évora, na Rua Capitão Salgueiro Maia</span></li>
+    <li><b>Urgências 24 h</b><span>Pelo 968 733 077</span></li>
+    <li><b>Também exóticos</b><span>Além de cães e gatos</span></li>
+    <li><b>Ao domicílio</b><span>Consultas em sua casa</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços Amivet</p>
+      <h2>Um serviço completo para o seu animal</h2>
+      <p class="intro">Do check-up de rotina à cirurgia, com marcação pelo 266 098 058.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc urg"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><h3>Urgências 24 horas</h3><a href="tel:+351968733077">968 733 077</a></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></span><h3>Consultas</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg></span><h3>Cirurgias</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg></span><h3>Análises clínicas</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3"/></svg></span><h3>Vacinas</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22c4.4 0 8-3 8-8 0-4-3-7-8-12C7 7 4 10 4 14c0 5 3.6 8 8 8z"/></svg></span><h3>Desparasitação</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 0 1 18 0"/><path d="M12 12 7 7M3 12h3M18 12h3"/></svg></span><h3>Ecografias</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Oftalmologia</h3></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><h3>Banhos e tosquia</h3></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="sobre">
+  <div class="wrap story">
+    <div class="sign"><img src="img/letreiro.webp" alt="Letreiro da Amivet, Clínica Veterinária" width="1000" height="456" loading="lazy"></div>
+    <div>
+      <p class="kicker">Sobre a Amivet</p>
+      <h2>Fornecemos cuidados de qualidade aos animais de companhia e exóticos</h2>
+      <p class="intro">A Amivet é uma clínica veterinária em Évora fundada em 2007. A nossa especialidade são os serviços veterinários a animais de companhia, de pequeno porte ou exóticos.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Equipa multidisciplinar:</b> um corpo clínico dedicado e qualificado</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Serviço de urgência de 24 horas</b> pelo 968 733 077</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Consultas ao domicílio</b> para quem precisa de assistência em casa</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="equipa">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Corpo clínico Amivet</p>
+      <h2>Quem cuida dos seus animais</h2>
+    </div>
+    <div class="team">
+      <article class="mem"><div class="av" aria-hidden="true">PC</div><h3>Dr.ª Paula Camoeira</h3><p>Médica</p></article>
+      <article class="mem"><div class="av" aria-hidden="true">IM</div><h3>Inês Madeira</h3><p>Auxiliar</p></article>
+      <article class="mem"><div class="av" aria-hidden="true">IG</div><h3>Isabel Guerra</h3><p>Auxiliar</p></article>
+      <article class="mem"><div class="av" aria-hidden="true">G</div><h3>Gigi</h3><p>Administrativa</p></article>
+    </div>
+    <div class="revs">
+      <figure class="rev"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Pessoal muito atencioso e competente.”</blockquote></figure>
+      <figure class="rev"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Equipa extremamente profissional, que consegue orientar os melhores passos para a qualidade de vida dos nossos queridos de 4 patas.”</blockquote></figure>
+      <figure class="rev"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>“Grata pela atenção e pelos cuidados prestados. Excelentes médicos e auxiliares.”</blockquote></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Marque a sua consulta</h2>
+      <p class="intro">Ligue para marcar ou deixe-nos uma mensagem. Para urgências, a qualquer hora, use o 968 733 077.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351266098058"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Marcações</small><b>266 098 058</b></span></a>
+        <a class="ch" href="tel:+351968733077"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><span><small>Urgências 24 horas</small><b>968 733 077</b></span></a>
+        <a class="ch" href="mailto:clinica.amivet@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>clinica.amivet@gmail.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Amivet%2C%20Rua%20Capit%C3%A3o%20Salgueiro%20Maia%2019%2C%20%C3%89vora" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Rua Capitão Salgueiro Maia, 19, 7005-253 Évora</b></span></a>
+      </div>
+      <p class="hours"><b>Segunda a sexta:</b> 9h00–20h00 · <b>Sábado:</b> 9h00–15h00 · <b>Domingo:</b> encerrado</p>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de marcação</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Animal
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Animal exótico</option><option>Outro</option></select>
+        </label>
+        <label>Serviço
+          <select name="servico"><option>Consulta</option><option>Vacinas</option><option>Cirurgia</option><option>Ecografia</option><option>Oftalmologia</option><option>Banho e tosquia</option><option>Consulta ao domicílio</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Diga-nos o que precisa e o horário que lhe dá jeito..."></textarea></label>
+      <button class="btn btn-yel" type="submit">Pedir marcação</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo.webp" alt="" width="380" height="179" loading="lazy">amivet</span>
+      <p><a href="tel:+351266098058">266 098 058</a> · <a href="mailto:clinica.amivet@gmail.com">clinica.amivet@gmail.com</a></p>
+      <p><a href="https://www.facebook.com/Amivet-314496071991063/" target="_blank" rel="noopener">Facebook</a> · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Amivet. Textos e fotos do site amivet.pt; avaliação do Google; testemunhos publicados no próprio site.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351266098058"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Marcar</a>
+  <a class="go" href="tel:+351968733077"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Urgências</a>
+  <a href="mailto:clinica.amivet@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAnimal: '+v('animal')+'\nServiço: '+v('servico')+'\n\n'+v('mensagem');
+  location.href='mailto:clinica.amivet@gmail.com?subject='+encodeURIComponent('Pedido de marcação — '+v('servico'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

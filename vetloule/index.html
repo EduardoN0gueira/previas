@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Veterinária de Loulé · Animais de companhia, cavalos e domicílios no Algarve</title>
+<meta name="description" content="Clínica Veterinária de Loulé, desde 1991: consultas, cirurgia, análises, ecografia, internamento e domicílios em todo o Algarve, para animais de companhia, cavalos, burros e animais de criação.">
+<meta name="theme-color" content="#ee7d1c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,500;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#22302f; --muted:#5d6b69; --teal:#24494a; --teal-2:#1a3839;
+  --or:#ee7d1c; --or-d:#c9620a; --mint:#e4f0ec; --paper:#fbf8f4; --line:#e8e1d8;
+  --r:18px; --font:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --disp:"Fredoka","Nunito Sans",system-ui,sans-serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:600;line-height:1.1;margin:0}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.ribbon{background:var(--teal-2);color:#c3d8d5;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-or{background:var(--or);color:#fff}
+.btn-or:hover{background:var(--or-d)}
+.btn-wa{background:#fff;color:var(--teal);border-color:var(--teal)}
+.btn-wa:hover{background:var(--teal);color:#fff}
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:76px}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+.brand img{width:104px;border-radius:10px}
+.nav{display:none;gap:26px;font-weight:800;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--or-d)}
+.top-tel{display:none;text-decoration:none;font-weight:800;font-size:15px;color:var(--teal)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+.hero{background:var(--mint);overflow:hidden}
+.hero .wrap{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);padding:50px 0 58px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;padding:72px 0}}
+.eyebrow{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or-d);background:#fff;padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(34px,5.4vw,58px);margin:16px 0;color:var(--teal)}
+.hero h1 span{color:var(--or)}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:var(--muted)}
+.stars b{color:var(--teal);font-size:18px}
+.stars svg{width:18px;height:18px;color:#f2a900}
+.hero-pic{margin:0;background:#fff;padding:12px 12px 16px;border-radius:8px;box-shadow:0 22px 50px -26px rgba(26,56,57,.55);transform:rotate(1.2deg)}
+.hero-pic img{width:100%;border-radius:4px}
+.hero-pic figcaption{font-family:var(--disp);font-weight:600;color:var(--teal);text-align:center;margin-top:10px;font-size:17px}
+.facts{background:var(--teal);color:#fff}
+.facts ul{list-style:none;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--disp);font-weight:600;font-size:clamp(19px,2.6vw,23px);line-height:1.2;color:#ffd2a6}
+.facts span{font-size:14.5px;color:#cfe0dd}
+section{scroll-margin-top:80px}
+.sec{padding:clamp(60px,9vw,104px) 0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--or-d)}
+.sec h2{font-size:clamp(29px,4.4vw,44px);margin-top:10px;color:var(--teal)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.alt{background:#fff}
+.svcs{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;min-width:0;display:flex;gap:14px;align-items:center}
+.svc .ic{width:44px;height:44px;border-radius:50%;background:#fde9d6;display:grid;place-items:center;color:var(--or-d);flex:none}
+.svc .ic svg{width:22px;height:22px}
+.svc h3{font-size:19px;color:var(--teal)}
+.svc p{color:var(--muted);font-size:14.5px;font-style:italic}
+.polas{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:6px}
+@media (min-width:760px){.polas{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.pola{margin:0;background:#fff;padding:8px 8px 12px;border-radius:6px;box-shadow:0 12px 28px -18px rgba(0,0,0,.45);min-width:0}
+.pola:nth-child(odd){transform:rotate(-1.5deg)}
+.pola:nth-child(even){transform:rotate(1.5deg)}
+.pola img{width:100%;aspect-ratio:257/240;object-fit:cover;border-radius:3px}
+.pola figcaption{font-family:var(--disp);font-weight:500;color:var(--teal);text-align:center;font-size:15px;margin-top:6px}
+@media (max-width:759px){.pola:last-child{grid-column:1/-1;max-width:calc(50% - 8px);justify-self:center}}
+.story{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.story{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.story .intro{max-width:none}
+.story .pic{border-radius:var(--r);overflow:hidden}
+.story .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.revs{display:grid;gap:14px;margin-top:24px}
+.rev{margin:0;background:var(--mint);border-radius:var(--r);padding:18px 20px}
+.rev blockquote{margin:0;font-size:16px}
+.rev cite{display:block;margin-top:8px;font-style:normal;font-weight:800;font-size:14.5px;color:var(--teal)}
+.policy{margin-top:20px;border:1.5px dashed #e3c9ad;border-radius:var(--r);padding:16px 18px;font-size:14.5px;color:var(--muted);background:#fffaf4}
+.policy b{color:var(--ink)}
+.partners{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;list-style:none;padding:0}
+.partners li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14.5px;color:var(--teal)}
+.dark{background:var(--teal);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ffc48c}
+.dark .intro{color:#cfe0dd}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:#ffc48c}
+.ch svg{width:24px;height:24px;color:#ffc48c;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a9c4c0}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+.hours{margin-top:18px;font-size:15px;color:#cfe0dd}
+.hours b{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--or)}
+.qf h3{font-size:26px;color:var(--teal)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:800;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #ddd3c7;border-radius:10px;background:#fffdfa;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--or);outline:none;box-shadow:0 0 0 3px rgba(238,125,28,.2)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted);font-weight:500}
+.qf .btn{width:100%}
+footer{background:var(--teal-2);color:#b8ceca;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:96px;border-radius:10px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #2f5354;font-size:13px;color:#8fb0ab}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;color:var(--teal);border:1.5px solid #d9e3e0;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--or);border-color:var(--or);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Clínica Veterinária de Loulé</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Clínica Veterinária de Loulé, início"><img src="img/logo.webp" alt="Clínica Veterinária de Loulé" width="400" height="232"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351289414040">289 414 040</a>
+    <a class="btn btn-or" href="#contactos">Marcar consulta</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Loulé · desde 1991</p>
+      <h1>Cuidamos de cães, gatos, <span>cavalos e burros</span> em todo o Algarve</h1>
+      <p class="lead">Na Clínica Veterinária de Loulé, a saúde e o bem-estar do seu melhor amigo são a nossa prioridade. Atendemos na clínica e fazemos visitas ao domicílio.</p>
+      <div class="ctas">
+        <a class="btn btn-or" href="tel:+351289414040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 289 414 040</a>
+        <a class="btn btn-wa" href="https://wa.me/351965263004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>WhatsApp</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,7</b> no Google · 176 avaliações</p>
+    </div>
+    <figure class="hero-pic">
+      <picture><source media="(max-width:700px)" srcset="img/equipa-m.webp"><img src="img/equipa.webp" alt="A equipa da Clínica Veterinária de Loulé" width="1100" height="407"></picture>
+      <figcaption>A nossa equipa</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 1991</b><span>Uma referência em Loulé e no Algarve</span></li>
+    <li><b>Domicílios</b><span>Visitas em todo o Algarve</span></li>
+    <li><b>Companhia e quinta</b><span>Cães, gatos, equinos e animais de criação</span></li>
+    <li><b>Marcações</b><span>Por telefone ou WhatsApp</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços · Services</p>
+      <h2>Tudo o que o seu animal precisa, na clínica ou em casa</h2>
+      <p class="intro">Uma equipa especializada, capacitada para tratar desde animais domésticos a equinos e animais de criação.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></span><div><h3>Consultas</h3><p>First opinion appointments</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></span><div><h3>Domicílios</h3><p>Home visits</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="4" cy="8" r="2"/><path d="M8 14a4 4 0 0 1 8 0c0 3-1.5 6-4 6s-4-3-4-6z"/></svg></span><div><h3>Animais de companhia</h3><p>Pets</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M8 21v-7h8v7M3 21h18"/></svg></span><div><h3>Espécies pecuárias</h3><p>Farm animals</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 20c0-5 2-8 5-9l-1-4 4 2c3 1 5 4 5 7v4"/><path d="M14 9 17 4l1 4"/></svg></span><div><h3>Equídeos</h3><p>Horses</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg></span><div><h3>Análises clínicas</h3><p>Laboratory blood and urine tests</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg></span><div><h3>Cirurgias</h3><p>Surgeries</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 20V8l10-5 10 5v12"/><path d="M6 20v-6h12v6M2 20h20"/></svg></span><div><h3>Internamento</h3><p>Hospitalisation</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 0 1 18 0"/><path d="M12 12 7 7M3 12h3M18 12h3"/></svg></span><div><h3>Ecografia</h3><p>Ultrasound</p></div></article>
+    </div>
+    <p class="intro" style="margin-top:18px">Também fazemos banhos e tosquias (grooming).</p>
+  </div>
+</section>
+
+<section class="sec alt" aria-label="Os nossos pacientes">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Bem-vindos</p>
+      <h2>Do gato da casa ao burro da quinta</h2>
+    </div>
+    <div class="polas">
+      <figure class="pola"><img src="img/cao.webp" alt="Cão em consulta" width="257" height="240" loading="lazy"><figcaption>Patudos</figcaption></figure>
+      <figure class="pola"><img src="img/burro.webp" alt="Burro" width="257" height="240" loading="lazy"><figcaption>Animais da quinta</figcaption></figure>
+      <figure class="pola"><img src="img/equipa2.webp" alt="Equipa com um cão" width="257" height="240" loading="lazy"><figcaption>A equipa</figcaption></figure>
+      <figure class="pola"><img src="img/gato.webp" alt="Gato a ser tratado" width="257" height="240" loading="lazy"><figcaption>Bichanos</figcaption></figure>
+      <figure class="pola"><img src="img/mural.webp" alt="Pintura com cavalo, cão e gato" width="257" height="240" loading="lazy"><figcaption>Todos são bem-vindos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sobre">
+  <div class="wrap story">
+    <div class="pic"><picture><source media="(max-width:700px)" srcset="img/fachada-m.webp"><img src="img/fachada.webp" alt="Entrada da Clínica Veterinária de Loulé" width="900" height="1115" loading="lazy"></picture></div>
+    <div>
+      <p class="kicker">Quem somos</p>
+      <h2>Uma referência em Loulé desde 1991</h2>
+      <p class="intro">Para além dos atendimentos na clínica, fazemos visitas ao domicílio em todo o Algarve. Garantimos assim um serviço que vai até si, sem que tenha de alterar a sua rotina, nem a do seu animal. Adaptamo-nos aos seus horários e às necessidades do seu melhor amigo.</p>
+      <div class="revs">
+        <figure class="rev"><blockquote>“Dedicação, amor, carinho aos animais e às pessoas. Competência e responsabilidade.”</blockquote><cite>Thyago L.</cite></figure>
+        <figure class="rev"><blockquote>“Very caring, very capable and very reliable!”</blockquote><cite>Isabelle v. C.</cite></figure>
+      </div>
+      <p class="kicker" style="margin-top:26px">Parceiros</p>
+      <ul class="partners">
+        <li>Lura</li><li>SOS Algarve Animals</li><li>Patudos e Tarecos do Algarve</li><li>Orelhas Sem Fronteiras</li><li>Help for Paws DE</li><li>Tierhilfe ohne Grenzen</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Marque por telefone ou WhatsApp</h2>
+      <p class="intro">Ou deixe os seus dados e entramos em contacto consigo.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351289414040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>289 414 040</b></span></a>
+        <a class="ch" href="https://wa.me/351965263004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span><small>Telemóvel e WhatsApp</small><b>965 263 004</b></span></a>
+        <a class="ch" href="mailto:geral@clinicavetloule.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@clinicavetloule.pt</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20de%20Loul%C3%A9%2C%20Av.%20Jos%C3%A9%20da%20Costa%20Mealha%20131A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Av. José da Costa Mealha, 131 A, R/C Esq., 8100-500 Loulé</b></span></a>
+      </div>
+      <p class="hours"><b>Segunda a sexta:</b> 9h00–13h00 e 14h00–18h00 · <b>Sábado:</b> 10h00–12h30 · <b>Domingo:</b> fechado</p>
+      <p class="policy" style="background:transparent;border-color:rgba(255,255,255,.3);color:#cfe0dd"><b style="color:#fff">Faltas e atrasos:</b> se não puder vir, avise com pelo menos duas horas úteis de antecedência. Faltas sem aviso podem ter uma taxa de falta de comparência.</p>
+    </div>
+    <form class="qf" id="form">
+      <h3>Fale connosco</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+        <label>Animal
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Cavalo ou burro</option><option>Animal de criação</option><option>Outro</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Consulta na clínica ou ao domicílio? Conte-nos o que precisa..."></textarea></label>
+      <button class="btn btn-or" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Clínica Veterinária de Loulé" width="400" height="232" loading="lazy">
+      <p><a href="tel:+351289414040">289 414 040</a> · <a href="https://wa.me/351965263004" target="_blank" rel="noopener">965 263 004</a> · <a href="mailto:geral@clinicavetloule.pt">geral@clinicavetloule.pt</a></p>
+      <p><a href="https://www.instagram.com/clinicaveterinarialoule/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener">Livro de Reclamações</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Clínica Veterinária de Loulé. Textos e fotos do site clinicavetloule.pt; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351289414040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a class="go" href="https://wa.me/351965263004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+  <a href="mailto:geral@clinicavetloule.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nE-mail: '+v('email')+'\nAnimal: '+v('animal')+'\n\n'+v('mensagem');
+  location.href='mailto:geral@clinicavetloule.pt?subject='+encodeURIComponent('Pedido de marcação — '+v('animal'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

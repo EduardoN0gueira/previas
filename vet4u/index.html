@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vet4U · Clínica veterinária em Corroios</title>
+<meta name="description" content="Vet4U, clínica veterinária em Corroios: consultas, cirurgia, análises, raio-X, vacinação, internamento, tosquias e domicílios para Almada, Seixal e Corroios. Atendimento por ordem de chegada.">
+<meta name="theme-color" content="#1f3a47">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,500;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2b33; --muted:#5a6a73; --deep:#1f3a47; --deep-2:#16303b;
+  --blue:#6fa9c4; --blue-d:#3f86a8; --sky:#e8f3f8; --paper:#f7fafb; --line:#dfe8ec;
+  --r:18px; --font:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--blue-d);outline-offset:3px}
+.ribbon{background:var(--deep-2);color:#bcd3dd;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-main{background:var(--blue-d);color:#fff}
+.btn-main:hover{background:#346f8c}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--deep)}
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:74px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:78px}
+.nav{display:none;gap:26px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--blue-d)}
+.top-tel{display:none;text-decoration:none;font-weight:800;font-size:15px;color:var(--deep)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+.hero{background:linear-gradient(140deg,var(--deep-2),var(--deep) 55%,#2b5366);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);padding:52px 0 60px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;padding:76px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#a9d3e6}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--blue);flex:none}
+.hero h1{font-size:clamp(33px,5.4vw,58px);margin:16px 0}
+.hero h1 span{color:#a9d3e6}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:#d5e3ea}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:#d5e3ea}
+.stars b{color:#fff;font-size:18px}
+.stars svg{width:18px;height:18px;color:#ffc940}
+.hero-pic{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+.hero-pic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-pic figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);color:var(--deep);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-weight:800;font-size:clamp(18px,2.6vw,22px);line-height:1.2;color:var(--deep)}
+.facts span{font-size:14.5px;color:var(--muted)}
+section{scroll-margin-top:78px}
+.sec{padding:clamp(60px,9vw,104px) 0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-d)}
+.sec h2{font-size:clamp(28px,4.4vw,42px);margin-top:10px;color:var(--deep)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:36px}
+.alt{background:#fff}
+.svcs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;color:var(--blue-d)}
+.svc .ic svg{width:23px;height:23px}
+.svc h3{font-size:19px;color:var(--deep)}
+.svc p{color:var(--muted);font-size:15.5px}
+.note{margin-top:22px;background:var(--sky);border-radius:var(--r);padding:20px 22px;display:flex;gap:14px;align-items:flex-start}
+.note svg{width:24px;height:24px;flex:none;color:var(--blue-d);margin-top:2px}
+.note p{font-size:15.5px}
+.story{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:900px){.story{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px}}
+.story .intro{max-width:none}
+.team{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.mem{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-width:0}
+.alt .mem{background:var(--paper)}
+.mem img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 25%}
+.mem .tx{padding:12px 14px 16px}
+.mem h3{font-size:16.5px;color:var(--deep)}
+.mem p{font-size:14px;color:var(--muted)}
+.quote{margin:26px 0 0;background:var(--deep);color:#fff;border-radius:var(--r);padding:clamp(22px,4vw,34px)}
+.quote blockquote{margin:0;font-size:clamp(17px,2.2vw,20px);font-weight:600;line-height:1.5}
+.quote cite{display:block;margin-top:12px;font-style:normal;font-weight:800;color:#a9d3e6;font-size:15px}
+.dark{background:var(--deep);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#a9d3e6}
+.dark .intro{color:#c6d6de}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:#a9d3e6}
+.ch svg{width:24px;height:24px;color:#a9d3e6;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a8bfca}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--blue)}
+.qf h3{font-size:24px;color:var(--deep)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #cfdbe1;border-radius:10px;background:#fbfdfe;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--blue-d);outline:none;box-shadow:0 0 0 3px rgba(63,134,168,.2)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted);font-weight:500}
+.qf .btn{width:100%}
+footer{background:var(--deep-2);color:#b6c8d1;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;border-radius:12px;padding:6px 12px}
+.foot .logo img{width:72px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #2c4652;font-size:13px;color:#8aa3ae}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;color:var(--deep);border:1.5px solid #cfdbe1;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--blue-d);border-color:var(--blue-d);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Vet4U</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Vet4U, início"><img src="img/logo.webp" alt="Vet4U Clínica Veterinária" width="360" height="276"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Porquê a Vet4U?</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351212530598">212 530 598</a>
+    <a class="btn btn-main" href="tel:+351968158662">Ligar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Clínica veterinária · Corroios</p>
+      <h1>Cuide do seu animal <span>a um preço justo</span></h1>
+      <p class="lead">Uma clínica veterinária que realmente se preocupa com os seus animais. Ajudamos donos e animais de Almada, Corroios, Seixal, Feijó e Lisboa.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="tel:+351212530598"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 212 530 598</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Vet4U%2C%20Avenida%20Rui%20Gr%C3%A1cio%2057B%2C%20Corroios" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,7</b> no Google · 550 avaliações</p>
+    </div>
+    <figure class="hero-pic" style="margin:0">
+      <picture><source media="(max-width:700px)" srcset="img/fachada-m.webp"><img src="img/fachada.webp" alt="Fachada da Clínica Veterinária Vet4U em Corroios" width="1200" height="675"></picture>
+      <figcaption>Avenida Rui Grácio, 57B · Corroios</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Sem marcação</b><span>Atendimento por ordem de chegada</span></li>
+    <li><b>+1000 cirurgias</b><span>Feitas ao longo da nossa carreira</span></li>
+    <li><b>Segunda a sábado</b><span>10h–13h e 15h–20h</span></li>
+    <li><b>Também ao domicílio</b><span>Vamos ter consigo</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Os nossos serviços</p>
+      <h2>Veja como podemos ajudar o seu animal</h2>
+      <p class="intro">Se é da zona do Seixal, Almada ou Lisboa e precisa de serviços veterinários de qualidade, pode contar connosco.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></span><h3>Consultas</h3><p>De rotina, de urgência ou só para uma opinião profissional.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg></span><h3>Cirurgia</h3><p>Cirurgiões experientes, com mais de 1000 cirurgias feitas.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg></span><h3>Análises clínicas</h3><p>Para identificar ou prevenir problemas de saúde graves.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7v10M9 9h6M9 12h6M9 15h6"/></svg></span><h3>Imagiologia</h3><p>Exames como raio-X, para despiste ou prevenção.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3"/></svg></span><h3>Vacinação e desparasitação</h3><p>Vacinas, desparasitação e colocação de chip.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 20V8l10-5 10 5v12"/><path d="M6 20v-6h12v6M2 20h20"/></svg></span><h3>Internamento</h3><p>Condições para receber, supervisionar e cuidar do seu animal.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><h3>Tosquias e banhos</h3><p>Um pêlo bonito e brilhante também é sinal de saúde.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></span><h3>Domicílios</h3><p>Se preferir, a consulta pode ser na sua própria casa.</p></article>
+    </div>
+    <div class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <p><b>Como funciona o atendimento:</b> os donos e os animais são atendidos por ordem de chegada. Só fazemos marcações para cirurgias, banhos e tosquias, e exames depois da consulta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="sobre">
+  <div class="wrap story">
+    <div>
+      <p class="kicker">Porquê a Vet4U?</p>
+      <h2>Não somos super-heróis, mas somos excelentes veterinários</h2>
+      <p class="intro">Ao longo de muitos anos como veterinários já tratámos milhares de animais. Por vezes a solução não é óbvia, mas nunca desistimos. Não fazemos milagres, mas fazemos tudo pela saúde e bem-estar do seu animal.</p>
+      <p class="intro">Abrimos a nossa clínica para termos o nosso próprio espaço e fazermos as coisas à nossa maneira: um atendimento de qualidade, a um preço justo, sem valores absurdos nem extras que não fazem sentido.</p>
+      <figure class="quote">
+        <blockquote>“Tenho a sorte de poder dizer que arranjei um veterinário para a vida.”</blockquote>
+        <cite>António R., cliente</cite>
+      </figure>
+    </div>
+    <div>
+      <p class="kicker" style="margin-bottom:14px">A nossa equipa</p>
+      <div class="team">
+        <article class="mem"><img src="img/ricardo.webp" alt="Dr. Ricardo Orvalho" width="600" height="450" loading="lazy"><div class="tx"><h3>Dr. Ricardo Orvalho</h3><p>Médico veterinário</p></div></article>
+        <article class="mem"><img src="img/luis.webp" alt="Dr. Luís Rodrigues" width="600" height="450" loading="lazy"><div class="tx"><h3>Dr. Luís Rodrigues</h3><p>Médico veterinário</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Fale connosco</p>
+      <h2>Estamos cá para ajudar</h2>
+      <p class="intro">Passe pela clínica, ligue ou deixe uma mensagem. Respondemos o mais rápido possível.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351212530598"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>212 530 598</b></span></a>
+        <a class="ch" href="tel:+351968158662"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>968 158 662</b></span></a>
+        <a class="ch" href="mailto:geral@vet4u.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@vet4u.pt</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Vet4U%2C%20Avenida%20Rui%20Gr%C3%A1cio%2057B%2C%20Corroios" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada · segunda a sábado, 10h–13h e 15h–20h</small><b>Avenida Rui Grácio, 57B, 2855-577 Corroios</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Envie-nos uma mensagem</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Que animais tem?
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Cão e gato</option></select>
+        </label>
+        <label>Assunto
+          <select name="assunto"><option>Consulta</option><option>Cirurgia</option><option>Banho e tosquia</option><option>Domicílio</option><option>Outro</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Conte-nos o que se passa com o seu animal..."></textarea></label>
+      <button class="btn btn-main" type="submit">Enviar mensagem</button>
+      <p class="small">A mensagem abre no seu programa de e-mail, pronta a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo.webp" alt="Vet4U" width="360" height="276" loading="lazy"></span>
+      <p><a href="tel:+351212530598">212 530 598</a> · <a href="tel:+351968158662">968 158 662</a> · <a href="mailto:geral@vet4u.pt">geral@vet4u.pt</a></p>
+      <p><a href="https://www.facebook.com/clinicavet4u" target="_blank" rel="noopener">Facebook</a> · Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Vet4U. Textos e fotos do site vet4u.pt; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351212530598"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@vet4u.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Vet4U%2C%20Avenida%20Rui%20Gr%C3%A1cio%2057B%2C%20Corroios" target="_blank" rel="noopener">Como chegar</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAnimal: '+v('animal')+'\nAssunto: '+v('assunto')+'\n\n'+v('mensagem');
+  location.href='mailto:geral@vet4u.pt?subject='+encodeURIComponent('Mensagem pelo site — '+v('assunto'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

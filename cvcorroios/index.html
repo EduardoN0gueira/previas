@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Veterinária de Corroios · Desde 1990, no Seixal</title>
+<meta name="description" content="Clínica Veterinária de Corroios, desde 1990: consultas a cães, gatos e animais exóticos, cirurgia, internamento, análises, raio-X digital, ecografia e serviços ao domicílio em Corroios, Seixal.">
+<meta name="theme-color" content="#24498f">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#18233a; --muted:#56627a; --blue:#24498f; --blue-2:#1a3670; --blue-3:#122752;
+  --sky:#eaf0fa; --amber:#f2b33d; --amber-d:#d99a1f; --paper:#f7f9fc; --line:#dfe6f1;
+  --r:16px; --font:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.ribbon{background:var(--blue-3);color:#c2cfea;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-amber{background:var(--amber);color:var(--blue-3)}
+.btn-amber:hover{background:var(--amber-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--blue)}
+.top{position:sticky;top:0;z-index:40;background:var(--blue);border-bottom:1px solid var(--blue-2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:70px}
+.brand{display:flex;align-items:center;min-width:0}
+.brand img{width:230px}
+@media (max-width:420px){.brand img{width:178px}}
+.nav{display:none;gap:26px;font-weight:700;font-size:15px;color:#fff}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--amber)}
+.top-tel{display:none;text-decoration:none;font-weight:800;font-size:15px;color:#fff}
+.top .btn{min-height:42px;padding:0 14px;font-size:14px;flex:none}
+@media (min-width:1060px){.nav{display:flex}.top-tel{display:inline}}
+.hero{background:linear-gradient(160deg,var(--blue-3),var(--blue) 70%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);padding:52px 0 60px}
+@media (min-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;padding:76px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--amber);flex:none}
+.hero h1{font-size:clamp(33px,5.2vw,56px);margin:16px 0}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#d6e0f3}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:#d6e0f3}
+.stars b{color:#fff;font-size:18px}
+.stars svg{width:18px;height:18px;color:#ffc940}
+.mosaic{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.mosaic figure{margin:0;border-radius:14px;overflow:hidden;min-width:0}
+.mosaic img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.mosaic figure:first-child{grid-column:1/-1}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-weight:800;font-size:clamp(18px,2.6vw,22px);line-height:1.2;color:var(--blue)}
+.facts span{font-size:14.5px;color:var(--muted)}
+section{scroll-margin-top:74px}
+.sec{padding:clamp(60px,9vw,104px) 0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-d)}
+.sec h2{font-size:clamp(28px,4.4vw,42px);margin-top:10px;color:var(--blue-2)}
+.intro{max-width:660px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.alt{background:#fff}
+.svcs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;min-width:0}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;color:var(--blue);margin-bottom:12px}
+.svc .ic svg{width:23px;height:23px}
+.svc h3{font-size:19px;color:var(--blue-2);margin-bottom:8px}
+.svc ul{margin:0;padding-left:18px;color:var(--muted);font-size:15.5px}
+.svc li+li{margin-top:3px}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gal figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line);min-width:0}
+.gal img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.gal figcaption{padding:9px 12px;font-size:14px;font-weight:700;color:var(--blue-2)}
+.story{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.story{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.story .intro{max-width:none}
+.team{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.team li{background:var(--sky);border-radius:12px;padding:12px 14px;font-weight:700;color:var(--blue-2);min-width:0}
+.team li span{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+.pets{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.pets img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.dark{background:var(--blue-2);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--amber)}
+.dark .intro{color:#c8d4ee}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:var(--amber)}
+.ch svg{width:24px;height:24px;color:var(--amber);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#aebbd8}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+.hours{margin-top:18px;font-size:15px;color:#c8d4ee}
+.hours b{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--amber)}
+.qf h3{font-size:24px;color:var(--blue-2)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #d0daea;border-radius:10px;background:#fafcff;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(36,73,143,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted);font-weight:500}
+.qf .btn{width:100%}
+footer{background:var(--blue-3);color:#b9c6e2;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{width:220px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #263f73;font-size:13px;color:#8a9ac0}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;color:var(--blue-2);border:1.5px solid #d0daea;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--amber);border-color:var(--amber);color:var(--blue-3)}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Clínica Veterinária de Corroios</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Clínica Veterinária de Corroios, início"><img src="img/logo.webp" alt="Clínica Veterinária de Corroios" width="290" height="65"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#clinica">Clínica</a>
+      <a href="#equipa">Equipa</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351212538550">212 538 550</a>
+    <a class="btn btn-amber" href="tel:+351212538550">Ligar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Corroios, Seixal · desde 1990</p>
+      <h1>Cuidamos dos seus animais em Corroios desde 1990</h1>
+      <p class="lead">Clínica acreditada pela Ordem dos Médicos Veterinários, com equipamentos médicos modernos e uma equipa de médicos e assistentes veterinários com vasta experiência. De cães e gatos a coelhos, tartarugas e papagaios.</p>
+      <div class="ctas">
+        <a class="btn btn-amber" href="tel:+351212538550"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 212 538 550</a>
+        <a class="btn btn-line" href="#servicos">Ver serviços</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,6</b> no Google · 345 avaliações</p>
+    </div>
+    <div class="mosaic">
+      <figure><img src="img/g1.webp" alt="Entrada da Clínica Veterinária de Corroios" width="654" height="433"></figure>
+      <figure><img src="img/g3.webp" alt="Consultório da clínica" width="617" height="409"></figure>
+      <figure><img src="img/g15.webp" alt="Bulldog francês, paciente da clínica" width="720" height="477"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde 1990</b><span>Em frente ao Moinho de Maré de Corroios</span></li>
+    <li><b>Acreditada pela OMV</b><span>Ordem dos Médicos Veterinários</span></li>
+    <li><b>Também exóticos</b><span>Coelhos, répteis, aves e roedores</span></li>
+    <li><b>Ao domicílio</b><span>Consultas, vacinas e transporte</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços</p>
+      <h2>Da consulta de rotina ao bloco operatório</h2>
+      <p class="intro">Consultas, prevenção, cirurgia e exames de diagnóstico no mesmo espaço, e serviços que vão até sua casa.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></span><h3>Consultas</h3><ul><li>Cães e gatos</li><li>Animais exóticos: coelhos, hamsters, porquinhos-da-índia, tartarugas, iguanas, periquitos, papagaios, catatuas</li><li>Comportamento animal</li><li>Ao domicílio</li></ul></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3"/></svg></span><h3>Prevenção</h3><ul><li>Vacinação de várias espécies, também ao domicílio</li><li>Desparasitação interna e externa (pulgas e carraças)</li><li>Identificação animal (microchip)</li></ul></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg></span><h3>Cirurgia e internamento</h3><ul><li>Cirurgias</li><li>Internamentos</li><li>Tratamento da dor</li></ul></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg></span><h3>Análises</h3><ul><li>Bioquímicas</li><li>Hematológicas (hemogramas)</li><li>Citológicas e anatomopatológicas</li></ul></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><h3>Exames de diagnóstico</h3><ul><li>Radiologia digital (raio-X)</li><li>Eletrocardiogramas</li><li>Ecografias e ecocardiogramas</li></ul></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></span><h3>Em sua casa</h3><ul><li>Transporte de animais (casa, clínica, casa)</li><li>Entrega de rações ao domicílio</li><li>Pet sitting: apoio domiciliário a animais de companhia</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="clinica">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">A clínica</p>
+      <h2>Equipada para tratar o seu animal com segurança</h2>
+      <p class="intro">Fundada em 1990 e acreditada pela Ordem dos Médicos Veterinários, a clínica conta com equipamentos médicos modernos.</p>
+    </div>
+    <div class="gal">
+      <figure><img src="img/g2.webp" alt="Receção e sala de espera" width="617" height="409" loading="lazy"><figcaption>Receção e sala de espera</figcaption></figure>
+      <figure><img src="img/g4.webp" alt="Consultório" width="617" height="409" loading="lazy"><figcaption>Consultório</figcaption></figure>
+      <figure><img src="img/g7.webp" alt="Sala de cirurgia" width="654" height="433" loading="lazy"><figcaption>Sala de cirurgia</figcaption></figure>
+      <figure><img src="img/g8.webp" alt="Equipamento de análises" width="654" height="433" loading="lazy"><figcaption>Análises</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="equipa">
+  <div class="wrap story">
+    <div>
+      <p class="kicker">Corpo clínico</p>
+      <h2>Uma equipa com vasta experiência e dedicação</h2>
+      <p class="intro">Médicos veterinários e assistentes veterinários que trabalham para garantir a saúde dos seus animais de estimação. Quem nos conhece pode comprovar.</p>
+      <ul class="team">
+        <li>Dra. Elsa Figueiredo</li>
+        <li>Dra. Maria Vasconcelos</li>
+        <li>Dra. Kátia</li>
+        <li>Dra. Filipa Mira</li>
+        <li>Ana Reis</li>
+      </ul>
+    </div>
+    <div>
+      <p class="kicker" style="margin-bottom:14px">Alguns dos nossos pacientes</p>
+      <div class="pets">
+        <img src="img/g10.webp" alt="Gato tigrado" width="720" height="477" loading="lazy">
+        <img src="img/g11.webp" alt="Gato persa" width="720" height="477" loading="lazy">
+        <img src="img/g14.webp" alt="Coelho" width="720" height="477" loading="lazy">
+        <img src="img/g12.webp" alt="Cadela com crias" width="720" height="477" loading="lazy">
+        <img src="img/g13.webp" alt="Cabras" width="720" height="477" loading="lazy">
+        <img src="img/g9.webp" alt="Bulldog francês" width="720" height="477" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Horários e contactos</p>
+      <h2>Fale connosco</h2>
+      <p class="intro">Ligue para marcar ou para saber mais, ou deixe-nos uma mensagem.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351212538550"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>212 538 550</b></span></a>
+        <a class="ch" href="mailto:cveterinariacorroios@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>cveterinariacorroios@gmail.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20de%20Corroios%2C%20Rua%20do%20Rouxinol%2051" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Rua do Rouxinol, 51, 2855-205 Corroios, Seixal</b></span></a>
+      </div>
+      <p class="hours"><b>Segunda a sexta:</b> 10h30–20h30 (almoço 13h00–14h00)<br><b>Sábado:</b> 10h00–18h00 (almoço 13h00–13h30)</p>
+    </div>
+    <form class="qf" id="form">
+      <h3>Envie-nos uma mensagem</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Animal
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Animal exótico</option><option>Outro</option></select>
+        </label>
+        <label>Assunto
+          <select name="assunto"><option>Consulta</option><option>Vacinação</option><option>Cirurgia</option><option>Serviço ao domicílio</option><option>Outro</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Conte-nos o que precisa..."></textarea></label>
+      <button class="btn btn-amber" type="submit">Enviar mensagem</button>
+      <p class="small">A mensagem abre no seu programa de e-mail, pronta a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Clínica Veterinária de Corroios" width="290" height="65" loading="lazy">
+      <p><a href="tel:+351212538550">212 538 550</a> · <a href="mailto:cveterinariacorroios@gmail.com">cveterinariacorroios@gmail.com</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Clínica Veterinária de Corroios. Textos e fotos do site cvcorroios.pt; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351212538550"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:cveterinariacorroios@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20de%20Corroios%2C%20Rua%20do%20Rouxinol%2051" target="_blank" rel="noopener">Como chegar</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAnimal: '+v('animal')+'\nAssunto: '+v('assunto')+'\n\n'+v('mensagem');
+  location.href='mailto:cveterinariacorroios@gmail.com?subject='+encodeURIComponent('Mensagem pelo site — '+v('assunto'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
