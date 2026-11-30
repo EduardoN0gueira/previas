@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>7 Janelas · Janelas e portas em PVC e alumínio no Seixal e em Setúbal</title>
+<meta name="description" content="7 Janelas, desde 2001: janelas e portas em PVC e alumínio, coberturas, estores, marquises e redes mosquiteiras. Lojas no Seixal (Fernão Ferro) e em Setúbal.">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --ink:#141414; --ink-2:#1f1f1f; --red:#d71920; --red-d:#a50f15; --red-l:#fde8e8;
+  --paper:#f6f3ef; --white:#fff; --muted:#5e5a55; --muted-d:#b7b1a9;
+  --line:#e3ded7; --line-d:rgba(255,255,255,.12);
+  --head:"Barlow Condensed", "Arial Narrow", sans-serif;
+  --sans:"Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:.98;margin:0;text-transform:uppercase;letter-spacing:.005em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:4px;font:700 18px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(20,20,20,.97);backdrop-filter:blur(8px);border-bottom:1px solid #000;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo img{height:30px;width:auto}
+@media (min-width:600px){.logo img{height:36px}}
+.nav{display:none;gap:28px;font:700 17px/1 var(--head);letter-spacing:.08em;text-transform:uppercase}
+.nav a{text-decoration:none;opacity:.75}
+.nav a:hover{opacity:1;color:var(--red)}
+.top-right{display:flex;align-items:center;gap:16px}
+.top-tel{display:none;text-decoration:none;font-weight:600}
+.top .btn{min-height:42px;padding:0 16px;font-size:16px}
+.top .nav a{opacity:.85}
+@media (min-width:1000px){.nav{display:flex}.top-tel{display:inline}}
+
+.hero{padding:clamp(40px,7vw,90px) 0 0;background:var(--white)}
+.hero-grid{display:grid;gap:28px;align-items:end}
+@media (min-width:900px){.hero-grid{grid-template-columns:1.25fr 1fr;gap:56px}}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;font:700 16px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.eyebrow::before{content:"";width:30px;height:3px;background:var(--red)}
+.hero h1{font-size:clamp(48px,8.4vw,104px);margin-top:16px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media (max-width:420px){.hero .ctas .btn{flex:1 1 100%}}
+.rating{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:16px;color:var(--muted)}
+.rating .stars{color:#f5b301;letter-spacing:2px}
+.rating b{color:var(--ink)}
+.hero-photo{margin:clamp(32px,5vw,56px) auto 0;position:relative;width:var(--wrap)}
+@media (max-width:640px){.hero-photo{width:100%}}
+.hero-photo img{width:100%;aspect-ratio:1170/430;object-fit:cover}
+@media (max-width:640px){.hero-photo img{aspect-ratio:4/3}}
+.hero-photo figcaption{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font:700 15px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;padding:12px 16px}
+
+.nums{background:var(--ink);color:#fff}
+.nums ul{list-style:none;margin:0 auto;padding:34px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:24px 16px}
+@media (min-width:820px){.nums ul{grid-template-columns:repeat(4,1fr)}}
+.nums b{display:block;font:800 clamp(40px,5vw,58px)/1 var(--head);color:#fff}
+.nums b span{color:var(--red)}
+.nums small{display:block;margin-top:6px;font-size:15px;color:var(--muted-d);text-transform:uppercase;letter-spacing:.08em}
+
+.sec{padding:clamp(72px,9vw,116px) 0}
+.sec-white{background:var(--white)}
+.sec-dark{background:var(--ink);color:#fff}
+.kicker{font:700 16px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.sec h2{font-size:clamp(40px,6vw,68px);margin-top:12px}
+.intro{max-width:620px;margin-top:14px;color:var(--muted)}
+.sec-dark .intro{color:var(--muted-d)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:40px}
+
+.svc{display:grid;gap:16px}
+@media (min-width:640px){.svc{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.svc{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .body{padding:18px 20px 22px}
+.card h3{font-size:28px}
+.card p{color:var(--muted);font-size:16px;margin-top:6px}
+.more{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.more li{list-style:none;padding:9px 14px;border:1.5px solid var(--ink);font-weight:600;font-size:16px;background:var(--white)}
+.more{padding:0}
+
+.why{display:grid;gap:40px}
+@media (min-width:940px){.why{grid-template-columns:1fr 1.2fr;gap:70px}}
+.feat{display:grid;gap:16px}
+@media (min-width:600px){.feat{grid-template-columns:1fr 1fr}}
+.f{border-top:3px solid var(--red);padding-top:16px}
+.f h3{font-size:26px}
+.f p{color:var(--muted-d);font-size:16px;margin-top:6px}
+.abcd{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.abcd li{display:flex;gap:14px;align-items:flex-start}
+.abcd b{flex:none;width:34px;height:34px;display:grid;place-items:center;background:var(--red);color:#fff;font:800 20px/1 var(--head)}
+.guar{margin-top:30px;padding:22px;background:var(--ink-2);border:1px solid var(--line-d)}
+.guar b{font:800 30px/1 var(--head);text-transform:uppercase;color:#fff}
+.guar p{color:var(--muted-d);font-size:16px;margin-top:8px}
+
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}}
+.g{border:0;padding:0;margin:0;overflow:hidden;cursor:zoom-in;background:var(--line);position:relative}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.g:hover img{transform:scale(1.05)}
+.g span{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;font:700 13px/1 var(--head);letter-spacing:.1em;text-transform:uppercase;padding:7px 10px}
+.g.wide{grid-column:span 2}.g.big{grid-column:span 2;grid-row:span 2}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(10,10,10,.92)}
+dialog.lb img{max-height:86vh;width:auto;margin:auto}
+.lb-close{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+
+.shops{display:grid;gap:18px}
+@media (min-width:820px){.shops{grid-template-columns:1fr 1fr}}
+.shop{background:var(--white);border:1px solid var(--line);padding:clamp(22px,3vw,34px);display:grid;gap:12px}
+.shop h3{font-size:40px}
+.shop h3 span{color:var(--red)}
+.shop p{color:var(--muted)}
+.shop .lines{display:grid;gap:8px;margin-top:6px}
+.shop .lines a{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;word-break:break-word}
+.shop .lines a:hover{color:var(--red)}
+.shop .lines svg{width:20px;height:20px;color:var(--red);flex:none}
+.shop small{font-size:13px;color:var(--muted)}
+
+form.qf{margin-top:30px;background:var(--ink);color:#fff;padding:clamp(24px,4vw,40px);display:grid;gap:16px}
+.qf h3{font-size:36px}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.qf input,.qf textarea,.qf select{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #3a3a3a;border-radius:4px;background:#fff;color:var(--ink);width:100%}
+.qf input:focus,.qf textarea:focus,.qf select:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px rgba(215,25,32,.35)}
+.qf .row{display:grid;gap:16px}
+@media (min-width:640px){.qf .row{grid-template-columns:1fr 1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted-d)}
+
+footer{background:#0b0b0b;color:#bdb7ae;padding:44px 0 120px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #262626;font-size:13px;color:#8a847c}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,20,20,.97);border-top:1px solid var(--line-d)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;text-decoration:none;font:700 16px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.mbar a.go{background:var(--red);border-color:var(--red)}
+.mbar svg{width:18px;height:18px}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .d1{transition-delay:.08s}.js .d2{transition-delay:.16s}.js .d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="7 Janelas, início"><img src="img/logo.webp" alt="7 Janelas" width="556" height="118"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Produtos</a>
+      <a href="#porque">Porquê nós</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#lojas">Lojas</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-tel" href="tel:+351265094110">265 094 110</a>
+      <a class="btn btn-red" href="#lojas">Orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Desde 2001 · Seixal e Setúbal</p>
+        <h1>Janelas e portas em <em>PVC</em> e <em>alumínio</em></h1>
+      </div>
+      <div>
+        <p class="lead">Qualidade pode ser sinónimo de bom serviço aliada a um preço excecional. Orçamento gratuito em 72 horas.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="#lojas">Pedir orçamento</a>
+          <a class="btn btn-line" href="tel:+351265094110">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Ligar
+          </a>
+        </div>
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4,7</b> no Google · 110 avaliações</span></p>
+      </div>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <picture>
+      <source media="(max-width:640px)" srcset="img/hero-m.webp">
+      <img src="img/hero.webp" alt="Moradia térrea com caixilharia nova instalada pela 7 Janelas" width="1170" height="430" fetchpriority="high">
+    </picture>
+    <figcaption>Caixilharia em PVC · Margem Sul</figcaption>
+  </figure>
+</section>
+
+<div class="nums" aria-label="A 7 Janelas em números">
+  <ul class="wrap">
+    <li><b>7300</b><small>Dias de trabalho</small></li>
+    <li><b>1250</b><small>Projetos acabados</small></li>
+    <li><b>78</b><small>Contratos</small></li>
+    <li><b>10<span> anos</span></b><small>de garantia em PVC</small></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Produtos</p>
+        <h2 class="reveal d1">Fabricação e instalação</h2>
+      </div>
+      <p class="intro reveal d2">Equipas de assistência técnica para as caixilharias de PVC e de alumínio das marcas que representamos.</p>
+    </div>
+    <div class="svc">
+      <article class="card reveal"><img src="img/tripla.webp" alt="Janela de PVC de três folhas numa sala" loading="lazy" width="573" height="430"><div class="body"><h3>Janelas de PVC</h3><p>Sistema de batente e de correr.</p></div></article>
+      <article class="card reveal d1"><img src="img/aluminio.webp" alt="Cobertura e caixilharia em alumínio num terraço" loading="lazy" width="471" height="265"><div class="body"><h3>Alumínio</h3><p>Janelas e portas de correr em alumínio.</p></div></article>
+      <article class="card reveal d2"><img src="img/cobertura.webp" alt="Cobertura em vidro sobre estrutura de alumínio" loading="lazy" width="573" height="430"><div class="body"><h3>Coberturas</h3><p>Coberturas em alumínio, em vidro e em policarbonato.</p></div></article>
+      <article class="card reveal d3"><img src="img/marquise.webp" alt="Marquise com vista para o rio" loading="lazy" width="450" height="450"><div class="body"><h3>Marquises</h3><p>Varandas em PVC e alumínio.</p></div></article>
+    </div>
+    <ul class="more reveal">
+      <li>Portas de entrada</li><li>Portas de correr</li><li>Portadas</li><li>Portas de harmónio</li><li>Guarda-corpos</li><li>Estores de rolo</li><li>Estores térmicos</li><li>Redes mosquiteiras</li><li>Resguardos de duche</li><li>Toldos e vedações para piscinas</li><li>Vidros</li><li>K-Line</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec-dark" id="porque">
+  <div class="wrap why">
+    <div>
+      <p class="kicker reveal">Porquê a 7 Janelas</p>
+      <h2 class="reveal d1">Razões para confiar em nós</h2>
+      <ul class="abcd reveal d2">
+        <li><b>A</b><span>Atuamos em conformidade com todos os requisitos de qualidade e confiança.</span></li>
+        <li><b>B</b><span>Elaboramos um orçamento gratuito em 72 horas.</span></li>
+        <li><b>C</b><span>Respeitamos os prazos e compromissos assumidos.</span></li>
+        <li><b>D</b><span>Prestamos efetiva assistência pós-venda.</span></li>
+      </ul>
+      <div class="guar reveal"><b>3 anos em alumínio · 10 anos em PVC</b><p>Garantia de fabricação e instalação, assistência aos trabalhos da nossa equipa e contrato de manutenção para a sua caixilharia.</p></div>
+    </div>
+    <div class="feat">
+      <div class="f reveal"><h3>Perfis de origem alemã</h3><p>Perfis de PVC com certificação CE, ferragem biocromatada e vidros Guardian Sun e Saint-Gobain.</p></div>
+      <div class="f reveal d1"><h3>Instalação rápida</h3><p>Exemplo: num apartamento T2, a montagem demora 8 horas.</p></div>
+      <div class="f reveal d2"><h3>Isolamento térmico</h3><p>Evita a condensação nos caixilhos e reduz o frio no inverno e o calor no verão.</p></div>
+      <div class="f reveal d3"><h3>Isolamento sonoro</h3><p>Redução quase total dos ruídos vindos do exterior: tráfego, vento.</p></div>
+      <div class="f reveal"><h3>Total estanquidade</h3><p>Não deixa entrar pó, água, vento nem insetos.</p></div>
+      <div class="f reveal d1"><h3>Longa duração</h3><p>Mais de 15 anos de vida útil, sem pinturas periódicas e fácil de limpar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="trabalhos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Portfólio</p>
+        <h2 class="reveal d1">Alguns dos nossos trabalhos</h2>
+      </div>
+      <p class="intro reveal d2">Toque numa fotografia para a ver em grande.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g big reveal" data-full="img/arcos.webp"><img src="img/arcos.webp" alt="Janelas de PVC em arco numa sala" loading="lazy"><span>Janelas PVC</span></button>
+      <button class="g reveal d1" data-full="img/portadas.webp"><img src="img/portadas.webp" alt="Portadas cinzentas numa fachada" loading="lazy"><span>Portadas</span></button>
+      <button class="g reveal d2" data-full="img/harmonio.webp"><img src="img/harmonio.webp" alt="Porta de harmónio em vidro" loading="lazy"><span>Harmónio</span></button>
+      <button class="g wide reveal" data-full="img/moradia.webp"><img src="img/moradia.webp" alt="Moradia com janelas novas e carrinha da 7 Janelas" loading="lazy"><span>Moradias</span></button>
+      <button class="g reveal d1" data-full="img/fachada.webp"><img src="img/fachada.webp" alt="Portas de PVC numa fachada rosa" loading="lazy"><span>Portas</span></button>
+      <button class="g reveal d2" data-full="img/guarda.webp"><img src="img/guarda.webp" alt="Guarda-corpos em vidro junto a uma piscina" loading="lazy"><span>Guarda-corpos</span></button>
+      <button class="g reveal d1" data-full="img/cortinas.webp"><img src="img/cortinas.webp" alt="Porta de PVC de duas folhas numa sala" loading="lazy"><span>Janelas PVC</span></button>
+      <button class="g reveal d2" data-full="img/branca.webp"><img src="img/branca.webp" alt="Janela de PVC com vista para o jardim" loading="lazy"><span>Janelas PVC</span></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Fotografia ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/hero-m.webp" alt="">
+</dialog>
+
+<section class="sec" id="lojas">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Lojas</p>
+        <h2 class="reveal d1">Fale connosco</h2>
+      </div>
+      <p class="intro reveal d2">Duas lojas na Margem Sul. Escolha a mais próxima e peça o seu orçamento gratuito.</p>
+    </div>
+    <div class="shops">
+      <article class="shop reveal">
+        <h3>Loja <span>Seixal</span></h3>
+        <p>Rua Maria Augusta Bordalo Pinheiro, nº 300, Quinta Flor da Mata, 2865-126 Fernão Ferro (EN 378, junto à Herdade Monteverde)</p>
+        <div class="lines">
+          <a href="tel:+351212253671"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>212 253 671</a>
+          <a href="tel:+351915497641"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>915 497 641</a>
+          <a href="mailto:info@7janelas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>info@7janelas.pt</a>
+        </div>
+        <small>Chamada para a rede fixa / móvel nacional.</small>
+      </article>
+      <article class="shop reveal d1">
+        <h3>Loja <span>Setúbal</span></h3>
+        <p>Av. Alexandre Herculano, nº 92, 2910-751 Setúbal</p>
+        <div class="lines">
+          <a href="tel:+351265094110"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>265 094 110</a>
+          <a href="tel:+351918691934"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>918 691 934</a>
+          <a href="mailto:geral@7janelas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>geral@7janelas.pt</a>
+        </div>
+        <small>Chamada para a rede fixa / móvel nacional.</small>
+      </article>
+    </div>
+    <form class="qf reveal" id="form" action="mailto:geral@7janelas.pt" method="post" enctype="text/plain">
+      <h3>Orçamento gratuito em 72 horas</h3>
+      <div class="row">
+        <label>Nome *<input name="nome" required autocomplete="name"></label>
+        <label>Telefone *<input name="telefone" type="tel" required autocomplete="tel"></label>
+        <label>Loja
+          <select name="loja"><option value="geral@7janelas.pt">Setúbal</option><option value="info@7janelas.pt">Seixal</option></select>
+        </label>
+      </div>
+      <label>O que precisa?<textarea name="mensagem" rows="4" placeholder="Ex.: 4 janelas de PVC num T2, com estores."></textarea></label>
+      <button class="btn btn-red" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar para a loja escolhida.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <p><b style="color:#fff">7 Janelas</b> · Seixal e Setúbal · desde 2001</p>
+      <p><a href="tel:+351265094110">265 094 110</a> · <a href="tel:+351212253671">212 253 671</a> · <a href="mailto:geral@7janelas.pt">geral@7janelas.pt</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da 7 Janelas. Fotos e textos do site 7janelas.pt; avaliação da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351265094110"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@7janelas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#lojas">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'), li=d.getElementById('lbImg');
+  d.getElementById('gal').addEventListener('click', function(ev){
+    var b=ev.target.closest('.g'); if(!b || !lb.showModal) return;
+    li.src=b.getAttribute('data-full'); li.alt=b.querySelector('img').alt; lb.showModal();
+  });
+  d.getElementById('lbClose').addEventListener('click', function(){lb.close();});
+  lb.addEventListener('click', function(ev){ if(ev.target===lb) lb.close(); });
+  d.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f=ev.target, v=function(n){return (f.elements[n].value||'').trim();};
+    var para=v('loja')||'geral@7janelas.pt';
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\n\n'+v('mensagem');
+    location.href='mailto:'+para+'?subject='+encodeURIComponent('Pedido de orçamento')+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

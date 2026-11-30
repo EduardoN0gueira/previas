@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Germanus · Ar condicionado em Setúbal, Margem Sul e Lisboa</title>
+<meta name="description" content="Germanus, Setúbal: venda, instalação, manutenção e reparação de ar condicionado monosplit e multisplit. Empresa certificada. Ligue +351 938 399 334.">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="icon" href="img/simbolo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --navy:#0b2a4a; --navy-2:#113a63; --navy-3:#1a4c7d;
+  --sky:#3aa7e8; --sky-d:#1677b8; --sky-l:#e3f3fd; --ice:#f3f8fc; --white:#fff;
+  --ink:#0d1b2a; --muted:#56657a; --muted-d:#a9bdd3;
+  --line:#dbe6f0; --line-d:rgba(255,255,255,.14);
+  --sans:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--ice);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.02em;font-weight:800}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 16px/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-sky{background:var(--sky);color:#04243f}
+.btn-sky:hover{background:#7cc6f2}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-3)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo img{height:34px;width:auto}
+@media (min-width:600px){.logo img{height:40px}}
+.nav{display:none;gap:26px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--sky-d)}
+.top-right{display:flex;align-items:center;gap:16px}
+.top-tel{display:none;text-decoration:none;font-weight:700}
+.top .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media (min-width:1000px){.nav{display:flex}.top-tel{display:inline}}
+
+.hero{background:radial-gradient(1200px 600px at 85% 0%,#1d5c96 0%,transparent 60%),var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center;padding:clamp(44px,7vw,96px) 0}
+@media (min-width:920px){.hero .wrap{grid-template-columns:1.1fr .9fr;gap:60px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(58,167,232,.16);color:#bfe4fa;font-size:14px;font-weight:600}
+.pill svg{width:16px;height:16px}
+.hero h1{font-size:clamp(40px,6.6vw,74px);margin:18px 0 18px}
+.hero h1 span{color:var(--sky)}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:#cfdcea;max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;color:#cfdcea}
+.trust b{color:#fff}
+.trust .stars{color:#ffc93c;letter-spacing:2px}
+.hero-photo{position:relative;max-width:460px;margin-inline:auto;width:100%}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.hero-photo .badge{position:absolute;left:-12px;bottom:28px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);max-width:calc(100% - 24px)}
+@media (max-width:520px){.hero-photo .badge{left:12px}}
+.hero-photo .badge img{width:44px;height:auto;border-radius:0;box-shadow:none;aspect-ratio:auto}
+.hero-photo .badge b{display:block;font-size:15px}
+.hero-photo .badge small{color:var(--muted);font-size:13px}
+
+.stats{background:var(--white);border-bottom:1px solid var(--line)}
+.stats ul{list-style:none;margin:0;padding:30px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+.stats b{display:block;font-size:clamp(30px,4.6vw,48px);font-weight:800;color:var(--navy)}
+.stats small{font-size:14px;color:var(--muted)}
+
+.sec{padding:clamp(72px,9vw,116px) 0}
+.sec-white{background:var(--white)}
+.sec-navy{background:var(--navy);color:#fff}
+.kicker{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-d)}
+.sec-navy .kicker{color:var(--sky)}
+.sec h2{font-size:clamp(32px,4.8vw,52px);margin-top:10px}
+.intro{max-width:620px;margin-top:14px;color:var(--muted);font-size:18px}
+.sec-navy .intro{color:var(--muted-d)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:40px}
+
+.svc{display:grid;gap:16px}
+@media (min-width:640px){.svc{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1040px){.svc{grid-template-columns:repeat(4,1fr)}}
+.s{background:var(--ice);border:1px solid var(--line);border-radius:22px;padding:26px 22px;display:flex;flex-direction:column;gap:12px;transition:transform .25s ease,box-shadow .25s ease}
+.s:hover{transform:translateY(-4px);box-shadow:0 22px 44px -28px rgba(11,42,74,.45)}
+.s .ic{width:54px;height:54px;border-radius:16px;background:var(--navy);color:var(--sky);display:grid;place-items:center}
+.s .ic svg{width:28px;height:28px}
+.s h3{font-size:22px}
+.s p{color:var(--muted);font-size:16px}
+
+.two{display:grid;gap:16px;margin-top:18px}
+@media (min-width:820px){.two{grid-template-columns:1fr 1fr}}
+.seg{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;color:#fff}
+.seg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.seg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,42,74,0) 20%,rgba(11,42,74,.92) 85%)}
+.seg div{position:relative;z-index:1;padding:26px}
+.seg h3{font-size:28px}
+.seg p{color:#dbe8f5;font-size:16px;margin-top:8px}
+
+.mnt{display:grid;gap:40px;align-items:center}
+@media (min-width:920px){.mnt{grid-template-columns:1fr 1fr;gap:64px}}
+.mnt img{border-radius:24px;width:100%}
+.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;color:#e4eef8}
+.checks svg{width:22px;height:22px;color:var(--sky);flex:none;margin-top:2px}
+
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:760px){.gal{grid-template-columns:repeat(5,1fr);gap:12px}}
+.g{border:0;padding:0;margin:0;overflow:hidden;border-radius:16px;cursor:zoom-in;background:var(--line);aspect-ratio:4/5}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.g:hover img{transform:scale(1.05)}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;align-items:center;color:var(--muted);font-size:15px}
+.brands span{padding:8px 14px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-weight:700;color:var(--navy)}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(900px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(6,20,36,.92)}
+dialog.lb img{max-height:86vh;width:auto;margin:auto;border-radius:12px}
+.lb-close{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:var(--sky);color:var(--navy);font-size:26px;line-height:1;cursor:pointer}
+
+.about{display:grid;gap:40px;align-items:center}
+@media (min-width:900px){.about{grid-template-columns:.8fr 1.2fr;gap:70px}}
+.about-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+.cert{display:flex;gap:16px;align-items:center;margin-top:26px;padding:18px;border-radius:18px;background:var(--ice);border:1px solid var(--line)}
+.cert img{width:72px;height:auto;flex:none}
+.cert p{font-size:15px;color:var(--muted)}
+.cert b{color:var(--ink)}
+
+.quotes{display:grid;gap:16px}
+@media (min-width:860px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.q{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.q .stars{color:#f5b301;letter-spacing:2px}
+.q p{font-size:16px}
+.q cite{font-style:normal;font-weight:700;color:var(--navy);font-size:15px;margin-top:auto}
+
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.1fr;gap:60px}}
+.channels{display:grid;gap:12px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;background:var(--navy-2);text-decoration:none;color:#fff;border:1px solid var(--line-d);transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--sky);transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:var(--sky);flex:none}
+.ch small{display:block;color:var(--muted-d);font-size:13px;font-weight:600}
+.ch b{font-weight:700;font-size:17px;word-break:break-word}
+form.qf{background:var(--white);color:var(--ink);padding:clamp(24px,4vw,40px);border-radius:24px;display:grid;gap:16px}
+.qf h3{font-size:28px}
+.qf label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.qf input,.qf textarea,.qf select{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #c9d7e5;border-radius:12px;background:var(--white);color:var(--ink);width:100%}
+.qf input:focus,.qf textarea:focus,.qf select:focus{border-color:var(--sky-d);outline:none;box-shadow:0 0 0 3px rgba(58,167,232,.3)}
+.qf .row{display:grid;gap:16px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#061a2f;color:#a9bdd3;padding:46px 0 120px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:42px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot img{height:44px;width:auto}
+.foot a{color:#fff}
+.demo{margin-top:26px;padding-top:16px;border-top:1px solid #15304d;font-size:13px;color:#7d93ab}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,42,74,.97);border-top:1px solid var(--line-d)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:700;color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.mbar a.go{background:var(--sky);border-color:var(--sky);color:#04243f}
+.mbar svg{width:18px;height:18px}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .d1{transition-delay:.08s}.js .d2{transition-delay:.16s}.js .d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Germanus, início"><img src="img/logo.webp" alt="Germanus Service, ar condicionado" width="323" height="70"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#manutencao">Manutenção</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-tel" href="tel:+351938399334">938 399 334</a>
+      <a class="btn btn-navy" href="#contacto">Orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>Setúbal · Margem Sul · Lisboa</p>
+      <h1>Relaxe e sinta o <span>clima</span>.</h1>
+      <p class="lead">Consultoria, venda e instalação de sistemas monosplit e multisplit, para casas e empresas. Também fazemos manutenção, reparações e cargas de gás.</p>
+      <div class="ctas">
+        <a class="btn btn-sky" href="#contacto">Pedir orçamento</a>
+        <a class="btn btn-ghost" href="tel:+351938399334">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          938 399 334
+        </a>
+      </div>
+      <p class="trust"><span><span class="stars" aria-hidden="true">★★★★★</span> <b>4,8</b> no Google · 85 avaliações</span><span><b>10 anos</b> de experiência</span><span><b>Empresa certificada</b></span></p>
+    </div>
+    <figure class="hero-photo" style="margin:0">
+      <img src="img/hero.webp" alt="Ar condicionado mural instalado pela Germanus numa sala de jantar" width="900" height="1125" fetchpriority="high">
+      <div class="badge"><img src="img/certif.webp" alt="" width="260" height="276"><span><b>Serviço certificado</b><small>Decreto-Lei 145/2017</small></span></div>
+    </figure>
+  </div>
+</section>
+
+<div class="stats" aria-label="A Germanus em números">
+  <ul class="wrap">
+    <li><b>10</b><small>anos de mercado</small></li>
+    <li><b>2800</b><small>clientes satisfeitos</small></li>
+    <li><b>4500</b><small>projetos realizados</small></li>
+  </ul>
+</div>
+
+<section class="sec sec-white" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Serviços</p>
+        <h2 class="reveal d1">Da escolha do aparelho à manutenção</h2>
+      </div>
+      <p class="intro reveal d2">Instalamos todas as marcas, para espaços de qualquer tamanho.</p>
+    </div>
+    <div class="svc">
+      <article class="s reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="20" height="8" rx="2"/><path d="M6 10h12M7 17c0 1.5 1 2 1 3M12 17c0 1.5 1 2 1 3M17 17c0 1.5 1 2 1 3"/></svg></span><h3>Instalações</h3><p>Monosplit, multisplit e consolas de chão: modelos mural, cassete e chão/teto.</p></article>
+      <article class="s reveal d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h18l-2 11H5L3 7z"/><path d="M8 7a4 4 0 0 1 8 0"/></svg></span><h3>Venda de aparelhos</h3><p>As melhores marcas do mercado e opções acessíveis, com entrega rápida pelos nossos distribuidores.</p></article>
+      <article class="s reveal d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6z"/></svg></span><h3>Reparações</h3><p>Manutenções corretivas e preventivas, limpezas, higienizações e cargas de gás.</p></article>
+      <article class="s reveal d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/></svg></span><h3>Assessoria</h3><p>Analisamos o espaço e indicamos o aparelho que melhor se adequa às suas necessidades.</p></article>
+    </div>
+    <div class="two">
+      <article class="seg reveal"><img src="img/sala.webp" alt="Ar condicionado mural instalado numa sala" loading="lazy" width="720" height="900"><div><h3>Residenciais</h3><p>Climatize o seu apartamento ou casa com as melhores opções: diferentes equipamentos e marcas para cada divisão.</p></div></article>
+      <article class="seg reveal d1"><img src="img/fachada.webp" alt="Unidades exteriores instaladas numa fachada" loading="lazy" width="720" height="900"><div><h3>Comerciais</h3><p>Escritórios, lojas, restaurantes ou cafés: foco na eficiência energética, na redução de custos e no conforto dos clientes.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-navy" id="manutencao">
+  <div class="wrap mnt">
+    <img class="reveal" src="img/ferramentas.webp" alt="Unidade exterior com bomba de vácuo e manómetros durante uma manutenção" loading="lazy" width="1000" height="788">
+    <div>
+      <p class="kicker reveal">Manutenção preventiva e corretiva</p>
+      <h2 class="reveal d1">Não espere pelo pior</h2>
+      <p class="intro reveal d2">Serviço de manutenção completo para equipamentos residenciais e comerciais, para manter o seu sistema de climatização em perfeitas condições.</p>
+      <ul class="checks reveal d2">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Garantimos a eficiência dos seus sistemas de climatização</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acompanhamos cada etapa do projeto, com atendimento personalizado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Não desaparecemos depois do serviço: pode sempre contar connosco</li>
+      </ul>
+      <div class="ctas reveal"><a class="btn btn-sky" href="#contacto">Pedir avaliação</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="trabalhos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Galeria de trabalhos</p>
+        <h2 class="reveal d1">Alguns serviços já executados</h2>
+      </div>
+      <p class="intro reveal d2">Toque numa fotografia para a ver em grande.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g reveal" data-full="img/quarto.webp"><img src="img/quarto.webp" alt="Ar condicionado mural num quarto" loading="lazy"></button>
+      <button class="g reveal d1" data-full="img/telhado-lg.webp"><img src="img/telhado-lg.webp" alt="Unidade exterior LG num terraço" loading="lazy"></button>
+      <button class="g reveal d2" data-full="img/mitsubishi.webp"><img src="img/mitsubishi.webp" alt="Unidade exterior Mitsubishi sobre um telhado" loading="lazy"></button>
+      <button class="g reveal d3" data-full="img/interior.webp"><img src="img/interior.webp" alt="Unidade Mitsubishi instalada no interior" loading="lazy"></button>
+      <button class="g reveal" data-full="img/samsung.webp"><img src="img/samsung.webp" alt="Unidade exterior Samsung em suporte de parede" loading="lazy"></button>
+      <button class="g reveal d1" data-full="img/lg-terraco.webp"><img src="img/lg-terraco.webp" alt="Duas unidades exteriores num terraço" loading="lazy"></button>
+      <button class="g reveal d2" data-full="img/reparacao.webp"><img src="img/reparacao.webp" alt="Unidade exterior aberta durante uma reparação" loading="lazy"></button>
+      <button class="g reveal d3" data-full="img/vacuo.webp"><img src="img/vacuo.webp" alt="Instalação com manómetros numa varanda" loading="lazy"></button>
+      <button class="g reveal" data-full="img/sala.webp"><img src="img/sala.webp" alt="Ar condicionado mural numa sala" loading="lazy"></button>
+      <button class="g reveal d1" data-full="img/fachada.webp"><img src="img/fachada.webp" alt="Unidades exteriores numa fachada azul e branca" loading="lazy"></button>
+    </div>
+    <p class="brands reveal">Trabalhamos com <span>Daikin</span><span>LG</span><span>Mitsubishi</span><span>Samsung</span> e todas as outras marcas.</p>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Fotografia ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/hero.webp" alt="">
+</dialog>
+
+<section class="sec sec-white" id="sobre">
+  <div class="wrap about">
+    <div class="about-photo reveal"><img src="img/tecnico.webp" alt="Técnico da Germanus com a farda da empresa" loading="lazy" width="800" height="1000"></div>
+    <div>
+      <p class="kicker reveal">Sobre nós</p>
+      <h2 class="reveal d1">Conheça a Germanus</h2>
+      <p class="intro reveal d2">A Germanus nasceu da falta de bons profissionais e de mão de obra qualificada para quem queria climatizar a casa ou a empresa. Hoje somos uma empresa com 10 anos de experiência, a trabalhar sobretudo em Setúbal, na Margem Sul e em Lisboa.</p>
+      <p class="intro reveal d2">Somos especialistas em climatização residencial e comercial: instalação, venda e peças de ar condicionado monosplit e multisplit, com consultoria para o ajudar a escolher.</p>
+      <div class="cert reveal"><img src="img/impic.webp" alt="IMPIC" width="70" height="52"><p><b>Empresa certificada.</b> A instalação de ar condicionado só pode ser feita por empresas certificadas, segundo o artigo 16.º do Decreto-Lei n.º 145/2017.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="opinioes">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Avaliações do Google</p>
+        <h2 class="reveal d1">O que dizem os clientes</h2>
+      </div>
+      <p class="intro reveal d2">4,8 estrelas em 85 avaliações.</p>
+    </div>
+    <div class="quotes">
+      <figure class="q reveal" style="margin:0"><span class="stars" aria-hidden="true">★★★★★</span><p>“Excelentes profissionais. O orçamento foi pedido num dia e no outro tinha a resposta. Muito sério e um trabalho muito cuidadoso.”</p><cite>Helder Quinzico</cite></figure>
+      <figure class="q reveal d1" style="margin:0"><span class="stars" aria-hidden="true">★★★★★</span><p>“Muito profissional e cuidadoso, tapou o chão todo com plásticos para não sujar nem danificar nada! Usou nível para os aparelhos ficarem impecáveis!”</p><cite>Ana Sobral</cite></figure>
+      <figure class="q reveal d2" style="margin:0"><span class="stars" aria-hidden="true">★★★★★</span><p>“Gostei muito da qualidade do serviço. Foram pontuais e em obra são muito organizados e limpos. Boa comunicação. Recomendo.”</p><cite>Sandra Trindade</cite></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-navy" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker reveal">Contacto</p>
+      <h2 class="reveal d1">Fale com um especialista</h2>
+      <p class="intro reveal d2">Segunda a sexta, das 9h às 18h.</p>
+      <div class="channels">
+        <a class="ch reveal" href="tel:+351938399334"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel</small><b>+351 938 399 334</b></span></a>
+        <a class="ch reveal d1" href="tel:+351937102196"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>+351 937 102 196</b></span></a>
+        <a class="ch reveal d2" href="tel:+351265411734"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone fixo</small><b>+351 265 411 734</b></span></a>
+        <a class="ch reveal d3" href="mailto:contato@germanus.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>contato@germanus.pt</b></span></a>
+        <a class="ch reveal" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+5+de+Outubro+12A+2900-308+Set%C3%BAbal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Morada</small><b>Avenida 5 de Outubro, 12A · 2900-308 Setúbal</b></span></a>
+      </div>
+    </div>
+    <form class="qf reveal d1" id="form" action="mailto:contato@germanus.pt" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento</h3>
+      <div class="row">
+        <label>Nome *<input name="nome" required autocomplete="name"></label>
+        <label>Telefone *<input name="telefone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Localidade<input name="localidade" placeholder="Ex.: Palmela"></label>
+        <label>Serviço
+          <select name="servico"><option>Instalação de ar condicionado</option><option>Manutenção</option><option>Reparação</option><option>Compra</option><option>Outro</option></select>
+        </label>
+      </div>
+      <label>Como podemos ajudar?<textarea name="mensagem" rows="4" placeholder="Ex.: ar condicionado para um T3, três divisões."></textarea></label>
+      <button class="btn btn-navy" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo-branco.webp" alt="Germanus, ar condicionado" width="600" height="181">
+      <p><a href="tel:+351938399334">938 399 334</a> · <a href="mailto:contato@germanus.pt">contato@germanus.pt</a> · Setúbal</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Germanus. Fotos e textos do site germanus.pt (com a escrita adaptada); avaliação da ficha do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351938399334"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:contato@germanus.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'), li=d.getElementById('lbImg');
+  d.getElementById('gal').addEventListener('click', function(ev){
+    var b=ev.target.closest('.g'); if(!b || !lb.showModal) return;
+    li.src=b.getAttribute('data-full'); li.alt=b.querySelector('img').alt; lb.showModal();
+  });
+  d.getElementById('lbClose').addEventListener('click', function(){lb.close();});
+  lb.addEventListener('click', function(ev){ if(ev.target===lb) lb.close(); });
+  d.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f=ev.target, v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nLocalidade: '+v('localidade')+'\nServiço: '+v('servico')+'\n\n'+v('mensagem');
+    location.href='mailto:contato@germanus.pt?subject='+encodeURIComponent('Pedido de orçamento: '+v('servico'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

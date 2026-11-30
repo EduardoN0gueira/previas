@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sanieste · Remodelação de casas de banho em Braga e Famalicão</title>
+<meta name="description" content="Sanieste: remodelação de casas de banho chave-na-mão em Braga e Vila Nova de Famalicão. Construção civil, pichelaria e eletricidade, com orçamento grátis e sem desvios.">
+<meta name="theme-color" content="#1d1f22">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/obra-01.webp">
+<style>
+:root{
+  --ink:#1d1f22; --ink-2:#2a2d31; --stone:#f4f2ee; --stone-2:#e9e5de; --white:#fff;
+  --red:#d7262e; --red-d:#a9161d; --red-l:#fde8e8;
+  --muted:#5d6066; --muted-d:#b9bcc2; --line:#dedad2; --line-d:rgba(255,255,255,.13);
+  --serif:"DM Serif Display", Georgia, serif;
+  --sans:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+  --r:14px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--stone);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 15px/1.1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--ink)}
+
+/* topo */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo img{height:26px;width:auto}
+@media (min-width:600px){.logo img{height:30px}}
+.nav{display:none;gap:28px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--red)}
+.top-right{display:flex;align-items:center;gap:18px}
+.top-tel{display:none;text-decoration:none;font-weight:700}
+.top .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media (min-width:1000px){.nav{display:flex}.top-tel{display:inline}}
+
+/* hero */
+.hero{padding:clamp(32px,5vw,72px) 0 clamp(48px,6vw,88px)}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.hero .wrap{grid-template-columns:1.05fr 1fr;gap:60px}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.hero h1{font-size:clamp(44px,7vw,82px);margin:20px 0 20px;letter-spacing:-.01em}
+.hero h1 em{color:var(--red);font-style:italic}
+.lead{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:440px){.ctas .btn{flex:1 1 100%}}
+.proof{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:26px;font-size:15px;color:var(--muted)}
+.stars{display:inline-flex;gap:2px;color:#f2b01e}
+.stars svg{width:18px;height:18px}
+.proof b{color:var(--ink)}
+.hero-media{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+.hero-media img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.hero-media .a{grid-row:span 2;aspect-ratio:3/4}
+.hero-media .b,.hero-media .c{aspect-ratio:1/1}
+.badge{position:absolute;left:-10px;bottom:22px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 14px 30px rgba(0,0,0,.18);max-width:220px}
+.badge b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;color:#fff}
+.badge span{font-size:13px;color:var(--muted-d)}
+@media (max-width:480px){.badge{left:8px;bottom:12px;padding:10px 14px}.badge b{font-size:24px}}
+
+/* faixa */
+.band{background:var(--ink);color:#fff}
+.band ul{list-style:none;margin:0 auto;padding:26px 0;display:grid;gap:18px}
+@media (min-width:640px){.band ul{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.band ul{grid-template-columns:repeat(4,1fr)}}
+.band li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4;color:var(--muted-d)}
+.band b{display:block;color:#fff;font-size:17px}
+.band svg{width:24px;height:24px;color:var(--red);flex:none;margin-top:2px}
+
+/* secções */
+section{scroll-margin-top:72px}
+.sec{padding:clamp(68px,9vw,116px) 0}
+.sec-white{background:var(--white)}
+.sec-dark{background:var(--ink);color:#fff}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.sec h2{font-size:clamp(34px,5vw,56px);margin-top:12px}
+.intro{max-width:620px;margin-top:16px;color:var(--muted);font-size:18px}
+.sec-dark .intro{color:var(--muted-d)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:42px}
+
+/* pilares */
+.pillars{display:grid;gap:18px}
+@media (min-width:860px){.pillars{grid-template-columns:repeat(3,1fr)}}
+.pillar{background:var(--stone);border-radius:var(--r);padding:30px 28px}
+.pillar .ic{width:52px;height:52px;border-radius:50%;background:var(--red-l);color:var(--red);display:grid;place-items:center;margin-bottom:18px}
+.pillar .ic svg{width:26px;height:26px}
+.pillar h3{font-size:27px}
+.pillar p{margin-top:10px;color:var(--muted);font-size:16px}
+
+/* galeria */
+.gallery{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:760px){.gallery{grid-template-columns:repeat(4,1fr);gap:14px}}
+.g{position:relative;border:0;padding:0;margin:0;overflow:hidden;cursor:zoom-in;background:var(--stone-2);border-radius:10px;aspect-ratio:1/1;font:inherit}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.g:hover img{transform:scale(1.05)}
+.g.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(900px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(17,18,20,.92)}
+dialog.lb img{max-height:86vh;width:auto;margin:auto;border-radius:8px}
+.lb-close{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+
+/* processo */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{counter-increment:s;background:var(--ink-2);border:1px solid var(--line-d);border-radius:var(--r);padding:24px 22px}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--serif);font-size:34px;color:var(--red);line-height:1;margin-bottom:12px}
+.steps h3{font-family:var(--sans);font-weight:700;font-size:18px;line-height:1.3}
+.steps p{margin-top:8px;color:var(--muted-d);font-size:15px}
+.steps li.cta{background:var(--red);border-color:var(--red);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.steps li.cta::before{content:none}
+.steps li.cta p{color:#fff;font-family:var(--serif);font-size:24px;line-height:1.2;margin:0}
+
+/* sobre */
+.about{display:grid;gap:40px;align-items:center}
+@media (min-width:900px){.about{grid-template-columns:1.1fr 1fr;gap:72px}}
+.about-photos{display:grid;gap:12px}
+.about-photos img{width:100%;border-radius:var(--r);object-fit:cover}
+.about-photos .loja{aspect-ratio:16/8}
+.about-photos .frota{aspect-ratio:16/7}
+.about blockquote{margin:26px 0 0;padding:4px 0 4px 20px;border-left:3px solid var(--red);font-family:var(--serif);font-size:clamp(21px,2.4vw,25px);line-height:1.35}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.fact{border-top:1px solid var(--line);padding-top:14px}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}
+.fact span{font-size:14px;color:var(--muted)}
+
+/* testemunhos */
+.quotes{display:grid;gap:16px}
+@media (min-width:760px){.quotes{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.quotes{grid-template-columns:repeat(4,1fr)}}
+.q{margin:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:16px}
+.q p{font-size:16px}
+.q cite{font-style:normal;font-weight:700;font-size:14px;color:var(--muted);margin-top:auto}
+.g-note{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;color:var(--muted);font-size:15px}
+
+/* contactos */
+.stores{display:grid;gap:18px}
+@media (min-width:860px){.stores{grid-template-columns:1fr 1fr}}
+.store{background:var(--ink-2);border:1px solid var(--line-d);border-radius:var(--r);padding:28px 26px}
+.store h3{font-size:32px}
+.store .addr{margin-top:10px;color:var(--muted-d);font-size:15.5px}
+.store .addr small{display:block;font-size:14px;margin-top:2px}
+.lines{display:grid;gap:10px;margin-top:20px}
+.line{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.05);text-decoration:none;border:1px solid transparent;transition:border-color .2s}
+.line:hover{border-color:var(--red)}
+.line svg{width:22px;height:22px;color:var(--red);flex:none}
+.line small{display:block;font-size:12px;color:var(--muted-d);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.line b{font-size:17px;font-weight:700;word-break:break-word}
+.contact-grid{display:grid;gap:18px;margin-top:18px;align-items:start}
+@media (min-width:960px){.contact-grid{grid-template-columns:1fr 1.25fr}}
+.hours{background:var(--ink-2);border:1px solid var(--line-d);border-radius:var(--r);padding:28px 26px}
+.hours h3{font-size:28px}
+.hours dl{margin:16px 0 0;display:grid;gap:12px}
+.hours dt{font-weight:700}
+.hours dd{margin:2px 0 0;color:var(--muted-d)}
+.hours .mail{margin-top:22px}
+form.qf{background:var(--white);color:var(--ink);border-radius:var(--r);padding:clamp(24px,4vw,36px);display:grid;gap:14px}
+.qf h3{font-size:30px}
+.qf label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.qf input,.qf textarea,.qf select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d6d2ca;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.qf input:focus,.qf textarea:focus,.qf select:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 3px rgba(215,38,46,.2)}
+.qf .row{display:grid;gap:14px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#121315;color:#c3c5c9;padding:44px 0 120px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:44px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .word{font-family:var(--serif);font-size:28px;color:#fff}
+.foot .word span{color:var(--red)}
+.foot a{color:#fff}
+.demo{margin-top:26px;padding-top:16px;border-top:1px solid #26282b;font-size:13px;color:#8d9096}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(29,31,34,.97);border-top:1px solid var(--line-d)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700;color:#fff;border:1.5px solid rgba(255,255,255,.28)}
+.mbar a.go{background:var(--red);border-color:var(--red)}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .d1{transition-delay:.08s}.js .d2{transition-delay:.16s}.js .d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Sanieste, início"><img src="img/logo.webp" alt="Sanieste" width="475" height="115"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#obras">Remodelações</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-tel" href="tel:+351253679217">253 679 217</a>
+      <a class="btn btn-red" href="#contactos">Pedir orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow"><i></i>Braga · Famalicão</p>
+      <h1>Remodelamos a sua <em>casa de banho</em></h1>
+      <p class="lead">A Sanieste assume todo o processo de remodelação, incluindo construção civil, pichelaria e eletricidade: uma solução completa e pronta a usar, chave-na-mão.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#contactos">Pedir visita e orçamento grátis</a>
+        <a class="btn btn-line" href="tel:+351253679217">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Ligar 253 679 217
+        </a>
+      </div>
+      <div class="proof">
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></span>
+        <span><b>4,8 no Google</b> · 84 avaliações</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="a" src="img/obra-01.webp" alt="Casa de banho remodelada pela Sanieste, com móvel suspenso branco e bancada em madeira" width="900" height="900" fetchpriority="high">
+      <img class="b" src="img/obra-05.webp" alt="Casa de banho com lavatório em pedra escura e espelho redondo dourado" width="900" height="900">
+      <img class="c" src="img/obra-07.webp" alt="Casa de banho com divisória de duche em vidro e caixilho preto" width="900" height="900">
+      <p class="badge"><b>+15 anos</b><span>a remodelar casas de banho</span></p>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-5h6v5"/></svg><span><b>Chave-na-mão</b>construção civil, pichelaria e eletricidade</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span><b>Sem desvios</b>no orçamento adjudicado</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16v13H4z"/><path d="M8 7V4h8v3"/></svg><span><b>Materiais na loja</b>escolha com aconselhamento</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><b>Duas lojas</b>Braga (Tenões) e Famalicão (Gavião)</span></li>
+  </ul>
+</div>
+
+<section class="sec sec-white" id="porque">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Porquê a Sanieste</p>
+        <h2 class="reveal d1">Do orçamento à entrega, sem surpresas</h2>
+      </div>
+      <p class="intro reveal d2">Uma equipa de profissionais jovens, dinâmicos e qualificados, especializada em remodelações de casas de banho.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3>Qualidade no serviço</h3>
+        <p>Profissionais especializados em remodelações de casas de banho, com mais de 15 anos de experiência no setor.</p>
+      </article>
+      <article class="pillar reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg></div>
+        <h3>Sem desvios no orçamento</h3>
+        <p>Assumimos o fornecimento dos materiais e a prestação dos serviços. A obra é feita sem nenhum desvio do orçamento adjudicado.</p>
+      </article>
+      <article class="pillar reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 0 1 3 2l-1 5h6a2 2 0 0 1 2 2.3l-1.3 7A2 2 0 0 1 17.7 21H7"/></svg></div>
+        <h3>Satisfação garantida</h3>
+        <p>Qualidade do trabalho e uma experiência tranquila durante todo o processo. Só damos a obra por concluída depois da sua verificação final.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="obras">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Trabalhos reais</p>
+        <h2 class="reveal d1">Remodelações efetuadas pela Sanieste</h2>
+      </div>
+      <p class="intro reveal d2">Fotografias de casas de banho remodeladas pela nossa equipa. Toque numa imagem para a ver em grande.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <button class="g big reveal" data-full="img/obra-05.webp"><img src="img/obra-05.webp" alt="Lavatório em pedra escura sobre móvel de madeira e espelho redondo" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d1" data-full="img/obra-02.webp"><img src="img/obra-02.webp" alt="Casa de banho com espelho redondo, móvel branco e duche com resguardo" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d2" data-full="img/obra-04.webp"><img src="img/obra-04.webp" alt="Móvel suspenso com espelho retroiluminado" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d1" data-full="img/obra-06.webp"><img src="img/obra-06.webp" alt="Casa de banho com espelho iluminado e móvel suspenso" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d2" data-full="img/obra-08.webp"><img src="img/obra-08.webp" alt="Duche acessível com banco rebatível e barras de apoio" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal" data-full="img/obra-07.webp"><img src="img/obra-07.webp" alt="Divisória de duche com caixilho preto e iluminação LED" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d1" data-full="img/obra-03.webp"><img src="img/obra-03.webp" alt="Duche de chão com resguardo em vidro e revestimento marmoreado" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d2" data-full="img/obra-09.webp"><img src="img/obra-09.webp" alt="Casa de banho com móvel preto e duche com portas de correr" loading="lazy" width="900" height="900"></button>
+      <button class="g reveal d3" data-full="img/obra-11.webp"><img src="img/obra-11.webp" alt="Casa de banho com espelho retroiluminado e duche em vidro" loading="lazy" width="900" height="900"></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Imagem ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/obra-01.webp" alt="">
+</dialog>
+
+<section class="sec sec-dark" id="como-funciona">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Como funciona</p>
+        <h2 class="reveal d1">Sete passos, uma só equipa</h2>
+      </div>
+      <p class="intro reveal d2">Mantemos uma comunicação aberta consigo durante toda a obra, para resolver qualquer questão que surja.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><h3>Primeiro contacto</h3><p>Visite uma das lojas, em Braga ou Famalicão, ou fale connosco por telefone, e-mail, redes sociais ou pelo site.</p></li>
+      <li class="reveal d1"><h3>Levantamento de necessidades</h3><p>Deslocamo-nos a sua casa para um estudo detalhado da remodelação e de todas as necessidades de obra.</p></li>
+      <li class="reveal d2"><h3>Escolha de materiais</h3><p>Escolhe os materiais na nossa loja, com assistência e aconselhamento em todo o processo.</p></li>
+      <li class="reveal d3"><h3>Entrega do orçamento</h3><p>Apresentamos o orçamento para que compreenda bem os custos envolvidos.</p></li>
+      <li class="reveal"><h3>Adjudicação e agendamento</h3><p>Depois de aprovar o orçamento, agendamos a obra de acordo com a sua disponibilidade.</p></li>
+      <li class="reveal d1"><h3>Execução da obra</h3><p>A obra arranca na data marcada e é concluída dentro do prazo acordado.</p></li>
+      <li class="reveal d2"><h3>Satisfação do cliente</h3><p>Fazemos uma verificação final consigo. Só então damos o serviço por concluído.</p></li>
+      <li class="cta reveal d3"><p>Quer a visita de um técnico para um orçamento grátis?</p><a class="btn btn-white" href="#contactos">Quero solicitar</a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec-white" id="sobre">
+  <div class="wrap about">
+    <div class="about-photos reveal">
+      <img class="loja" src="img/loja.webp" alt="Loja da Sanieste com exposição de móveis de casa de banho" loading="lazy" width="1600" height="350">
+      <img class="frota" src="img/frota.webp" alt="Carrinhas da Sanieste estacionadas em frente à loja" loading="lazy" width="1600" height="500">
+    </div>
+    <div>
+      <p class="kicker reveal">Sobre nós</p>
+      <h2 class="reveal d1">Especialistas em casas de banho</h2>
+      <p class="intro reveal d2">A Sanieste é uma empresa especializada em remodelações de casas de banho, com mais de 15 anos de experiência. Transformamos a sua casa de banho num espaço elegante e funcional, adaptado ao seu estilo e às suas necessidades, com soluções que seguem as últimas tendências em design e tecnologia.</p>
+      <blockquote class="reveal">A qualidade do nosso bem-estar está intimamente ligada à funcionalidade e ao ambiente deste espaço essencial.</blockquote>
+      <div class="facts reveal">
+        <div class="fact"><b>+15</b><span>anos de experiência</span></div>
+        <div class="fact"><b>2 lojas</b><span>Braga e Vila Nova de Famalicão</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="opinioes">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">O que dizem sobre nós</p>
+        <h2 class="reveal d1">Prazos cumpridos, obra limpa</h2>
+      </div>
+    </div>
+    <div class="quotes">
+      <figure class="q reveal"><p>“Profissionalismo, simpatia e uma nota que acho importante: cumpriram o prazo. A casa de banho ficou espetacular, mais bonita do que idealizei.”</p><cite>Joana Araújo</cite></figure>
+      <figure class="q reveal d1"><p>“Foram cuidadosos em proteger o chão e minimizar o alastramento do pó pela casa, cumpriram prazos acordados, pessoas de bom trato.”</p><cite>Maria Nunes</cite></figure>
+      <figure class="q reveal d2"><p>“Recomendo a Sanieste de olhos fechados, é sem dúvida uma empresa competente e séria, na qual o cliente está super bem entregue e aconselhado desde o planeamento até a entrega final.”</p><cite>Carina de Sousa</cite></figure>
+      <figure class="q reveal d3"><p>“Fiz remodelação de duas casas de banho e correu tudo muito bem. Recomendo.”</p><cite>Rui Sérgio Esteves</cite></figure>
+    </div>
+    <p class="g-note reveal"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></span><b>4,8 no Google</b> · 84 avaliações</p>
+  </div>
+</section>
+
+<section class="sec sec-dark" id="contactos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Contactos</p>
+        <h2 class="reveal d1">Visite uma das nossas lojas</h2>
+      </div>
+      <p class="intro reveal d2">Ligue, escreva-nos ou deixe o pedido no formulário. Toque num número para ligar.</p>
+    </div>
+    <div class="stores">
+      <article class="store reveal">
+        <h3>Braga</h3>
+        <p class="addr">Rua dos Prados, 1 · 4715-595 Tenões, Braga<small>Variante do Fojo, junto à pastelaria Montalegrense 2</small></p>
+        <div class="lines">
+          <a class="line" href="tel:+351253679217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone (rede fixa)</small><b>253 679 217</b></span></a>
+          <a class="line" href="tel:+351913480773"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>913 480 773</b></span></a>
+          <a class="line" href="https://www.google.com/maps/search/?api=1&amp;query=Sanieste+Rua+dos+Prados+1+Ten%C3%B5es+Braga" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Mapa</small><b>Como chegar</b></span></a>
+        </div>
+      </article>
+      <article class="store reveal d1">
+        <h3>Famalicão</h3>
+        <p class="addr">Avenida Eng. Pinheiro Braga, 1564 · 4760-089 Gavião, V. N. Famalicão<small>Ao lado do posto de combustível Repsol</small></p>
+        <div class="lines">
+          <a class="line" href="tel:+351252314546"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone (rede fixa)</small><b>252 314 546</b></span></a>
+          <a class="line" href="tel:+351913701461"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>913 701 461</b></span></a>
+          <a class="line" href="https://www.google.com/maps/search/?api=1&amp;query=Sanieste+Avenida+Eng.+Pinheiro+Braga+1564+Famalic%C3%A3o" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Mapa</small><b>Como chegar</b></span></a>
+        </div>
+      </article>
+    </div>
+    <div class="contact-grid">
+      <div class="hours reveal">
+        <h3>Horário</h3>
+        <dl>
+          <div><dt>Segunda a sexta-feira</dt><dd>09h00 às 12h30 · 14h30 às 19h00</dd></div>
+          <div><dt>Sábado</dt><dd>09h00 às 12h30</dd></div>
+        </dl>
+        <a class="line mail" href="mailto:info@sanieste.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>info@sanieste.pt</b></span></a>
+      </div>
+      <form class="qf reveal d1" id="form" action="mailto:info@sanieste.pt" method="post" enctype="text/plain">
+        <h3>Pedido de orçamento</h3>
+        <div class="row">
+          <label>Nome *<input name="nome" required autocomplete="name"></label>
+          <label>Telefone *<input name="telefone" type="tel" required autocomplete="tel"></label>
+        </div>
+        <div class="row">
+          <label>E-mail *<input name="email" type="email" required autocomplete="email"></label>
+          <label>Loja mais próxima<select name="loja"><option>Braga</option><option>Famalicão</option></select></label>
+        </div>
+        <label>Mensagem *<textarea name="mensagem" rows="4" required placeholder="Conte-nos o que quer mudar na sua casa de banho."></textarea></label>
+        <button class="btn btn-red" type="submit">Enviar pedido</button>
+        <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="word">sani<span>este</span></span>
+      <p>HRR – Artigos Sanitários, Unipessoal Lda. · Braga e V. N. Famalicão</p>
+      <p><a href="tel:+351253679217">253 679 217</a> · <a href="mailto:info@sanieste.pt">info@sanieste.pt</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da Sanieste. Fotos e textos do site sanieste.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351253679217"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:info@sanieste.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contactos">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'), li=d.getElementById('lbImg');
+  d.getElementById('gallery').addEventListener('click', function(ev){
+    var b=ev.target.closest('.g'); if(!b || !lb.showModal) return;
+    li.src=b.getAttribute('data-full'); li.alt=b.querySelector('img').alt; lb.showModal();
+  });
+  d.getElementById('lbClose').addEventListener('click', function(){lb.close();});
+  lb.addEventListener('click', function(ev){ if(ev.target===lb) lb.close(); });
+  d.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f=ev.target, v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nE-mail: '+v('email')+'\nLoja: '+v('loja')+'\n\n'+v('mensagem');
+    location.href='mailto:info@sanieste.pt?subject='+encodeURIComponent('Pedido de orçamento — casa de banho')+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
