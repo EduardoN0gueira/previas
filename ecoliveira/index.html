@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Grupo EC Oliveira · Escolas de Condução na Maia e em Valongo</title>
+<meta name="description" content="Grupo EC Oliveira: escolas de condução Oliveira, Pedras Rubras, Conduvallis e MiraMaia. Motociclos, ligeiros (manual e automático) e pesados, serviços para condutores e veículos.">
+<meta name="theme-color" content="#0f5fa8">
+<link rel="icon" href="img/logo_rodape.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/carro-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/carro.webp" media="(min-width:761px)">
+<style>
+:root{
+  --b:#1586dc; --b-d:#0f5fa8; --b-3:#0a2c4f; --b-xl:#ebf5fd;
+  --r1:#d7303a; --r1-d:#b8212b;
+  --ink:#132033; --muted:#566377; --muted-d:#bfd0e4;
+  --paper:#f6f8fb; --line:#e1e7ef;
+  --r:16px;
+  --head:"Outfit",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--r1);outline-offset:3px}
+
+.ribbon{background:var(--b-3);color:var(--muted-d);font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease;font-family:var(--body)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-r{background:var(--r1);color:#fff}
+.btn-r:hover{background:var(--r1-d)}
+.btn-w{background:#fff;color:var(--b-d)}
+.btn-w:hover{background:var(--b-xl)}
+.btn-b{background:var(--b-d);color:#fff}
+.btn-b:hover{background:var(--b-3)}
+
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 6px 20px -16px rgba(10,44,79,.45)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+.brand img{height:46px;width:auto}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--b-d)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--b-d)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1040px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand img{height:38px}.top .btn{padding:0 12px;font-size:13px}}
+
+.hero{background:linear-gradient(160deg,var(--b-d) 0%,var(--b-3) 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:28px;padding:44px 0 0;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;padding:64px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#bfe0fb}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--r1);flex:none}
+.hero h1{font-size:clamp(34px,5.4vw,56px);margin:16px 0;max-width:15ch}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:#dcebf9}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.hero figure{margin:0;min-width:0}
+.hero figure img{width:100%;border-radius:var(--r) var(--r) 0 0;aspect-ratio:1600/594;object-fit:cover}
+@media (min-width:900px){.hero figure img{border-radius:var(--r);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}}
+
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0;border-left:3px solid var(--r1);padding-left:12px}
+.facts b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(18px,2.6vw,22px);line-height:1.15;color:var(--b-d)}
+.facts span{font-size:14.5px;color:var(--muted)}
+
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,104px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--r1)}
+.sec h2{font-size:clamp(28px,4.4vw,44px);margin-top:10px;color:var(--b-3)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:38px}
+.alt{background:#fff}
+
+.schools{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:720px){.schools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.sc .lg{height:44px;display:flex;align-items:center}
+.sc .lg img{max-height:44px;width:auto}
+.sc .lg b{font-family:var(--head);font-size:24px;color:var(--b);font-weight:800;letter-spacing:.02em}
+.sc p{color:var(--muted);font-size:15.5px}
+.sc .links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:15.5px;font-weight:600}
+.sc .links a{color:var(--b-d);text-decoration:none;overflow-wrap:anywhere}
+.sc .links a:hover{text-decoration:underline}
+
+.svc{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.col{background:var(--paper);border-radius:var(--r);padding:24px;min-width:0;border-top:5px solid var(--b)}
+.col:nth-child(2){border-top-color:var(--r1)}
+.col h3{font-size:22px;color:var(--b-3)}
+.col ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px}
+.col li{display:flex;gap:10px;align-items:flex-start;min-width:0;font-size:15.5px}
+.col li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--b);flex:none;margin-top:9px}
+.col li span{min-width:0}
+.col li small{display:block;color:var(--muted);font-size:14px}
+
+.test{display:grid;gap:36px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.test{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:60px}}
+.test .pic{max-width:360px;margin-inline:auto;width:100%}
+
+.dark{background:var(--b-3);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ff9aa0}
+.dark .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease;min-width:0}
+.ch:hover{border-color:#ff9aa0}
+.ch svg{width:24px;height:24px;color:#9fd2fb;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+.hrs{margin-top:22px;border-collapse:collapse;width:100%;max-width:440px;font-size:15.5px}
+.hrs th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d);font-weight:600;padding:14px 0 4px}
+.hrs td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);color:var(--muted-d)}
+.hrs td:last-child{text-align:right;color:#fff;font-weight:600;padding-left:12px}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,36px);display:grid;gap:14px;border-top:6px solid var(--r1)}
+.qf h3{font-size:25px;color:var(--b-3)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d4d9e2;border-radius:10px;background:#fafbfc;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--b);outline:none;box-shadow:0 0 0 3px rgba(21,134,220,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+
+footer{background:#061d36;color:var(--muted-d);padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot img{height:44px;width:auto}
+.foot a{color:#fff}
+.demo{margin-top:24px;padding-top:16px;border-top:1px solid #16304f;font-size:13px;color:#8aa0bb}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;color:var(--b-d);border:1.5px solid #d4d9e2;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--r1);border-color:var(--r1);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para o Grupo EC Oliveira</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Grupo EC Oliveira, início"><img src="img/logo_rodape.webp" alt="Oliveira, Escola de Condução" width="166" height="71"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#escolas">As escolas</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#testes">Testes online</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351229485798">229 485 798</a>
+    <a class="btn btn-r" href="#contacto">Inscrever-me</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Maia · Moreira · Valongo</p>
+      <h1>Quatro escolas de condução, um só grupo</h1>
+      <p class="lead">Motociclos, ligeiros de caixa manual e automática e pesados. O Grupo EC Oliveira trata também da sua carta e do seu veículo, com a máxima rapidez e rigor.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+351229485798"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 229 485 798</a>
+        <a class="btn btn-w" href="#escolas">Escolher a escola</a>
+      </div>
+    </div>
+    <figure>
+      <picture>
+        <source media="(max-width:760px)" srcset="img/carro-m.webp">
+        <img src="img/carro.webp" alt="Carro branco da Escola de Condução Oliveira com as riscas azul e vermelha" width="1600" height="594" fetchpriority="high">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>A · A1 · A2 · AM</b><span>Motociclos e ciclomotor</span></li>
+    <li><b>B · BE</b><span>Caixa manual e automática</span></li>
+    <li><b>C · CE</b><span>Pesados de mercadorias</span></li>
+    <li><b>Testes online</b><span>Treine o código em casa</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="escolas">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">As nossas escolas</p>
+      <h2>Escolha a escola mais perto de si</h2>
+    </div>
+    <div class="schools">
+      <div class="sc">
+        <div class="lg"><img src="img/logo_rodape.webp" alt="Escola de Condução Oliveira" width="166" height="71" loading="lazy"></div>
+        <p>Av. Dom Manuel II, 1148 · 4470-235 Maia</p>
+        <div class="links"><a href="tel:+351229485798">229 485 798</a><a href="tel:+351960376601">960 376 601</a><a href="mailto:esc.cond.oliveira@gmail.com">esc.cond.oliveira@gmail.com</a></div>
+      </div>
+      <div class="sc">
+        <div class="lg"><img src="img/pedrasrubras.webp" alt="Escola de Condução Pedras Rubras" width="267" height="80" loading="lazy"></div>
+        <p>R. do Teatro, 45 · 4470-655 Moreira</p>
+        <div class="links"><a href="tel:+351229426323">229 426 323</a><a href="tel:+351935274979">935 274 979</a><a href="mailto:esc.cond.pedrasrubras@gmail.com">esc.cond.pedrasrubras@gmail.com</a></div>
+      </div>
+      <div class="sc">
+        <div class="lg"><img src="img/conduvallis.webp" alt="Escola de Condução Conduvallis" width="287" height="80" loading="lazy"></div>
+        <p>R. Dr. Mário Cal Brandão, 931 · 4440-678 Valongo</p>
+        <div class="links"><a href="tel:+351224210337">224 210 337</a><a href="tel:+351931971116">931 971 116</a><a href="mailto:ecconduvallis@gmail.com">ecconduvallis@gmail.com</a></div>
+      </div>
+      <div class="sc">
+        <div class="lg"><img src="img/miramaia.webp" alt="Escola de Condução MiraMaia" width="213" height="80" loading="lazy"></div>
+        <p>Rua Adelino Amaro da Costa, n.º 2095 · 4470-557 Moreira, Maia</p>
+        <div class="links"><a href="tel:+351229483493">229 483 493</a><a href="tel:+351925615976">925 615 976</a><a href="mailto:ecmiramaia@gmail.com">ecmiramaia@gmail.com</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços</p>
+      <h2>Tudo o que precisa, num só sítio</h2>
+      <p class="intro">O Grupo EC Oliveira presta estes serviços com a máxima rapidez e rigor.</p>
+    </div>
+    <div class="svc">
+      <div class="col">
+        <h3>Categorias</h3>
+        <ul>
+          <li><span>Motociclos e ciclomotor<small>A, A1, A2, AM</small></span></li>
+          <li><span>Ligeiro (caixa manual e automática) e ligeiro com reboque<small>B, BE</small></span></li>
+          <li><span>Pesado de mercadorias e com reboque<small>C, CE</small></span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Condutores</h3>
+        <ul>
+          <li><span>Renovação de carta</span></li>
+          <li><span>Alterações na carta (restrições, nome)</span></li>
+          <li><span>Averbamento de carta<small>Grupo 2: táxi, ADR, UBER, prioritários, TCC</small></span></li>
+          <li><span>Duplicado e troca de carta<small>Estrangeira, militar</small></span></li>
+          <li><span>Carta internacional</span></li>
+          <li><span>Candidatos autopropostos, todas as categorias</span></li>
+          <li><span>Aluguer de viaturas para exame e aulas de treino</span></li>
+          <li><span>CAM, TCC, ADR e UBER<small>Em parceria</small></span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Veículos</h3>
+        <ul>
+          <li><span>Compra e venda de veículos</span></li>
+          <li><span>Alteração de elementos no certificado de matrícula<small>Morada, nome, cor ou pneus</small></span></li>
+          <li><span>Duplicado do certificado de matrícula</span></li>
+          <li><span>Tirar reserva de propriedade</span></li>
+          <li><span>Legalizar películas nos vidros traseiros</span></li>
+          <li><span>Apreensão e cancelamento de documentos</span></li>
+          <li><span>Atualização de matrícula de ciclomotor</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="testes">
+  <div class="wrap test">
+    <div>
+      <p class="kicker">Testes online</p>
+      <h2>Treine o código onde estiver</h2>
+      <p class="intro">Pratique testes de código da estrada online, com perguntas oficiais do IMT, e prepare-se para o exame teórico.</p>
+      <div class="ctas"><a class="btn btn-b" href="https://testes.grupoecoliveira.pt/" target="_blank" rel="noopener">Abrir os testes online</a></div>
+    </div>
+    <img class="pic" src="img/frente.webp" alt="Frente de um carro da Escola de Condução Oliveira" width="500" height="519" loading="lazy">
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Fale connosco</h2>
+      <p class="intro">Escola de Condução Oliveira, Av. Dom Manuel II, 1148, Maia. Para as outras escolas, veja os contactos acima.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351229485798"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>229 485 798</b></span></a>
+        <a class="ch" href="tel:+351960376601"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>960 376 601</b></span></a>
+        <a class="ch" href="mailto:esc.cond.oliveira@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>esc.cond.oliveira@gmail.com</b></span></a>
+      </div>
+      <table class="hrs">
+        <tr><th colspan="2">Secretaria</th></tr>
+        <tr><td>Segunda a sexta</td><td>09:00–20:00</td></tr>
+        <tr><td>Sábado</td><td>09:00–12:00</td></tr>
+        <tr><th colspan="2">Aulas de condução</th></tr>
+        <tr><td>Segunda a sexta</td><td>08:00–20:00</td></tr>
+        <tr><td>Sábado</td><td>08:00–12:00</td></tr>
+      </table>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pré-inscrição</h3>
+      <div class="row">
+        <label>O seu nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Escola
+          <select name="escola"><option>Oliveira · Maia</option><option>Pedras Rubras · Moreira</option><option>Conduvallis · Valongo</option><option>MiraMaia · Moreira</option></select>
+        </label>
+        <label>Categoria
+          <select name="categoria"><option>B · Ligeiros</option><option>B automática</option><option>A / A1 / A2 / AM</option><option>BE · Reboque</option><option>C / CE · Pesados</option><option>Outro serviço</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3"></textarea></label>
+      <button class="btn btn-b" type="submit">Enviar pré-inscrição</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/topo.webp" alt="Oliveira, Escola de Condução" width="171" height="72" loading="lazy">
+      <p><a href="tel:+351229485798">229 485 798</a> · <a href="mailto:esc.cond.oliveira@gmail.com">esc.cond.oliveira@gmail.com</a></p>
+      <p>Livro de Reclamações</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial do Grupo EC Oliveira. Fotos e textos do site grupoecoliveira.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351229485798"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a class="go" href="#contacto">Pré-inscrição</a>
+  <a href="#escolas">Escolas</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nEscola: '+v('escola')+'\nCategoria: '+v('categoria')+'\n\n'+v('mensagem');
+  location.href='mailto:esc.cond.oliveira@gmail.com?subject='+encodeURIComponent('Pré-inscrição — '+v('escola'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

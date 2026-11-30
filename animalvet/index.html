@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animalvet · Hospital Veterinário 24 horas na Guarda</title>
+<meta name="description" content="Animalvet Hospital Veterinário, na Guarda desde 1993: urgências 24 horas, ambulância veterinária, cirurgia, internamento, imagiologia e o FisioVet, centro de fisioterapia e reabilitação animal. Consultório também em Belmonte.">
+<meta name="theme-color" content="#1c1c1e">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b1c1f; --muted:#5f6168; --char:#1c1c1e; --char-2:#26272b; --red:#cf1f26; --red-d:#a9161c; --rose:#fbeaea;
+  --paper:#f7f6f4; --line:#e6e2dd; --r:18px;
+  --font:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.ribbon{background:#000;color:#bdbdc2;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:#fff;color:var(--char)}
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:150px}
+.nav{display:none;gap:24px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--red)}
+.top-tel{display:none;text-decoration:none;font-weight:800;font-size:15px}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:380px){.brand img{width:128px}}
+.hero{background:var(--char);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);padding:52px 0 60px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;padding:78px 0}}
+.hero .wrap>*{min-width:0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ff8f93}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--red);flex:none}
+.hero h1{font-size:clamp(34px,5.4vw,60px);margin:16px 0}
+.hero h1 span{color:#ff8f93}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:#cfcfd4}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:#cfcfd4}
+.stars b{color:#fff;font-size:18px}
+.stars svg{width:18px;height:18px;color:#ffc940}
+.panel{display:grid;gap:12px}
+.p24{background:var(--red);border-radius:22px;padding:clamp(24px,4vw,34px);position:relative;overflow:hidden;text-decoration:none;color:#fff;display:block}
+.p24 .big{font-size:clamp(64px,10vw,104px);font-weight:800;line-height:.9;letter-spacing:-.04em}
+.p24 .big small{font-size:.38em;letter-spacing:0;margin-left:6px}
+.p24 p{margin-top:10px;font-weight:600;color:#ffe3e4}
+.p24 b{display:block;font-size:clamp(24px,3vw,30px);margin-top:4px;color:#fff}
+.p24 .h{position:absolute;right:18px;top:18px;width:70px;height:70px;border-radius:18px;border:9px solid rgba(255,255,255,.18)}
+.since{display:flex;gap:12px}
+.since div{flex:1;background:var(--char-2);border:1px solid #393a40;border-radius:16px;padding:16px 18px;min-width:0}
+.since b{display:block;font-size:24px;color:#fff;line-height:1.1}
+.since span{font-size:14px;color:#a9a9b0}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;padding:22px 0;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-weight:800;font-size:clamp(18px,2.6vw,22px);line-height:1.2}
+.facts span{font-size:14.5px;color:var(--muted)}
+section{scroll-margin-top:76px}
+.sec{padding:clamp(60px,9vw,100px) 0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.sec h2{font-size:clamp(28px,4.4vw,44px);margin-top:10px}
+.intro{max-width:660px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.white{background:#fff}
+.svgrid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.svgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sv{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;font-weight:700;font-size:16px}
+.sv svg{width:22px;height:22px;color:var(--red);flex:none}
+.sv.hot{background:var(--rose);border-color:#f3c8c9}
+.fisio{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.fisio{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:60px}}
+.fisio>*{min-width:0}
+.fisio figure{margin:0;border-radius:var(--r);overflow:hidden;max-width:400px;justify-self:center;width:100%}
+.fisio figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14.5px;font-weight:600}
+.team{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1040px){.team{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mem{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.mem img,.mem .av{width:56px;height:56px;border-radius:50%;flex:none;object-fit:cover;object-position:50% 20%}
+.mem .av{display:grid;place-items:center;background:var(--char);color:#fff;font-weight:800;font-size:18px}
+.mem.vet .av{background:var(--red)}
+.mem div{min-width:0}
+.mem h3{font-size:15.5px;line-height:1.25}
+.mem p{font-size:13.5px;color:var(--muted)}
+.faq{display:grid;gap:10px;max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--red);font-size:22px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:10px;color:var(--muted);font-size:15.5px}
+.dark{background:var(--char);color:#fff}
+.dark .kicker{color:#ff8f93}
+.dark .intro{color:#cfcfd4}
+.places{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-top:26px}
+@media (min-width:760px){.places{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.place{background:var(--char-2);border:1px solid #393a40;border-radius:var(--r);padding:clamp(20px,3.5vw,28px);min-width:0}
+.place h3{font-size:22px}
+.place .sub{color:#ff8f93;font-weight:700;font-size:14px;margin-top:2px}
+.place ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.place li a,.place li span{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:#e6e6ea;font-size:15.5px;overflow-wrap:anywhere}
+.place li svg{width:20px;height:20px;color:#ff8f93;flex:none;margin-top:2px}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);margin-top:40px}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px;align-items:start}}
+.contact>*{min-width:0}
+.hrs{background:var(--red);border-radius:var(--r);padding:clamp(22px,4vw,30px)}
+.hrs h3{font-size:22px}
+.hrs p{margin-top:10px;color:#ffe3e4}
+.hrs b{color:#fff}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--red)}
+.qf h3{font-size:24px}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #d9d5d0;border-radius:10px;background:#fcfbfa;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px rgba(207,31,38,.18)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted);font-weight:500}
+.qf .btn{width:100%}
+footer{background:#000;color:#a9a9b0;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;border-radius:12px;padding:8px 12px}
+.foot .logo img{width:130px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #2a2a2e;font-size:13px;color:#85858c}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;color:var(--char);border:1.5px solid #d9d5d0;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--red);border-color:var(--red);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para o Animalvet Hospital Veterinário</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Animalvet Hospital Veterinário, início"><img src="img/logo-texto.webp" alt="Animalvet Hospital Veterinário" width="179" height="56"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#fisiovet">FisioVet</a>
+      <a href="#equipa">Equipa</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351271238902">271 238 902</a>
+    <a class="btn btn-red" href="tel:+351963322366">Urgência 24 h</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hospital veterinário · Guarda</p>
+      <h1>Para o seu melhor amigo, <span>24 horas por dia</span></h1>
+      <p class="lead">Desde 1993 a cuidar dos animais da Guarda. Hoje prestamos todos os serviços de veterinária de um hospital: urgências, internamento, cirurgia, imagiologia, laboratório e fisioterapia no FisioVet.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+351963322366"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Urgência: 963 322 366</a>
+        <a class="btn btn-line" href="tel:+351271238902">Marcar consulta</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,5</b> no Google · 320 avaliações</p>
+    </div>
+    <div class="panel">
+      <a class="p24" href="tel:+351963322366"><span class="h" aria-hidden="true"></span><span class="big">24<small>horas</small></span><p>Se tiver alguma urgência, ligue</p><b>963 322 366</b></a>
+      <div class="since">
+        <div><b>1993</b><span>Ano de abertura</span></div>
+        <div><b>Guarda e Belmonte</b><span>Hospital e consultório</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Urgências 24 h</b><span>963 322 366</span></li>
+    <li><b>Ambulância veterinária</b><span>E consultas ao domicílio</span></li>
+    <li><b>Segunda a sábado</b><span>Atendimento das 10h às 20h</span></li>
+    <li><b>FisioVet</b><span>Fisioterapia e reabilitação</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Os nossos serviços</p>
+      <h2>Porque o bem-estar do seu animal é a nossa principal preocupação</h2>
+    </div>
+    <div class="svgrid">
+      <div class="sv hot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>Urgências 24 horas</div>
+      <div class="sv hot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 17h4V5H2v12h3M14 17h1M20 17h2v-3.3a1 1 0 0 0-.2-.6l-3.5-4.4A1 1 0 0 0 17.5 8H14"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>Ambulância veterinária e domicílio</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3"/></svg>Medicina preventiva e vacinas</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg>Clínica geral e especialidades</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg>Cirurgia geral e ortopedia</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 20V8l10-5 10 5v12"/><path d="M6 20v-6h12v6M2 20h20"/></svg>Internamento</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg>Cuidados paliativos, analgesia e dor</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3c-2 0-3 1.5-3 4 0 3 1 5 1.5 8S6 21 7.5 21 9 17 12 17s3 4 4.5 4 1.5-3 2-6S20 10 20 7c0-2.5-1-4-3-4-1.5 0-2.5 1-5 1S8.5 3 7 3z"/></svg>Dentisteria e odontologia</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg>Laboratório de análises clínicas</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7v10M9 9h6M9 12h6M9 15h6"/></svg>Radiografia digital e endoscopia</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Ecografia, ecocardiografia e ECG</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Comportamento animal</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg>Hospedagem</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>Banhos e tosquia</div>
+      <div class="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M2 12h20"/></svg>Serviços de enfermagem veterinária</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="fisiovet">
+  <div class="wrap fisio">
+    <figure><img src="img/fisiovet.webp" alt="Sala do FisioVet, centro de fisioterapia do Animalvet" width="400" height="671" loading="lazy"></figure>
+    <div>
+      <p class="kicker">FisioVet</p>
+      <h2>Centro de fisioterapia e reabilitação animal</h2>
+      <p class="intro">Um centro totalmente equipado e adaptado a pensar na recuperação do seu animal. Animais operados à ortopedia, com lesões neurológicas, seniores, com excesso de peso ou hiperativos podem ter um plano feito à sua medida.</p>
+      <div class="chips">
+        <span>Hidroterapia em passadeira aquática</span><span>Passadeira terrestre</span><span>Laser classe IV</span><span>Eletroestimulação</span><span>Cinesioterapia</span><span>Massagens e alongamentos</span><span>Circuitos de reabilitação</span><span>Fitness</span><span>Programas para seniores</span><span>Fisiospa</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="equipa">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">A nossa equipa</p>
+      <h2>Onze pessoas a cuidar do seu animal</h2>
+      <p class="intro">Médicas veterinárias, enfermeiras e auxiliar, com formação em cirurgia, cardiologia, medicina felina, exóticos, fisioterapia e cuidados intensivos.</p>
+    </div>
+    <div class="team">
+      <article class="mem vet"><img src="img/ana.webp" alt="Ana Cristina Correia" width="120" height="200" loading="lazy"><div><h3>Ana Cristina Correia</h3><p>Diretora clínica</p></div></article>
+      <article class="mem vet"><img src="img/mariajoao.webp" alt="Maria João Beirão" width="120" height="160" loading="lazy"><div><h3>Maria João Beirão</h3><p>Médica veterinária</p></div></article>
+      <article class="mem vet"><span class="av" aria-hidden="true">AL</span><div><h3>Ana Lúcia Henriques</h3><p>Médica veterinária</p></div></article>
+      <article class="mem vet"><span class="av" aria-hidden="true">RD</span><div><h3>Raquel Duarte</h3><p>Médica veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">MI</span><div><h3>Marta Inácio</h3><p>Enfermeira veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">LM</span><div><h3>Laura Miranda</h3><p>Enfermeira veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">SS</span><div><h3>Sofia Santos</h3><p>Enfermeira veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">SM</span><div><h3>Sónia Morgado</h3><p>Enfermeira veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">JF</span><div><h3>Joana Figueiredo</h3><p>Enfermeira veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">BH</span><div><h3>Beatriz Henriques</h3><p>Enfermeira veterinária</p></div></article>
+      <article class="mem"><span class="av" aria-hidden="true">CD</span><div><h3>Cristina Dias</h3><p>Auxiliar veterinária</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec white">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Perguntas frequentes</p>
+      <h2>Dúvidas que nos fazem muitas vezes</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Qual a idade ideal para iniciar as vacinas do meu cão?</summary><p>O programa de vacinas poderá ser iniciado às 5 semanas de idade, mas antes da vacinação o seu cão deverá ser desparasitado.</p></details>
+      <details><summary>Qual a idade ideal para vacinar o meu gato?</summary><p>O gato deve iniciar o programa de vacinas às 7–8 semanas de idade e ser vacinado contra a coriza, a panleucopénia, a clamidiose e a leucose felina.</p></details>
+      <details><summary>Qual a idade ideal para castrar o meu gato?</summary><p>O gato deve ser castrado depois de atingir a puberdade, por volta dos 6–9 meses.</p></details>
+      <details><summary>O meu coelho também precisa de vacinas?</summary><p>Os coelhos devem ser vacinados de 6 em 6 meses contra a mixomatose e a doença vírica hemorrágica.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap">
+    <p class="kicker">Contactos</p>
+    <h2>Guarda e Belmonte</h2>
+    <div class="places">
+      <div class="place">
+        <h3>Animalvet Hospital Veterinário</h3>
+        <p class="sub">Guarda</p>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Animalvet%20Hospital%20Veterin%C3%A1rio%2C%20Avenida%20Cidade%20de%20Salamanca%2054%2C%20Guarda" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Avenida Cidade de Salamanca, 54, 6300-538 Guarda</a></li>
+          <li><a href="tel:+351271238902"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>271 238 902</a></li>
+          <li><a href="tel:+351963322366"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>963 322 366 · urgências</a></li>
+          <li><a href="mailto:animalvet.clientes@sapo.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>animalvet.clientes@sapo.pt</a></li>
+        </ul>
+      </div>
+      <div class="place">
+        <h3>Consultório Veterinário Animalvet</h3>
+        <p class="sub">Belmonte</p>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Urb.%20S%C3%ADtio%20do%20Vale%2C%20Lote%2022C-4%2C%206250-020%20Belmonte" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Urb. Sítio do Vale, Lote 22C-4, 6250-020 Belmonte</a></li>
+          <li><a href="tel:+351275913103"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>275 913 103</a></li>
+          <li><a href="mailto:animalvet.clientes@sapo.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>animalvet.clientes@sapo.pt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="contact">
+      <div class="hrs">
+        <h3>Horário</h3>
+        <p><b>Segunda a sábado, das 10h às 20h.</b></p>
+        <p>Fora deste horário, numa urgência, ligue para o <b>963 322 366</b>.</p>
+      </div>
+      <form class="qf" id="form">
+        <h3>Formulário de contacto</h3>
+        <div class="row">
+          <label>Nome<input name="nome" required autocomplete="name"></label>
+          <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>Assunto
+          <select name="assunto"><option>Consulta</option><option>Vacinação</option><option>Cirurgia</option><option>FisioVet</option><option>Hospedagem</option><option>Outro</option></select>
+        </label>
+        <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Conte-nos o que precisa..."></textarea></label>
+        <button class="btn btn-red" type="submit">Enviar</button>
+        <p class="small">A mensagem abre no seu programa de e-mail, pronta a enviar. Numa urgência, ligue.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo-texto.webp" alt="Animalvet Hospital Veterinário" width="179" height="56" loading="lazy"></span>
+      <p><a href="tel:+351271238902">271 238 902</a> · <a href="tel:+351963322366">963 322 366</a> · <a href="mailto:animalvet.clientes@sapo.pt">animalvet.clientes@sapo.pt</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial do Animalvet. Textos e fotografias do site animalvet.pt; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351271238902"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:animalvet.clientes@sapo.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="tel:+351963322366">Urgência 24 h</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAssunto: '+v('assunto')+'\n\n'+v('mensagem');
+  location.href='mailto:animalvet.clientes@sapo.pt?subject='+encodeURIComponent('Mensagem pelo site — '+v('assunto'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Veterinária de Cascais · Dr. Marques Vieira</title>
+<meta name="description" content="Clínica Veterinária de Cascais, Dr. Marques Vieira: consultas todos os dias, incluindo fins de semana e feriados, urgências, cirurgia, internamento, radiologia, ecografia, banhos e tosquias e alojamento de cães.">
+<meta name="theme-color" content="#0d4f5c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16272b; --muted:#56696e; --deep:#0d4f5c; --deep-2:#093a44; --teal:#2fa9c0; --teal-l:#e4f5f8;
+  --pink:#d81b6a; --sun:#ffd83d; --paper:#fbfaf7; --line:#e3e9ea; --r:18px;
+  --font:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --serif:"DM Serif Display",Georgia,serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.ribbon{background:var(--deep-2);color:#b9d6dc;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-pink{background:var(--pink);color:#fff}
+.btn-pink:hover{background:#b8135a}
+.btn-deep{background:var(--deep);color:#fff}
+.btn-deep:hover{background:var(--deep-2)}
+.btn-line{border-color:var(--deep);color:var(--deep)}
+.btn-line:hover{background:var(--deep);color:#fff}
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand img{width:50px;height:50px;border-radius:50%}
+.brand span{font-weight:700;font-size:15px;line-height:1.15;color:var(--deep-2);min-width:0}
+.brand small{display:block;font-weight:500;font-size:12.5px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.nav{display:none;gap:26px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--pink)}
+.top-tel{display:none;text-decoration:none;font-weight:700;font-size:15px;color:var(--deep)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:400px){.brand span{font-size:13.5px}.brand small{display:none}}
+.hero{background:linear-gradient(160deg,#fff 0%,var(--teal-l) 100%);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);padding:54px 0 64px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;padding:80px 0 88px}}
+.hero .wrap>*{min-width:0}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.hero h1{font-size:clamp(40px,6.4vw,72px);margin:14px 0 18px;color:var(--deep-2)}
+.hero h1 em{font-style:italic;color:var(--teal)}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:560px;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:var(--muted)}
+.stars b{color:var(--deep-2);font-size:18px}
+.stars svg{width:18px;height:18px;color:#f0a500}
+.emblem{position:relative;justify-self:center;width:min(360px,80vw);aspect-ratio:1}
+.emblem .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--teal) 0 33%,var(--pink) 0 66%,var(--sun) 0 100%);opacity:.18}
+.emblem img{position:absolute;inset:12%;width:76%;height:76%;border-radius:50%;box-shadow:0 26px 60px -24px rgba(9,58,68,.55)}
+.emblem .tag{position:absolute;right:-4%;bottom:6%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px -18px rgba(9,58,68,.5);max-width:62%}
+.emblem .tag b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--pink);line-height:1}
+.emblem .tag span{font-size:13.5px;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+.facts{background:var(--deep);color:#fff}
+.facts ul{list-style:none;padding:24px 0;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.6vw,26px);line-height:1.15;color:var(--sun)}
+.facts span{font-size:14.5px;color:#c4dde2}
+section{scroll-margin-top:78px}
+.sec{padding:clamp(60px,9vw,100px) 0}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.sec h2{font-size:clamp(32px,4.8vw,50px);margin-top:10px;color:var(--deep-2)}
+.intro{max-width:660px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.white{background:#fff}
+.svcs{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;min-width:0}
+.svc .ic{width:42px;height:42px;border-radius:12px;background:var(--teal-l);display:grid;place-items:center;color:var(--deep);margin-bottom:12px}
+.svc .ic svg{width:22px;height:22px}
+.svc h3{font-family:var(--font);font-weight:700;font-size:17.5px;color:var(--deep-2);line-height:1.3}
+.svc p{color:var(--muted);font-size:15px;margin-top:4px}
+.svc.hot{background:var(--deep);border-color:var(--deep)}
+.svc.hot h3{color:#fff}.svc.hot p{color:#c4dde2}
+.svc.hot .ic{background:var(--pink);color:#fff}
+.about{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.about>*{min-width:0}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.list svg{width:20px;height:20px;color:var(--teal);flex:none;margin-top:3px}
+.week{background:var(--teal-l);border-radius:var(--r);padding:clamp(22px,4vw,32px)}
+.week h3{font-size:28px;color:var(--deep-2)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:18px}
+.days span{display:grid;place-items:center;aspect-ratio:1;border-radius:12px;background:#fff;font-weight:700;font-size:14px;color:var(--deep)}
+.days span.we{background:var(--deep);color:#fff}
+.week p{margin-top:16px;color:var(--muted);font-size:15.5px}
+.week p b{color:var(--ink)}
+.dark{background:var(--deep);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--sun)}
+.dark .intro{color:#c4dde2}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:var(--sun)}
+.ch svg{width:24px;height:24px;color:var(--sun);flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9cc3cb}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--pink)}
+.qf h3{font-size:28px;color:var(--deep-2)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1.5px solid #d2dfe1;border-radius:10px;background:#fbfdfd;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(47,169,192,.22)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+footer{background:var(--deep-2);color:#a7c6cd;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;border-radius:12px;padding:8px 12px}
+.foot .logo img{width:220px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #1d5560;font-size:13px;color:#7fa6ae}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:700;font-size:14px;color:var(--deep);border:1.5px solid #d2dfe1;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--pink);border-color:var(--pink);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Clínica Veterinária de Cascais</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Clínica Veterinária de Cascais, início"><img src="img/logo.webp" alt="" width="151" height="151"><span>Clínica Veterinária de Cascais<small>Dr. Marques Vieira</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#clinica">A clínica</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351214827410">214 827 410</a>
+    <a class="btn btn-pink" href="tel:+351214827410">Ligar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Clínica veterinária · Cascais</p>
+      <h1>O melhor de nós para <em>o seu melhor amigo</em></h1>
+      <p class="lead">Consultas todos os dias da semana, aos fins de semana e feriados. Se o problema de saúde do seu animal for grave, temos internamento para um acompanhamento mais próximo.</p>
+      <div class="ctas">
+        <a class="btn btn-pink" href="tel:+351214827410"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 214 827 410</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20de%20Cascais%2C%20Av.%2025%20de%20Abril%201010%2C%20Cascais" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,8</b> no Google · 376 avaliações</p>
+    </div>
+    <div class="emblem" aria-hidden="true">
+      <span class="ring"></span>
+      <img src="img/logo.webp" alt="" width="151" height="151">
+      <div class="tag"><b>7 dias</b><span>Consultas também aos fins de semana e feriados</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Todos os dias</b><span>Fins de semana e feriados incluídos</span></li>
+    <li><b>Internamento</b><span>E cuidados intensivos</span></li>
+    <li><b>Ao domicílio</b><span>Consultas em sua casa</span></li>
+    <li><b>Alojamento</b><span>Boxes individuais para cães</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços</p>
+      <h2>Os melhores cuidados, nos mais variados serviços</h2>
+      <p class="intro">Um conjunto de serviços importantes para o bem-estar do seu animal de companhia, da consulta de rotina à cirurgia.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc hot"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><h3>Serviço de urgências</h3><p>Serviço de urgências na clínica.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></span><h3>Consultas</h3><p>De rotina, de especialidade e ao domicílio.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3"/></svg></span><h3>Vacinação</h3><p>Efetuamos vacinações.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg></span><h3>Cirurgias</h3><p>Cirurgias efetuadas na clínica.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 20V8l10-5 10 5v12"/><path d="M6 20v-6h12v6M2 20h20"/></svg></span><h3>Internamento e cuidados intensivos</h3><p>Acompanhamento próximo nos casos graves.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg></span><h3>Análises clínicas</h3><p>E eletrocardiogramas.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7v10M9 9h6M9 12h6M9 15h6"/></svg></span><h3>Radiologia e ecografia</h3><p>Exames de imagem na clínica.</p></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><h3>Banhos e estética</h3><p>Banhos, tosquias e tratamentos estéticos para cães.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="clinica">
+  <div class="wrap about">
+    <div>
+      <p class="kicker">A clínica</p>
+      <h2>Todos os meios técnicos e humanos para cuidar do seu animal</h2>
+      <p class="intro">A Clínica Veterinária de Cascais dispõe de todos os meios técnicos e humanos para prestar cuidados de saúde ao seu animal de companhia. Na nossa clínica encontra uma equipa dedicada e competente.</p>
+      <ul class="list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Boxes individuais para alojamento de cães</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Unidade de internamento</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Alimentos e produtos para animais</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Consultas ao domicílio</li>
+      </ul>
+    </div>
+    <div class="week">
+      <h3>Consultas todos os dias</h3>
+      <div class="days" aria-label="Segunda a domingo">
+        <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span class="we">Sáb</span><span class="we">Dom</span>
+      </div>
+      <p><b>Também aos fins de semana e feriados.</b> Ligue para confirmar o horário.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Tem alguma dúvida?</h2>
+      <p class="intro">Ligue para a clínica ou deixe-nos uma mensagem. Estamos na Avenida 25 de Abril, em Cascais.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351214827410"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>214 827 410</b></span></a>
+        <a class="ch" href="tel:+351214827419"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>214 827 419</b></span></a>
+        <a class="ch" href="mailto:clinica.veterinaria.cascais@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>clinica.veterinaria.cascais@gmail.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20de%20Cascais%2C%20Av.%2025%20de%20Abril%201010%2C%20Cascais" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Av. 25 de Abril, 1010, 2750-642 Cascais</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Deixe-nos uma mensagem</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Assunto
+        <select name="assunto"><option>Consulta</option><option>Vacinação</option><option>Cirurgia</option><option>Banho e tosquia</option><option>Alojamento</option><option>Outro</option></select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Conte-nos o que precisa..."></textarea></label>
+      <button class="btn btn-pink" type="submit">Enviar mensagem</button>
+      <p class="small">A mensagem abre no seu programa de e-mail, pronta a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo-banner.webp" alt="Clínica Veterinária de Cascais, Dr. Marques Vieira" width="600" height="110" loading="lazy"></span>
+      <p><a href="tel:+351214827410">214 827 410</a> · <a href="tel:+351214827419">214 827 419</a> · <a href="mailto:clinica.veterinaria.cascais@gmail.com">clinica.veterinaria.cascais@gmail.com</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Clínica Veterinária de Cascais. Textos e logótipo do site cvcmarquesvieira.pt; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351214827410"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:clinica.veterinaria.cascais@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20de%20Cascais%2C%20Av.%2025%20de%20Abril%201010%2C%20Cascais" target="_blank" rel="noopener">Como chegar</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAssunto: '+v('assunto')+'\n\n'+v('mensagem');
+  location.href='mailto:clinica.veterinaria.cascais@gmail.com?subject='+encodeURIComponent('Mensagem pelo site — '+v('assunto'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

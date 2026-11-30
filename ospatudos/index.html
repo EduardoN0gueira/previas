@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Os Patudos · Clínica veterinária em Odivelas</title>
+<meta name="description" content="Os Patudos, clínica veterinária em Odivelas: medicina preventiva, análises, cardiologia, radiologia digital, ecografia, cirurgia, exóticos, banhos e tosquias. Urgências 24 h pelo 963 023 499.">
+<meta name="theme-color" content="#0f5f8c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16252e; --muted:#566872; --deep:#0f5f8c; --deep-2:#0b3f5c; --blue:#1d9ad6; --sky:#e7f4fb;
+  --orange:#f39200; --orange-d:#d77f00; --paper:#f8fafb; --line:#dfe9ee;
+  --r:18px; --font:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.ribbon{background:var(--deep-2);color:#bcd6e5;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.urg{background:var(--orange);color:#1d1200;font-weight:700;font-size:14.5px;text-align:center;padding:8px 16px;line-height:1.35}
+.urg a{text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-main{background:var(--orange);color:#1d1200}
+.btn-main:hover{background:#ffa31f}
+.btn-blue{background:var(--deep);color:#fff}
+.btn-blue:hover{background:var(--deep-2)}
+.btn-line{border-color:rgba(255,255,255,.8);color:#fff}
+.btn-line:hover{background:#fff;color:var(--deep)}
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+.brand img{width:168px}
+.nav{display:none;gap:26px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--blue)}
+.top-tel{display:none;text-decoration:none;font-weight:800;font-size:15px;color:var(--deep)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:380px){.brand img{width:140px}}
+.hero{background:linear-gradient(135deg,var(--deep-2),var(--deep) 60%,#1478ad);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);padding:50px 0 58px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;padding:74px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffc56b}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--orange);flex:none}
+.hero h1{font-size:clamp(34px,5.4vw,58px);margin:16px 0}
+.hero h1 span{color:#ffc56b}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:#d3e6f1}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:15px;color:#d3e6f1}
+.stars b{color:#fff;font-size:18px}
+.stars svg{width:18px;height:18px;color:#ffc940}
+.hero-pic{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px -24px rgba(0,0,0,.6);margin:0}
+.hero-pic img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.hero-pic figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);color:var(--deep);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;max-width:calc(100% - 28px)}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;padding:22px 0;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-weight:800;font-size:clamp(18px,2.6vw,22px);line-height:1.2;color:var(--deep)}
+.facts span{font-size:14.5px;color:var(--muted)}
+section{scroll-margin-top:76px}
+.sec{padding:clamp(60px,9vw,100px) 0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d)}
+.sec h2{font-size:clamp(28px,4.4vw,42px);margin-top:10px;color:var(--deep-2)}
+.intro{max-width:640px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.alt{background:#fff}
+.svcs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;min-width:0;display:flex;gap:16px;align-items:flex-start}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;color:var(--deep);flex:none}
+.svc .ic svg{width:22px;height:22px}
+.svc h3{font-size:18px;color:var(--deep-2)}
+.svc p{color:var(--muted);font-size:15px;margin-top:2px}
+.svc.hot{background:var(--deep);border-color:var(--deep);color:#fff}
+.svc.hot h3{color:#fff}.svc.hot p{color:#cfe3ef}
+.svc.hot .ic{background:var(--orange);color:#1d1200}
+.split{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:900px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.split>*{min-width:0}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.steps .n{width:32px;height:32px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.steps p{font-size:15.5px;color:var(--muted)}
+.steps b{color:var(--ink)}
+.hours{background:var(--deep-2);color:#fff;border-radius:var(--r);padding:clamp(24px,4vw,34px)}
+.hours h3{font-size:24px}
+.hours table{width:100%;border-collapse:collapse;margin-top:16px;font-size:16px}
+.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16);vertical-align:top}
+.hours th{font-weight:700;padding-right:12px}
+.hours td{color:#d3e6f1}
+.hours .urgbox{margin-top:20px;background:var(--orange);color:#1d1200;border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:center;text-decoration:none}
+.hours .urgbox svg{width:26px;height:26px;flex:none}
+.hours .urgbox small{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.hours .urgbox b{font-size:21px;font-weight:800}
+.dark{background:var(--deep);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ffc56b}
+.dark .intro{color:#cfe3ef}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:#ffc56b}
+.ch svg{width:24px;height:24px;color:#ffc56b;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a9c8da}
+.ch b{font-weight:700;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--orange)}
+.qf h3{font-size:24px;color:var(--deep-2)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #cddbe3;border-radius:10px;background:#fbfdfe;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(29,154,214,.2)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted);font-weight:500}
+.qf .btn{width:100%}
+footer{background:var(--deep-2);color:#b4cddb;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;border-radius:12px;padding:8px 12px}
+.foot .logo img{width:150px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #234d66;font-size:13px;color:#86a9bd}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;color:var(--deep);border:1.5px solid #cddbe3;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--orange);border-color:var(--orange);color:#1d1200}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para Os Patudos</div>
+<div class="urg">Urgências 24 horas: <a href="tel:+351963023499">963 023 499</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Grupo Os Patudos, início"><img src="img/logo-grupo.webp" alt="Grupo Os Patudos" width="256" height="69"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#funcionamento">Horário e marcações</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351219343535">219 343 535</a>
+    <a class="btn btn-blue" href="tel:+351219343535">Marcar consulta</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Clínica veterinária · Odivelas</p>
+      <h1>Há mais de 10 anos a cuidar <span>dos seus patudos</span></h1>
+      <p class="lead">Medicina preventiva, análises, cardiologia, radiologia digital, ecografia, cirurgia e banhos e tosquias, com um horário alargado e um número de urgência que atende 24 horas por dia.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="tel:+351963023499"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Urgência 24 h</a>
+        <a class="btn btn-line" href="tel:+351219343535">Marcar consulta</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,5</b> no Google · 561 avaliações</p>
+    </div>
+    <figure class="hero-pic">
+      <picture><source media="(max-width:700px)" srcset="img/montra-m.webp"><img src="img/montra.webp" alt="Montra da Clínica Veterinária Os Patudos em Odivelas" width="1400" height="786"></picture>
+      <figcaption>Rua Professora Olga Passos, 8A · Odivelas</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Urgências 24 h</b><span>963 023 499, a qualquer hora</span></li>
+    <li><b>Seg. a sex.</b><span>10h30–13h30 e 16h–20h30</span></li>
+    <li><b>Sábados</b><span>10h30–13h30 e 15h–18h</span></li>
+    <li><b>Exóticos</b><span>Medicina de exóticos</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Os nossos serviços</p>
+      <h2>Serviços veterinários profissionais</h2>
+      <p class="intro">Da vacinação à cirurgia ortopédica, pode contar connosco para garantir o melhor tratamento do seu animal de estimação.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc hot"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><h3>Urgências 24 h</h3><p>Em caso de urgência, a qualquer hora, ligue para o 963 023 499.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3"/></svg></span><div><h3>Medicina preventiva e vacinação</h3><p>Acompanhamento do seu animal ao longo do seu crescimento.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 2v6L4 18a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3L15 8V2M8 2h8M7 14h10"/></svg></span><div><h3>Análises clínicas</h3><p>Desde análises de despiste a exames, para o melhor tratamento.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/><path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"/></svg></span><div><h3>Medicina interna, cardiologia e oncologia</h3><p>Consultas de medicina interna, cardiologia e oncologia.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7v10M9 9h6M9 12h6M9 15h6"/></svg></span><div><h3>Radiologia digital, ecografia e endoscopia</h3><p>Meios de diagnóstico por imagem na própria clínica.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 4 6 6M4 20l9.5-9.5M12 6l6 6-7 7H5v-6z"/></svg></span><div><h3>Cirurgia geral e ortopédica</h3><p>Cirurgia geral e cirurgia ortopédica.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 7h.01M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.3-2.3L2 20"/><path d="m20 7 2 .5-2 .5M10 18v3M14 17.8V21M7.5 18a6.5 6.5 0 0 1 2.4-9.6"/></svg></span><div><h3>Medicina de exóticos</h3><p>Consultas também para animais exóticos.</p></div></article>
+      <article class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span><div><h3>Banhos e tosquias</h3><p>Banhos e tosquias na própria clínica.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="funcionamento">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Funcionamento</p>
+      <h2>Marque antes de vir. Numa urgência, ligue já.</h2>
+      <p class="intro">Agradecemos a marcação prévia das consultas e tratamentos. Caso venha sem marcação, faremos tudo para o atender, conforme a urgência de cada caso e a nossa disponibilidade.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><p><b>Ligue para marcar.</b> Telefone para a clínica e escolha o horário da consulta.</p></li>
+        <li><span class="n">2</span><p><b>Chegue à hora marcada.</b> Assim reduzimos o tempo de espera para todos.</p></li>
+        <li><span class="n">3</span><p><b>Urgência fora de horas?</b> Ligue para o 963 023 499: o número funciona 24 horas por dia.</p></li>
+      </ol>
+    </div>
+    <div class="hours">
+      <h3>Horário de atendimento</h3>
+      <table>
+        <tr><th scope="row">Segunda a sexta</th><td>10h30–13h30 · 16h–20h30</td></tr>
+        <tr><th scope="row">Sábado</th><td>10h30–13h30 · 15h–18h</td></tr>
+      </table>
+      <a class="urgbox" href="tel:+351963023499"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Urgências 24 horas</small><b>963 023 499</b></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Visite-nos, ligue ou envie um e-mail</h2>
+      <p class="intro">Esclareça as suas dúvidas sobre o seu animal ou sobre os tratamentos e serviços que lhe podemos prestar.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351219343535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Clínica (rede fixa)</small><b>219 343 535</b></span></a>
+        <a class="ch" href="tel:+351963023499"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Urgências 24 h (rede móvel)</small><b>963 023 499</b></span></a>
+        <a class="ch" href="mailto:geral@ospatudos.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@ospatudos.pt</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Os%20Patudos%2C%20Rua%20Professora%20Olga%20Passos%208A%2C%20Odivelas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Rua Professora Olga Passos, 8A, 2675-420 Odivelas</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Pedido de contacto</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Animal
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Exótico</option><option>Outro</option></select>
+        </label>
+        <label>Assunto
+          <select name="assunto"><option>Marcar consulta</option><option>Vacinação</option><option>Cirurgia</option><option>Banho e tosquia</option><option>Outra dúvida</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Conte-nos o que precisa..."></textarea></label>
+      <button class="btn btn-main" type="submit">Enviar pedido</button>
+      <p class="small">A mensagem abre no seu programa de e-mail, pronta a enviar. Numa urgência, ligue para o 963 023 499.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo-grupo.webp" alt="Grupo Os Patudos" width="256" height="69" loading="lazy"></span>
+      <p><a href="tel:+351219343535">219 343 535</a> · <a href="tel:+351963023499">963 023 499 (24 h)</a> · <a href="mailto:geral@ospatudos.pt">geral@ospatudos.pt</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial d'Os Patudos. Textos e fotografia do site ospatudos.pt; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351219343535"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Marcar</a>
+  <a href="mailto:geral@ospatudos.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="tel:+351963023499">Urgência 24 h</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAnimal: '+v('animal')+'\nAssunto: '+v('assunto')+'\n\n'+v('mensagem');
+  location.href='mailto:geral@ospatudos.pt?subject='+encodeURIComponent('Pedido de contacto — '+v('assunto'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mascotes Sortudas · Clínica veterinária em Alfornelos</title>
+<meta name="description" content="Clínica Veterinária Mascotes Sortudas, em Alfornelos: consultas, vacinação, análises com laboratório interno, ecografia, raio-X, cirurgia, estomatologia e grooming. Marcações online.">
+<meta name="theme-color" content="#1f2c4c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1f2638; --muted:#5d6577; --navy:#1f2c4c; --navy-2:#141d35; --orange:#e2803a; --orange-d:#c4672a;
+  --cream:#fbf6ef; --peach:#fbe9da; --line:#ece2d6; --r:20px;
+  --font:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif; --serif:"Fraunces",Georgia,serif;
+  --wrap:min(1140px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.ribbon{background:var(--navy-2);color:#c3cae0;font-size:13px;text-align:center;padding:7px 16px;line-height:1.35}
+.ribbon b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;font-family:var(--font)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-main{background:var(--orange);color:#fff}
+.btn-main:hover{background:var(--orange-d)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.top{position:sticky;top:0;z-index:40;background:rgba(251,246,239,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:74px}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}
+.brand img{width:150px;mix-blend-mode:multiply}
+.nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--orange-d)}
+.top-tel{display:none;text-decoration:none;font-weight:700;font-size:15px;color:var(--navy)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+.hero .wrap{display:grid;gap:34px;grid-template-columns:minmax(0,1fr);padding:46px 0 60px}
+@media (min-width:920px){.hero .wrap{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;padding:70px 0 80px}}
+.hero .wrap>*{min-width:0}
+.eyebrow{font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+.hero h1{font-size:clamp(34px,5.6vw,60px);margin:14px 0 16px;color:var(--navy)}
+.hero h1 em{font-style:italic;color:var(--orange-d)}
+.hero .lead{font-size:clamp(16.5px,2vw,19px);max-width:540px;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stars{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:var(--muted)}
+.stars b{color:var(--navy);font-size:18px}
+.stars svg{width:18px;height:18px;color:#f0a500}
+.collage{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px}
+.collage figure{margin:0;border-radius:var(--r);overflow:hidden;background:#eadfd2}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .a{grid-row:span 2;aspect-ratio:3/4}
+.collage .b,.collage .c{aspect-ratio:4/3}
+.badge{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--navy);font-weight:600}
+.badge svg{width:16px;height:16px;color:var(--orange-d);flex:none}
+.facts{background:var(--navy);color:#fff}
+.facts ul{list-style:none;padding:24px 0;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(20px,2.6vw,25px);line-height:1.2;color:#ffd3b0}
+.facts span{font-size:14.5px;color:#c9d0e4}
+section{scroll-margin-top:78px}
+.sec{padding:clamp(60px,9vw,100px) 0}
+.kicker{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d)}
+.sec h2{font-size:clamp(28px,4.4vw,44px);margin-top:10px;color:var(--navy)}
+.intro{max-width:660px;margin-top:14px;color:var(--muted)}
+.head{margin-bottom:34px}
+.white{background:#fff}
+.svcs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;min-width:0}
+.svc h3{font-size:20px;color:var(--navy)}
+.svc p{color:var(--muted);font-size:15.5px;margin-top:6px}
+.svc .tag{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-d);margin-bottom:8px}
+.lab{margin-top:18px;background:var(--peach);border-radius:var(--r);padding:20px 22px;display:flex;gap:14px;align-items:flex-start}
+.lab svg{width:26px;height:26px;flex:none;color:var(--orange-d);margin-top:2px}
+.lab p{font-size:15.5px}
+.story{display:grid;gap:40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:900px){.story{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}}
+.story>*{min-width:0}
+.timeline{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.timeline b{font-family:var(--serif);font-size:22px;color:var(--orange-d)}
+.timeline p{font-size:15.5px;color:var(--muted)}
+.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rooms figure{margin:0;border-radius:16px;overflow:hidden;position:relative;background:#eadfd2}
+.rooms img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rooms figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);color:var(--navy);font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;max-width:calc(100% - 20px)}
+.team{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1060px){.team{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.mem{background:var(--cream);border-radius:var(--r);overflow:hidden;min-width:0}
+.mem img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+.mem .tx{padding:12px 14px 16px}
+.mem h3{font-family:var(--font);font-weight:700;font-size:16px;color:var(--navy);line-height:1.25}
+.mem p{font-size:13.5px;color:var(--muted);margin-top:2px}
+.extra{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:0}
+@media (min-width:860px){.extra{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3.5vw,32px);min-width:0}
+.box h3{font-size:24px;color:var(--navy)}
+.box p{color:var(--muted);margin-top:10px;font-size:15.5px}
+.dark{background:var(--navy);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#ffb889}
+.dark .intro{color:#c9d0e4}
+.contact{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px}}
+.contact>*{min-width:0}
+.chs{display:grid;gap:10px;margin-top:24px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);text-decoration:none;color:#fff;min-width:0;transition:border-color .2s ease}
+.ch:hover{border-color:#ffb889}
+.ch svg{width:24px;height:24px;color:#ffb889;flex:none}
+.ch span{min-width:0}
+.ch small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a9b2cc}
+.ch b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,34px);display:grid;gap:14px;border-top:6px solid var(--orange)}
+.qf h3{font-size:25px;color:var(--navy)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600;min-width:0}
+.qf input,.qf select,.qf textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1.5px solid #ddd3c6;border-radius:10px;background:#fffdfa;color:var(--ink);width:100%;min-width:0}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--orange);outline:none;box-shadow:0 0 0 3px rgba(226,128,58,.22)}
+.qf .row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.qf .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qf .small{font-size:14px;color:var(--muted)}
+.qf .btn{width:100%}
+footer{background:var(--navy-2);color:#b1b9d1;padding:40px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.foot .logo{background:#fff;border-radius:12px;padding:6px 12px}
+.foot .logo img{width:130px}
+.foot a{color:#fff}
+.demo{margin-top:22px;padding-top:16px;border-top:1px solid #2b3654;font-size:13px;color:#8992ad}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:700;font-size:14px;color:var(--navy);border:1.5px solid #ddd3c6;min-width:0;white-space:nowrap}
+.mbar a.go{background:var(--orange);border-color:var(--orange);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (min-width:761px){.mbar{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="ribbon">Prévia preparada por <b>Eduardo Nogueira</b> para a Clínica Veterinária Mascotes Sortudas</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Mascotes Sortudas, início"><img src="img/logo.webp" alt="Mascotes Sortudas, Clínica Veterinária" width="600" height="256"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#clinica">A clínica</a>
+      <a href="#equipa">Equipa</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351214741512">214 741 512</a>
+    <a class="btn btn-main" href="https://www.vet-scheduling.com/?clinicHash=d53xka7ag" target="_blank" rel="noopener">Marcar consulta</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Clínica veterinária · Alfornelos</p>
+      <h1>Mais que uma equipa, <em>somos uma família</em></h1>
+      <p class="lead">Somos uma clínica familiar, com ótimas instalações e equipamentos e uma excelente equipa. Começámos em 2015 como loja de bairro e hoje temos três consultórios, raio-X, ecografia, laboratório e sala de cirurgia.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="https://www.vet-scheduling.com/?clinicHash=d53xka7ag" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Marcar online</a>
+        <a class="btn btn-line" href="tel:+351935793892">Ligar 935 793 892</a>
+      </div>
+      <p class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><b>4,8</b> no Google · 249 avaliações</p>
+    </div>
+    <div>
+      <div class="collage">
+        <figure class="a"><img src="img/rececao.webp" alt="Receção da Clínica Veterinária Mascotes Sortudas" width="900" height="1200"></figure>
+        <figure class="b"><picture><source media="(max-width:700px)" srcset="img/espera-m.webp"><img src="img/espera.webp" alt="Sala de espera da clínica" width="1100" height="825"></picture></figure>
+        <figure class="c"><img src="img/consultorio.webp" alt="Interior da clínica" width="800" height="600"></figure>
+      </div>
+      <p class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Av. Ruy Luís Gomes, 7A · junto à farmácia de Alfornelos</p>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>3 consultórios</b><span>Cão, gato e híbrido</span></li>
+    <li><b>2 salas de espera</b><span>Uma para cães, outra para gatos</span></li>
+    <li><b>Laboratório interno</b><span>Resultados ainda durante a consulta</span></li>
+    <li><b>Desde 2015</b><span>No bairro de Alfornelos</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Serviços</p>
+      <h2>Tudo o que o seu animal precisa, no mesmo sítio</h2>
+      <p class="intro">Da consulta de rotina à cirurgia de especialidade, com meios de diagnóstico na própria clínica.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc"><span class="tag">Consultas</span><h3>Consultas gerais e de especialidade</h3><p>Avaliação completa e, quando é preciso, consultas de dermatologia, cardiologia, ortopedia, oftalmologia, exóticos e outras.</p></article>
+      <article class="svc"><span class="tag">Prevenção</span><h3>Vacinação, desparasitação e microchip</h3><p>Antes de cada vacina avaliamos o estado de saúde e o histórico do seu cão ou gato.</p></article>
+      <article class="svc"><span class="tag">Diagnóstico</span><h3>Análises clínicas</h3><p>Hemograma, bioquímica, análises endócrinas e testes rápidos no nosso laboratório interno.</p></article>
+      <article class="svc"><span class="tag">Imagem</span><h3>Ecografia, ecocardiografia e raio-X</h3><p>Exames não invasivos para avaliar órgãos internos, coração e ossos.</p></article>
+      <article class="svc"><span class="tag">Cirurgia</span><h3>Cirurgia geral e de especialidade</h3><p>Sala de cirurgia e recobro na clínica, para cirurgias de tecidos moles, ortopédicas e outras.</p></article>
+      <article class="svc"><span class="tag">Bem-estar</span><h3>Estomatologia, grooming e nutrição</h3><p>Saúde oral, banhos e tosquias no espaço de grooming e aconselhamento sobre alimentação.</p></article>
+    </div>
+    <div class="lab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <p><b>Resultados em cerca de 10 minutos.</b> Com o laboratório interno, a maioria das análises fica pronta ainda durante a consulta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="clinica">
+  <div class="wrap story">
+    <div>
+      <p class="kicker">A nossa história</p>
+      <h2>Nem sempre fomos assim</h2>
+      <ol class="timeline">
+        <li><b>2015</b><p>Abre a loja de animais Mascotes Sortudas, uma loja de bairro onde os clientes se conheciam pelo nome.</p></li>
+        <li><b>2017</b><p>As instalações são reformuladas e nasce o Consultório Veterinário Mascotes Sortudas.</p></li>
+        <li><b>2018</b><p>Expandimos ao piso inferior: dois consultórios, sala de cirurgia, recobro, laboratório e ecografia.</p></li>
+        <li><b>Hoje</b><p>Três consultórios, três veterinárias, raio-X e um laboratório interno com mais máquinas de análises.</p></li>
+      </ol>
+    </div>
+    <div class="rooms">
+      <figure><img src="img/entrada.webp" alt="Lugares de espera junto à montra" width="800" height="600" loading="lazy"><figcaption>Sala de espera</figcaption></figure>
+      <figure><img src="img/banhos.webp" alt="Banho de um cão na sala de banhos e tosquias" width="600" height="743" loading="lazy" style="object-position:50% 40%"><figcaption>Banhos e tosquias</figcaption></figure>
+      <figure><img src="img/ecografia.webp" alt="Sala de ecografia" width="720" height="540" loading="lazy"><figcaption>Ecografia</figcaption></figure>
+      <figure><img src="img/cirurgia.webp" alt="Material cirúrgico preparado" width="720" height="540" loading="lazy"><figcaption>Sala de cirurgia</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="equipa">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">A nossa equipa</p>
+      <h2>As caras que vai encontrar</h2>
+      <p class="intro">Veterinárias, auxiliar, grooming, administração e a gerência: mais que uma equipa, somos uma família.</p>
+    </div>
+    <div class="team">
+      <article class="mem"><img src="img/andreia.webp" alt="Andreia Machado" width="300" height="399" loading="lazy"><div class="tx"><h3>Andreia Machado</h3><p>Médica veterinária e diretora clínica</p></div></article>
+      <article class="mem"><img src="img/joana.webp" alt="Joana Trincheiras" width="300" height="399" loading="lazy"><div class="tx"><h3>Joana Trincheiras</h3><p>Médica veterinária</p></div></article>
+      <article class="mem"><img src="img/ana.webp" alt="Ana Lopes" width="300" height="399" loading="lazy"><div class="tx"><h3>Ana Lopes</h3><p>Auxiliar veterinária</p></div></article>
+      <article class="mem"><img src="img/jose.webp" alt="José Alves" width="280" height="374" loading="lazy"><div class="tx"><h3>José Alves</h3><p>Grooming</p></div></article>
+      <article class="mem"><img src="img/mariajoao.webp" alt="Maria João Martins" width="300" height="400" loading="lazy"><div class="tx"><h3>Maria João Martins</h3><p>Administrativa</p></div></article>
+      <article class="mem"><img src="img/antonio.webp" alt="António Ferreira" width="281" height="369" loading="lazy"><div class="tx"><h3>António Ferreira</h3><p>Gerente</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec white">
+  <div class="wrap extra">
+    <div class="box">
+      <p class="kicker">Seguros de saúde animal</p>
+      <h3>Trabalhamos com a Fidelidade e com a rede Animadomus</h3>
+      <p>Com o seguro da Fidelidade, parte da fatura é logo descontada no ato da consulta. A rede Animadomus funciona com desconto direto e co-pagamento, e trabalha com várias seguradoras.</p>
+    </div>
+    <div class="box">
+      <p class="kicker">Ação social</p>
+      <h3>Ajudamos os animais que mais precisam</h3>
+      <p>Desde sempre trabalhamos com várias associações, com protocolos para a esterilização de animais carenciados, o programa CED e um banco de medicamentos para animais carenciados ou de rua.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Fale connosco</h2>
+      <p class="intro">Ligue, escreva-nos ou marque a consulta online. Estamos junto à farmácia de Alfornelos.</p>
+      <div class="chs">
+        <a class="ch" href="tel:+351214741512"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>214 741 512</b></span></a>
+        <a class="ch" href="tel:+351935793892"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel</small><b>935 793 892</b></span></a>
+        <a class="ch" href="mailto:cvmascotessortudas@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>cvmascotessortudas@gmail.com</b></span></a>
+        <a class="ch" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterin%C3%A1ria%20Mascotes%20Sortudas%2C%20Av.%20Ruy%20Lu%C3%ADs%20Gomes%207A%2C%20Alfornelos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Morada</small><b>Av. Ruy Luís Gomes, 7A, 2650-130 Alfornelos</b></span></a>
+      </div>
+    </div>
+    <form class="qf" id="form">
+      <h3>Envie-nos uma mensagem</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Animal
+          <select name="animal"><option>Cão</option><option>Gato</option><option>Outro</option></select>
+        </label>
+        <label>Assunto
+          <select name="assunto"><option>Consulta</option><option>Vacinação</option><option>Cirurgia</option><option>Grooming</option><option>Seguros</option><option>Outro</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Conte-nos o que precisa..."></textarea></label>
+      <button class="btn btn-main" type="submit">Enviar mensagem</button>
+      <p class="small">A mensagem abre no seu programa de e-mail, pronta a enviar. Para marcar, pode também usar a marcação online.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo.webp" alt="Mascotes Sortudas" width="600" height="256" loading="lazy"></span>
+      <p><a href="tel:+351214741512">214 741 512</a> · <a href="tel:+351935793892">935 793 892</a> · <a href="mailto:cvmascotessortudas@gmail.com">cvmascotessortudas@gmail.com</a></p>
+      <p><a href="https://www.facebook.com/CVMascotesSortudas/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/mascotes.sortudas/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Clínica Veterinária Mascotes Sortudas. Textos e fotografias do site mascotessortudas.com; avaliação do Google.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351935793892"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:cvmascotessortudas@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="https://www.vet-scheduling.com/?clinicHash=d53xka7ag" target="_blank" rel="noopener">Marcar online</a>
+</nav>
+
+<script>
+document.getElementById('form').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+  var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nAnimal: '+v('animal')+'\nAssunto: '+v('assunto')+'\n\n'+v('mensagem');
+  location.href='mailto:cvmascotessortudas@gmail.com?subject='+encodeURIComponent('Mensagem pelo site — '+v('assunto'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
