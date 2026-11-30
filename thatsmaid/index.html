@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>That's MAID · Limpeza, jardinagem e manutenção de Alojamento Local na Madeira</title>
+<meta name="description" content="That's MAID: limpeza, jardinagem e manutenção para Alojamentos Locais e casas particulares em toda a Ilha da Madeira. WhatsApp (+351) 926 077 036.">
+<meta name="theme-color" content="#d6336c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/quarto.webp">
+<style>
+:root{
+  --pink:#d6336c; --pink-d:#b5245a; --pink-l:#fdebf1; --teal:#4fb3a9; --teal-l:#e6f5f3; --sun:#f3c64f;
+  --ink:#2a1f27; --paper:#fffafb; --white:#fff; --text:#2a1f27; --muted:#6e5f68;
+  --line:#f1dfe6; --line-d:rgba(255,255,255,.16);
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--text);background:var(--paper);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.025em;font-weight:800}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 16px/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-pink{background:var(--pink);color:#fff}
+.btn-pink:hover{background:var(--pink-d)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{height:46px;width:auto}
+.logo span{font-weight:800;font-size:19px;letter-spacing:-.01em}
+.logo small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:-2px}
+.nav{display:none;gap:26px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--pink)}
+.top-right{display:flex;align-items:center;gap:14px}
+.top-tel{display:none;text-decoration:none;font-weight:700}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:1000px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:380px){.logo span{font-size:17px}.top .btn{padding:0 14px}}
+
+.hero{background:linear-gradient(180deg,var(--pink-l),var(--paper));overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center;padding:clamp(40px,7vw,90px) 0}
+@media (min-width:920px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:56px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--pink-d)}
+.pill svg{width:16px;height:16px}
+.hero h1{font-size:clamp(40px,6.6vw,74px);margin:18px 0}
+.hero h1 em{font-style:normal;color:var(--pink)}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stat{display:flex;align-items:center;gap:14px;margin-top:30px}
+.stat b{font-size:36px;color:var(--pink);line-height:1}
+.stat span{font-size:15px;color:var(--muted);max-width:220px;line-height:1.35}
+.hero-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:540px;margin-inline:auto;width:100%}
+.hero-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -35px rgba(42,31,39,.6)}
+.hero-photos img:last-child{margin-top:40px}
+
+.sec{padding:clamp(66px,9vw,108px) 0}
+.sec-white{background:var(--white)}
+.sec-ink{background:var(--ink);color:#fff}
+.kicker{font-size:14px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.sec-ink .kicker{color:var(--sun)}
+.sec h2{font-size:clamp(30px,4.6vw,50px);margin-top:10px}
+.intro{max-width:640px;margin-top:14px;color:var(--muted);font-size:18px}
+.sec-ink .intro{color:#d8c9d1}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:40px}
+
+.svc{display:grid;gap:16px}
+@media (min-width:860px){.svc{grid-template-columns:repeat(3,1fr)}}
+.s{background:var(--white);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.s img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.s div{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px}
+.s h3{font-size:24px}
+.s p{color:var(--muted);font-size:16px}
+.s ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
+.s li{display:flex;gap:8px;align-items:flex-start}
+.s li svg{width:18px;height:18px;color:var(--teal);flex:none;margin-top:3px}
+.price{display:inline-block;margin-top:6px;padding:6px 12px;border-radius:999px;background:var(--teal-l);color:#25776f;font-weight:700;font-size:14px}
+
+.deep{display:grid;gap:40px;align-items:center}
+@media (min-width:920px){.deep{grid-template-columns:.9fr 1.1fr;gap:60px}}
+.deep-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.deep-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips span{padding:9px 14px;border-radius:999px;background:var(--pink-l);color:var(--pink-d);font-weight:600;font-size:15px}
+.free{margin-top:22px;padding:16px 18px;border-radius:16px;background:var(--teal-l);font-size:16px}
+.free b{color:#25776f}
+
+.steps{display:grid;gap:14px;counter-reset:s}
+@media (min-width:700px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.steps{grid-template-columns:repeat(5,1fr)}}
+.st{counter-increment:s;padding:22px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid var(--line-d)}
+.st::before{content:"0" counter(s);display:block;font-size:30px;font-weight:800;color:var(--sun);margin-bottom:10px}
+.st h3{font-size:20px;margin-bottom:6px}
+.st p{font-size:15px;color:#d8c9d1}
+
+.faq{display:grid;gap:12px;max-width:860px}
+details{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:0 20px}
+summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:24px;color:var(--pink)}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 18px;color:var(--muted)}
+
+.team{display:grid;gap:40px;align-items:center}
+@media (min-width:900px){.team{grid-template-columns:1fr 1fr;gap:60px}}
+.phases{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px;counter-reset:p}
+.phases li{counter-increment:p;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--paper);border:1px solid var(--line);font-weight:600}
+.phases li::before{content:counter(p);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:#fff;font-weight:800;font-size:15px}
+.team-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.1fr;gap:60px}}
+.channels{display:grid;gap:12px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);text-decoration:none;color:#fff;border:1px solid var(--line-d);transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--sun);transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:var(--sun);flex:none}
+.ch small{display:block;color:#cdbcc5;font-size:13px;font-weight:500}
+.ch b{font-weight:700;font-size:17px;word-break:break-word}
+form.qf{background:var(--white);color:var(--text);padding:clamp(24px,4vw,40px);border-radius:22px;display:grid;gap:16px}
+.qf h3{font-size:28px}
+.qf label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.qf input,.qf textarea,.qf select{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #e3cdd6;border-radius:12px;background:var(--white);color:var(--text);width:100%}
+.qf input:focus,.qf textarea:focus,.qf select:focus{border-color:var(--pink);outline:none;box-shadow:0 0 0 3px rgba(214,51,108,.2)}
+.qf .row{display:grid;gap:16px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+body>footer{background:#1d151b;color:#cdbcc5;padding:46px 0 120px;font-size:15px}
+@media (min-width:761px){body>footer{padding-bottom:42px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot img{height:54px;width:auto}
+.foot a{color:#fff}
+.demo{margin-top:26px;padding-top:16px;border-top:1px solid #34262f;font-size:13px;color:#9a8792}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(42,31,39,.97);border-top:1px solid var(--line-d)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:700;color:#fff;border:1.5px solid rgba(255,255,255,.3);white-space:nowrap}
+.mbar a.go{background:var(--pink);border-color:var(--pink)}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:14px;gap:5px}.mbar svg{width:16px;height:16px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .d1{transition-delay:.08s}.js .d2{transition-delay:.16s}.js .d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="That's MAID, início"><img src="img/icone.webp" alt="" width="160" height="160"><span>That's MAID<small>Home Services</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços AL</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#equipa">Sobre nós</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-tel" href="tel:+351933909017">933 909 017</a>
+      <a class="btn btn-pink" href="#contacto">Orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>Em toda a Ilha da Madeira</p>
+      <h1>Guarde o tempo para si! <em>Deixe o trabalho para nós.</em></h1>
+      <p class="lead">Limpeza, jardinagem e manutenção para Proprietários de Alojamento Local e para casas particulares de quem tem a vida ocupada.</p>
+      <div class="ctas">
+        <a class="btn btn-pink" href="https://wa.me/351926077036" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>
+          Pedir orçamento no WhatsApp
+        </a>
+        <a class="btn btn-line" href="tel:+351933909017">Ligar 933 909 017</a>
+      </div>
+      <p class="stat"><b>3000+</b><span>serviços AL prestados no último ano</span></p>
+    </div>
+    <div class="hero-photos">
+      <img src="img/quarto.webp" alt="Quarto de Alojamento Local com camas feitas e toalhas dobradas" width="500" height="667" fetchpriority="high">
+      <img src="img/jardim.webp" alt="Terraço com floreiras de madeira e mangueira arrumada" width="500" height="667">
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Serviços AL</p>
+        <h2 class="reveal d1">O seu negócio no nível seguinte</h2>
+      </div>
+      <p class="intro reveal d2">Obtenha melhores reviews e deixe o pó e as teias de aranha para os profissionais.</p>
+    </div>
+    <div class="svc">
+      <article class="s reveal"><img src="img/cozinha-lava.webp" alt="Lava-loiça e bancada limpos numa cozinha de AL" loading="lazy" width="500" height="667"><div><h3>Limpeza</h3><p>Limpeza detalhada e abrangente de todas as áreas, para que cada espaço fique impecável e pronto para receber os hóspedes.</p></div></article>
+      <article class="s reveal d1"><img src="img/jardim-2.webp" alt="Floreiras num terraço ao sol" loading="lazy" width="500" height="667"><div><h3>Jardinagem</h3><ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Corte e manutenção da relva</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Poda de arbustos e árvores</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Remoção de ervas daninhas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Montagem de sistemas de irrigação</li>
+      </ul><span class="price">A partir de 14€/hora</span></div></article>
+      <article class="s reveal d2"><img src="img/prateleira.webp" alt="Estante arrumada num apartamento" loading="lazy" width="500" height="667"><div><h3>Manutenção</h3><p>Ao realizarmos um serviço de limpeza, estamos ao mesmo tempo a identificar potenciais problemas e a reportá-los a si. Handyman? Temos!</p><ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Inspeção prévia e registo fotográfico</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Substituição de peças e relatórios detalhados</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Serviço SOS</li>
+      </ul><span class="price">Mão-de-obra a 14€/hora</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="limpeza">
+  <div class="wrap deep">
+    <div class="deep-photos reveal">
+      <img src="img/placa.webp" alt="Placa de fogão limpa" loading="lazy" width="500" height="667">
+      <img src="img/armario.webp" alt="Interior de armário com loiça arrumada" loading="lazy" width="500" height="667">
+    </div>
+    <div>
+      <p class="kicker reveal">Limpeza profunda AL</p>
+      <h2 class="reveal d1">O que está incluído</h2>
+      <div class="chips reveal d2">
+        <span>Cozinha</span><span>Casa de banho</span><span>Quartos e camas feitas</span><span>Pavimentos esfregados e aspirados</span><span>Peitoris e rodapés</span><span>Interruptores e puxadores</span><span>Janelas interiores</span><span>Interior de armários</span><span>Interior de frigoríficos</span><span>Forno e micro-ondas</span><span>Varandas, terraços e quintais</span>
+      </div>
+      <p class="free reveal"><b>Que produtos preciso de ter em casa?</b> Absolutamente nenhuns. A That's MAID leva todos os produtos necessários ao serviço.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ink" id="como-funciona">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Como funciona?</p>
+        <h2 class="reveal d1">Cinco passos, do agendamento ao feedback</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="st reveal"><h3>Agendamento</h3><p>Contacte-nos via WhatsApp. Respondemos sempre no dia!</p></div>
+      <div class="st reveal d1"><h3>Consulta inicial</h3><p>Para entender as suas necessidades e personalizar o serviço.</p></div>
+      <div class="st reveal d2"><h3>Execução</h3><p>A equipa chega no horário agendado e faz uma limpeza detalhada de todas as áreas.</p></div>
+      <div class="st reveal d3"><h3>Inspeção de qualidade</h3><p>Com documentação fotográfica, para garantir que todos os padrões foram cumpridos.</p></div>
+      <div class="st reveal"><h3>Feedback e ajustes</h3><p>Estamos sempre abertos a ajustes para garantir a sua total satisfação.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="equipa">
+  <div class="wrap team">
+    <div class="team-photo reveal"><img src="img/quarto-2.webp" alt="Quarto de AL preparado para os hóspedes" loading="lazy" width="500" height="667"></div>
+    <div>
+      <p class="kicker reveal">Sobre nós</p>
+      <h2 class="reveal d1">Uma equipa de confiança</h2>
+      <p class="intro reveal d2">A That's MAID foi criada com o objetivo de simplificar vidas. Todos os membros da equipa passam pelo nosso rigoroso recrutamento em 6 fases.</p>
+      <ol class="phases reveal">
+        <li>Candidatura online</li>
+        <li>Triagem de candidaturas</li>
+        <li>Entrevista inicial</li>
+        <li>Avaliação prática</li>
+        <li>Verificação de referências e background</li>
+        <li>Formação e integração</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">FAQ</p>
+        <h2 class="reveal d1">Perguntas frequentes</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Posso agendar serviços regulares?</summary><p>Sim! Oferecemos planos de serviço flexíveis. Pode agendar serviços regulares semanais, quinzenais ou mensais, conforme preferir.</p></details>
+      <details class="reveal"><summary>Posso cancelar ou reagendar um serviço?</summary><p>Pode sim. Pedimos que nos informe com pelo menos 24 horas de antecedência em caso de cancelamento ou reagendamento.</p></details>
+      <details class="reveal"><summary>Qual é a área de atuação?</summary><p>Atendemos residências particulares e Alojamentos Locais em toda a Ilha da Madeira.</p></details>
+      <details class="reveal"><summary>Terei sempre a mesma equipa no meu AL?</summary><p>Não podemos garantir que será sempre a mesma equipa. Porém, a equipa designada estará sempre munida de uma ficha técnica detalhada e feita especificamente para o seu AL.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ink" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker reveal">Contactos</p>
+      <h2 class="reveal d1">Peça o seu orçamento</h2>
+      <p class="intro reveal d2">A forma mais rápida é o WhatsApp. Respondemos sempre no dia!</p>
+      <div class="channels">
+        <a class="ch reveal" href="https://wa.me/351926077036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg><span><small>WhatsApp</small><b>(+351) 926 077 036</b></span></a>
+        <a class="ch reveal d1" href="tel:+351933909017"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone</small><b>(+351) 933 909 017</b></span></a>
+        <a class="ch reveal d2" href="mailto:thatsmaidservices@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>thatsmaidservices@gmail.com</b></span></a>
+      </div>
+    </div>
+    <form class="qf reveal d1" id="form" action="mailto:thatsmaidservices@gmail.com" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento</h3>
+      <div class="row">
+        <label>Nome *<input name="nome" required autocomplete="name"></label>
+        <label>Telefone *<input name="telefone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Localidade<input name="localidade" placeholder="Ex.: Funchal"></label>
+        <label>Serviço
+          <select name="servico"><option>Limpeza de AL</option><option>Limpeza de casa particular</option><option>Jardinagem</option><option>Manutenção</option><option>Serviço regular</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="4" placeholder="Ex.: T2 em AL, limpeza entre hóspedes."></textarea></label>
+      <button class="btn btn-pink" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="That's MAID Home Services" width="274" height="285" style="background:#fff;border-radius:12px;padding:4px">
+      <p>Rua da Calçada, n.º 10 R/C · <a href="tel:+351933909017">933 909 017</a> · <a href="mailto:thatsmaidservices@gmail.com">thatsmaidservices@gmail.com</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da That's MAID. Textos e fotografias do site thatsmaid.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351933909017"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:thatsmaidservices@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="https://wa.me/351926077036" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>WhatsApp</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+  d.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f=ev.target, v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nLocalidade: '+v('localidade')+'\nServiço: '+v('servico')+'\n\n'+v('mensagem');
+    location.href='mailto:thatsmaidservices@gmail.com?subject='+encodeURIComponent('Pedido de orçamento: '+v('servico'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Adreamo Construção Civil · Obras e remodelação em Pegões, Setúbal e Alentejo</title>
+<meta name="description" content="Adreamo Construção Civil, Lda: construção e renovação de casas, com 30 anos de experiência. Pegões, Setúbal, Palmela, Comporta e Alentejo.">
+<meta name="theme-color" content="#1d2329">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/capa-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/capa.webp" media="(min-width:761px)">
+<style>
+:root{--head:"Montserrat",system-ui,sans-serif;--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--acc:#8a6a1f;--acc-d:#6f5418;--acc-l:#d9b86a;--acc-t:#7a5d17;--on-acc:#fff;--dark:#1d2329;--dark-2:#2a323a;--ink:#1d2125;--muted:#575d63;--muted-d:#b9c0c6;--paper:#fbfaf7;--paper-2:#f3efe6;--line:#e4dfd3;--chip:#f3ead4;--chip-ink:#4d3c10;--top-bg:rgba(255,255,255,.97);--top-line:#e8e3d8;--top-ink:#1d2329;--top-tel:#7a5d17;--logo-w:118px;--logo-w-m:96px;--hero-end:rgba(18,22,26,.92)}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.08;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--acc-l);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:10px;font-family:var(--head);font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease;text-align:center;line-height:1.2}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-acc{background:var(--acc);color:var(--on-acc)}
+.btn-acc:hover{background:var(--acc-d)}
+.btn-line{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-line:hover{background:#fff;color:var(--dark)}
+.top{position:sticky;top:0;z-index:40;background:var(--top-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--top-line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{min-width:0;flex:0 1 auto}
+.brand img{width:var(--logo-w);height:auto;max-height:56px;object-fit:contain;object-position:left center}
+.nav{display:none;gap:24px;font-family:var(--head);font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:var(--top-ink)}
+.nav a:hover{color:var(--acc)}
+.top-tel{display:none;text-decoration:none;font-family:var(--head);font-weight:700;font-size:15px;color:var(--top-tel);white-space:nowrap}
+.top .btn{min-height:44px;padding:0 16px;font-size:14px;flex:none}
+@media (min-width:1060px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:420px){.brand img{width:var(--logo-w-m)}.top .btn{padding:0 12px;font-size:13px}}
+.hero{position:relative;color:#fff;background:var(--dark);isolation:isolate;overflow:hidden;min-height:min(86svh,740px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.55) 40%,var(--hero-end) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,var(--hero-end) 0%,rgba(0,0,0,.55) 48%,rgba(0,0,0,.05) 85%)}}
+.hero .wrap{padding:120px 0 calc(100px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:96px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f3eee4}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--acc-l);flex:none}
+.hero h1{font-size:clamp(34px,6.4vw,66px);margin:16px 0;max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--acc-l)}
+.hero .lead{font-size:clamp(17px,2vw,20px);max-width:580px;color:#efe9de}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .note{margin-top:18px;display:flex;gap:8px;align-items:flex-start;font-size:16px;color:#e4dccd;max-width:560px}
+.hero .note svg{width:18px;height:18px;color:var(--acc-l);flex:none;margin-top:4px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%;padding:0 12px}}
+.facts{background:var(--acc);color:var(--on-acc)}
+.facts ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts li{min-width:0}
+.facts b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(17px,3.2vw,23px);line-height:1.15}
+.facts span{font-size:15px;opacity:.88}
+section{scroll-margin-top:76px}
+.sec{padding:clamp(64px,9vw,112px) 0}
+.alt{background:var(--paper-2)}
+.kicker{font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-t)}
+.sec h2{font-size:clamp(28px,4.8vw,48px);margin-top:12px;color:var(--dark)}
+.intro{max-width:640px;margin-top:16px;color:var(--muted)}
+.head{margin-bottom:40px}
+.dark{background:var(--dark);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--acc-l)}
+.dark .intro{color:var(--muted-d)}
+.cards{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1060px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards.c4{}
+@media (min-width:1060px){.cards.c4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .tx{padding:20px 22px 24px;flex:1}
+.card h3{font-size:20px;color:var(--dark)}
+.card p{margin-top:8px;color:var(--muted);font-size:16px}
+.card ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.card li{font-size:14px;line-height:1.3;background:var(--chip);color:var(--chip-ink);border-radius:999px;padding:5px 11px}
+.steps{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);counter-reset:s}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 22px 24px 70px;position:relative;min-width:0}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--acc);color:var(--on-acc);font-family:var(--head);font-weight:800;display:grid;place-items:center;font-size:15px}
+.step h3{font-size:19px;color:var(--dark)}
+.step p{margin-top:6px;color:var(--muted);font-size:16px}
+.dark .step{background:var(--dark-2);border-color:var(--dark-2)}
+.dark .step h3{color:#fff}
+.dark .step p{color:var(--muted-d)}
+.proj{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.proj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pj{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}
+.pj .ph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;aspect-ratio:16/10}
+.pj .ph img{width:100%;height:100%;object-fit:cover;min-height:0}
+.pj .ph img:first-child{grid-row:span 2}
+.pj .tx{padding:20px 22px 24px}
+.pj small{font-family:var(--head);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-t)}
+.pj h3{font-size:22px;margin-top:6px;color:var(--dark)}
+.pj p{margin-top:8px;color:var(--muted);font-size:16px}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:14px}}
+.g{position:relative;margin:0;border-radius:10px;overflow:hidden;background:var(--dark-2);min-width:0}
+.g img{width:100%;height:100%;object-fit:cover}
+.g figcaption{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:rgba(255,255,255,.94);color:#111;font-family:var(--head);font-weight:700;font-size:12px;padding:5px 10px;border-radius:999px}
+.g.tall{grid-row:span 2}
+.g.wide{grid-column:span 2}
+.about{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px}}
+.about-ph img{border-radius:14px;width:100%;object-fit:cover}
+.about-tx p{margin-top:16px;color:var(--muted)}
+.dark .about-tx p{color:var(--muted-d)}
+.ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks svg{width:20px;height:20px;color:var(--acc);flex:none;margin-top:4px}
+.dark .ticks svg{color:var(--acc-l)}
+.badges{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
+.badges img{height:64px;width:auto;background:#fff;border-radius:8px;padding:6px;border:1px solid var(--line)}
+.quotes{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.quotes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:0;min-width:0}
+.q p{font-size:17px;color:var(--ink)}
+.q footer{margin-top:14px;font-family:var(--head);font-weight:700;font-size:14px;color:var(--acc-t)}
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 20px}
+.faq summary{cursor:pointer;font-family:var(--head);font-weight:700;font-size:17px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;color:var(--dark)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--acc-t);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 18px;color:var(--muted);font-size:16px}
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;list-style:none;padding:0}
+.zones li{background:var(--chip);color:var(--chip-ink);border-radius:999px;padding:6px 14px;font-size:15px}
+.contact{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+.clist{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.clist a,.clist div{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--dark-2);border-radius:12px;padding:16px 18px;min-width:0}
+.clist svg{width:22px;height:22px;color:var(--acc-l);flex:none}
+.clist b{display:block;font-family:var(--head);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-d);font-weight:700}
+.clist span{display:block;font-size:17px;color:#fff;overflow-wrap:anywhere}
+form.f{background:#fff;color:var(--ink);border-radius:16px;padding:26px;display:grid;gap:14px;min-width:0}
+form.f h3{font-size:22px;color:var(--dark)}
+form.f label{display:grid;gap:6px;font-family:var(--head);font-weight:600;font-size:14px;color:var(--dark)}
+form.f input,form.f textarea,form.f select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfcac0;border-radius:10px;width:100%;background:#fff;color:var(--ink);min-width:0}
+form.f textarea{min-height:110px;resize:vertical}
+form.f small{color:var(--muted);font-size:13px}
+.foot{background:var(--dark);color:var(--muted-d);font-size:15px;padding:28px 0 calc(28px + 76px)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+@media (min-width:861px){.foot{padding-bottom:28px}}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:10px;font-family:var(--head);font-weight:700;font-size:15px;text-decoration:none;background:var(--chip);color:var(--chip-ink);min-width:0;white-space:nowrap}
+.mbar a.p{background:var(--acc);color:var(--on-acc)}
+.mbar a.w{background:#1f8f4e;color:#fff}
+.mbar svg{width:19px;height:19px;flex:none}
+@media (max-width:400px){.mbar{gap:6px;padding-left:8px;padding-right:8px}.mbar a{font-size:14px;gap:5px}.mbar svg{width:17px;height:17px}}
+@media (min-width:861px){.mbar{display:none}}
+
+.clist p,.clist div p{margin:0;min-width:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Adreamo Construção Civil, início"><img src="img/logo.webp" alt="Adreamo Construção Civil" width="360" height="212"></a>
+    <nav class="nav" aria-label="Principal"><a href="#como">Como trabalhamos</a><a href="#especialidades">Especialidades</a><a href="#projetos">Projetos</a><a href="#quem-somos">Quem somos</a><a href="#contactos">Contactos</a></nav>
+    <a class="top-tel" href="tel:+351927442463">927 442 463</a>
+    <a class="btn btn-acc" href="#contactos">Pedir orçamento</a>
+  </div>
+</header>
+<main id="conteudo">
+<section class="hero" id="topo">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/capa-m.webp">
+    <img src="img/capa.webp" alt="Moradia renovada pela Adreamo na Quinta Pegões, com piscina" width="1200" height="900" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <span class="eyebrow">Construção civil · Pegões, Setúbal e Alentejo</span>
+    <h1>Deseja construir ou <em>renovar</em> a sua casa?</h1>
+    <p class="lead">Com a nossa experiência, aconselhamento personalizado e técnicas de alta qualidade, construímos a excelência há mais de 30 anos.</p>
+    <div class="ctas">
+      <a class="btn btn-acc" href="tel:+351927442463"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 927 442 463</a>
+      <a class="btn btn-line" href="mailto:geral@adreamo.pt?subject=Pedido%20de%20or%C3%A7amento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Pedir orçamento por e-mail</a>
+    </div>
+    <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Membro da CCIFP, Câmara de Comércio e Indústria Franco-Portuguesa.</p>
+  </div>
+</section>
+<section class="facts" aria-label="Em resumo"><div class="wrap"><ul>
+<li><b>30 anos</b><span>de experiência no terreno</span></li>
+<li><b>Reuniões semanais</b><span>gestão transparente da obra</span></li>
+<li><b>Construir e renovar</b><span>casas, quintas e apartamentos</span></li>
+<li><b>Portugal e França</b><span>projetos nos dois países</span></li>
+</ul></div></section>
+
+<section class="sec" id="como">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Como trabalhamos</p>
+      <h2>A experiência no terreno, a exigência do trabalho bem feito</h2>
+      <p class="intro">Colocamos os nossos 30 anos de experiência ao seu dispor para garantir obras bem geridas, cumprindo prazos e orçamentos.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Um gestor de obra de confiança</h3><p>Tem dificuldade em encontrar profissionais e um gestor de obra de confiança? Uma gestão próxima e exigente da sua obra, para alcançar um resultado à altura das suas expectativas.</p></div>
+      <div class="step"><h3>Conselhos concretos para o seu projeto</h3><p>Dedicamos o tempo necessário para compreender as suas expectativas, prioridades e as particularidades do seu projeto, de forma a fornecer-lhe conselhos concretos e soluções adaptadas.</p></div>
+      <div class="step"><h3>Seriedade e exigência na execução</h3><p>Damos especial importância à qualidade da execução e ao cuidado dedicado a cada detalhe. Preferimos realizar menos projetos, mas dedicar a cada um deles toda a atenção e exigência que merece.</p></div>
+      <div class="step"><h3>Coordenação no terreno, com reuniões semanais</h3><p>David assume o acompanhamento no terreno para assegurar a supervisão e coordenação da obra. Um acompanhamento rigoroso e reuniões semanais para uma gestão transparente do seu projeto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="especialidades">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Especialidades</p>
+      <h2>As nossas especialidades para todos os seus projetos</h2>
+      <p class="intro">Técnicas inovadoras e materiais nobres para valorizar cada detalhe do seu projeto.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><img src="img/luynes-estrutura.webp" alt="Estrutura de madeira de uma cobertura em construção" width="760" height="570" loading="lazy"><div class="tx"><h3>Alvenaria</h3><ul><li>Terraplenagem</li><li>Estrutura madeira/aço</li><li>Isolamento exterior (ITE)</li></ul></div></article>
+      <article class="card"><img src="img/malveira-obra.webp" alt="Divisão em obra, com paredes abertas" width="760" height="570" loading="lazy"><div class="tx"><h3>Telhado e pladur</h3><ul><li>Telhas</li><li>Painéis sandwich</li><li>Folha de aço</li><li>Pladur: isolamento</li><li>Portas interiores</li></ul></div></article>
+      <article class="card"><img src="img/cascais-1.webp" alt="Casa de banho remodelada com base de duche" width="600" height="800" loading="lazy"><div class="tx"><h3>Canalização e azulejos</h3><ul><li>Rede de evacuação</li><li>Rede de água quente e fria</li><li>Tratamento de águas</li><li>Cerâmica</li><li>Mármore</li><li>Pavimento laminado</li></ul></div></article>
+      <article class="card"><img src="img/luynes-1.webp" alt="Piscina interior concluída" width="760" height="506" loading="lazy"><div class="tx"><h3>Piscinas e jardins</h3><ul><li>Criação de piscinas</li><li>Arranjo de jardins</li><li>Instalação de portões</li><li>Paredes</li><li>Irrigação automática</li></ul></div></article>
+      <article class="card"><img src="img/pegoes-obra.webp" alt="Moradia em obra" width="600" height="800" loading="lazy"><div class="tx"><h3>Impermeabilização</h3><ul><li>Betume a quente</li></ul><p>Parceiros de confiança para eletricidade, janelas, ar condicionado, carpintaria (todos os tipos) e pintura.</p></div></article>
+      <article class="card"><img src="img/luynes-2.webp" alt="Sala ampla com teto de madeira à vista" width="760" height="506" loading="lazy"><div class="tx"><h3>Casas ecológicas</h3><p>Viver numa casa ecológica pode ser uma excelente opção para quem procura uma habitação sustentável, confortável e economicamente viável.</p><ul><li>Sustentabilidade ambiental</li><li>Eficiência energética</li><li>Saúde e bem-estar</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projetos">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Projetos</p>
+      <h2>Realizaram o seu sonho graças à Adreamo</h2>
+    </div>
+    <div class="proj">
+      <article class="pj"><div class="ph"><img src="img/pegoes-1.webp" alt="Quinta Pegões: moradia e logradouro" width="760" height="570" loading="lazy"><img src="img/pegoes-2.webp" alt="Quinta Pegões: alpendre" width="760" height="570" loading="lazy"><img src="img/pegoes-antes.webp" alt="Quinta Pegões: fachada antes da obra" width="600" height="800" loading="lazy"></div>
+        <div class="tx"><small>Pegões · Portugal</small><h3>Quinta Pegões</h3><p>Projeto de renovação com canalização, todas as redes e criação de uma piscina aquecida, incluindo uma sala técnica para gerir a Quinta e a piscina.</p></div></article>
+      <article class="pj"><div class="ph"><img src="img/malveira-1.webp" alt="Moradia Malveira da Serra: jardim e fachada" width="760" height="507" loading="lazy"><img src="img/malveira-2.webp" alt="Moradia Malveira da Serra: exterior" width="760" height="507" loading="lazy"><img src="img/malveira-cozinha.webp" alt="Moradia Malveira da Serra: cozinha" width="760" height="507" loading="lazy"></div>
+        <div class="tx"><small>Malveira da Serra · Portugal</small><h3>Moradia Malveira da Serra</h3><p>Projeto de reabilitação incluindo o reforço das fundações.</p></div></article>
+      <article class="pj"><div class="ph"><img src="img/cascais-2.webp" alt="Apartamento Cascais: sala" width="760" height="570" loading="lazy"><img src="img/cascais-3.webp" alt="Apartamento Cascais: cozinha" width="760" height="570" loading="lazy"><img src="img/cascais-obra.webp" alt="Apartamento Cascais: divisão em obra" width="760" height="570" loading="lazy"></div>
+        <div class="tx"><small>Cascais · Portugal</small><h3>Apartamento Cascais</h3><p>Projeto de reorganização das divisões e de reabilitação das redes, incluindo a criação de um sistema VMC (Ventilação Mecânica Controlada).</p></div></article>
+      <article class="pj"><div class="ph"><img src="img/luynes-1.webp" alt="Moradia Luynes: piscina interior" width="760" height="506" loading="lazy"><img src="img/luynes-2.webp" alt="Moradia Luynes: sala" width="760" height="506" loading="lazy"><img src="img/luynes-obra.webp" alt="Moradia Luynes: em obra" width="760" height="570" loading="lazy"></div>
+        <div class="tx"><small>Luynes · França</small><h3>Moradia Luynes</h3><p>Projeto de criação de uma casa em betão celular com piscina interior, incluindo um projeto de eficiência energética BBC (Edifício de Baixo Consumo).</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="quem-somos">
+  <div class="wrap about">
+    <div class="about-ph"><img src="img/equipa.webp" alt="Equipa Adreamo" width="600" height="930" loading="lazy" style="max-height:620px"></div>
+    <div class="about-tx">
+      <p class="kicker">Quem somos</p>
+      <h2 style="font-size:clamp(28px,4.6vw,46px);margin-top:12px;color:var(--dark)">Adreamo, Construção Civil</h2>
+      <p>Com quase 30 anos de experiência e excelência em França, trazemos para Portugal um know-how que transforma e valoriza os imóveis, garantindo eficiência e conforto. Na Adreamo, criamos espaços que fazem a diferença na vida das pessoas.</p>
+      <p><strong>Visão:</strong> transformar propriedades em lares atraentes e funcionais, onde a felicidade e a modernidade andam de mãos dadas. <strong>Missão:</strong> remodelar e construir com materiais modernos, combinando design e qualidade, sempre respeitando o seu orçamento.</p>
+      <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Compromisso e responsabilidade: cada projeto demonstra a nossa responsabilidade e integridade.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Exigência e qualidade: preferimos privilegiar a qualidade em vez da quantidade.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Transparência e respeito: uma comunicação clara em todas as etapas da nossa colaboração.</span></li></ul>
+      <div class="badges">
+        <img src="img/ccifp.webp" alt="Membro da CCIFP, Câmara de Comércio e Indústria Franco-Portuguesa" width="360" height="160" loading="lazy">
+        <img src="img/aiccopn.webp" alt="AICCOPN" width="360" height="120" loading="lazy">
+        <img src="img/ruis.webp" alt="R.U.-I.S. Reabilitação Urbana Inteligente e Sustentável, empresa qualificada" width="300" height="364" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="zona">
+  <div class="wrap about">
+    <div class="about-tx">
+      <p class="kicker">Zona de atendimento</p>
+      <h2 style="font-size:clamp(28px,4.6vw,46px);margin-top:12px;color:var(--dark)">Não deixe o seu projeto em espera</h2>
+      <p>Na Adreamo, estamos prontos para tornar os seus projetos excecionais uma realidade.</p>
+      <ul class="zones"><li>Setúbal</li><li>Palmela</li><li>Montemor</li><li>Comporta · Grândola</li><li>Charneca de Caparica</li><li>Alcácer do Sal</li><li>Alentejo</li></ul>
+    </div>
+    <div class="about-ph" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <img src="img/label-artisan.webp" alt="Certificado Label Artisan Français au Portugal" width="600" height="464" loading="lazy">
+      <img src="img/diploma-aiccopn.webp" alt="Diploma de Prestígio AICCOPN" width="420" height="560" loading="lazy">
+    </div>
+  </div>
+</section>
+
+
+<section class="sec dark" id="contactos">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contactos</p>
+      <h2>Fale-nos do seu projeto</h2>
+      <p class="intro">Preencha o pedido e obtenha todas as respostas às suas perguntas, ou ligue-nos diretamente.</p>
+      <ul class="clist"><li><a href="tel:+351927442463"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><p><b>Telefone</b><span>927 442 463</span></p></a></li><li><a href="mailto:geral@adreamo.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><p><b>E-mail</b><span>geral@adreamo.pt</span></p></a></li><li><a href="https://wa.me/351927442463" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1A11.7 11.7 0 0 0 12 .3C5.5.3.3 5.5.3 12c0 2.1.5 4.1 1.6 5.9L.2 24l6.3-1.7a11.7 11.7 0 0 0 5.5 1.4c6.5 0 11.7-5.2 11.7-11.7 0-3.1-1.2-6.1-3.4-8.3z"/></svg><p><b>WhatsApp</b><span>Falar connosco</span></p></a></li><li><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><p><b>Morada</b><span>Rua da Judia 22, 2985-201 Pegões</span></p></div></li></ul>
+    </div>
+    <form class="f" id="form" novalidate>
+      <h3>Pedir orçamento</h3>
+      <label>Nome<input name="nome" autocomplete="name" required></label>
+      <label>Telemóvel<input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <label>Serviço<select name="servico"><option>Construção</option><option>Renovação</option><option>Piscina e jardim</option><option>Outro</option></select></label>
+      <label>Mensagem<textarea name="msg" placeholder="Como podemos ajudar?"></textarea></label>
+      <button class="btn btn-acc" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Enviar pedido</button>
+      <small>O envio abre o seu programa de e-mail com a mensagem pronta para geral@adreamo.pt.</small>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>© Adreamo Construção Civil</span><span>Rua da Judia 22, 2985-201 Pegões · geral@adreamo.pt</span></div></footer>
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="p" href="tel:+351927442463"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@adreamo.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>E-mail</a>
+  <a class="w" href="https://wa.me/351927442463" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zm8.3-18.1A11.7 11.7 0 0 0 12 .3C5.5.3.3 5.5.3 12c0 2.1.5 4.1 1.6 5.9L.2 24l6.3-1.7a11.7 11.7 0 0 0 5.5 1.4c6.5 0 11.7-5.2 11.7-11.7 0-3.1-1.2-6.1-3.4-8.3z"/></svg>WhatsApp</a>
+</nav>
+<script>
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+var b='Nome: '+f.nome.value+'\nTelemóvel: '+f.tel.value+'\nServiço: '+f.servico.value+'\n\n'+f.msg.value;
+location.href='mailto:geral@adreamo.pt?subject='+encodeURIComponent('Pedido de orçamento: '+f.servico.value)+'&body='+encodeURIComponent(b);});
+</script>
+</body>
+</html>

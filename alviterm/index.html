@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Alviterm · Caixilharia de alumínio e PVC, vidros e estores</title>
+<meta name="description" content="Alviterm: fornecimento e aplicação de caixilharias em alumínio e PVC, vidros e estores, com elevada eficiência energética. Sede em Lisboa. Orçamento grátis: 210 990 910.">
+<meta name="theme-color" content="#0f2e33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --ink:#0f2e33; --ink-2:#163c42; --teal:#1f9a8f; --teal-d:#137a71; --teal-l:#e3f4f2; --lime:#a6d64a;
+  --paper:#f5f8f8; --white:#fff; --text:#16282b; --muted:#5a6d70; --muted-d:#a9c3c6;
+  --line:#dfe8e8; --line-d:rgba(255,255,255,.14);
+  --sans:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--text);background:var(--paper);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.02em;font-weight:800}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:700 16px/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-lime{background:var(--lime);color:#13300a}
+.btn-lime:hover{background:#bfe56f}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink-2)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(15,46,51,.97);border-bottom:1px solid var(--line-d)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo img{height:30px;width:auto}
+@media (min-width:600px){.logo img{height:36px}}
+.nav{display:none;gap:24px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--muted-d)}
+.nav a:hover{color:#fff}
+.top-right{display:flex;align-items:center;gap:16px}
+.top-tel{display:none;text-decoration:none;font-weight:700;color:#fff}
+.top .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media (min-width:1020px){.nav{display:flex}.top-tel{display:inline}}
+
+.hero{background:radial-gradient(800px 480px at 85% 0%,#1d5a5f 0%,transparent 65%),var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center;padding:clamp(44px,7vw,96px) 0}
+@media (min-width:920px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:60px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(166,214,74,.15);color:#d9f0ad;font-size:14px;font-weight:600}
+.pill svg{width:16px;height:16px}
+.hero h1{font-size:clamp(36px,5.8vw,66px);margin:18px 0}
+.hero h1 span{color:var(--lime)}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:#cfe1e3;max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;color:#cfe1e3}
+.trust b{color:#fff}
+.hero-photo{position:relative;width:100%;max-width:580px;margin:0 auto}
+.hero-photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.hero-photo .badge{position:absolute;right:-8px;bottom:-18px;background:var(--ink-2);border:1px solid var(--line-d);border-radius:16px;padding:12px 16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);display:flex;align-items:center;gap:10px;max-width:calc(100% - 16px)}
+@media (max-width:520px){.hero-photo .badge{right:8px}}
+.hero-photo .badge img{width:110px;height:auto;aspect-ratio:auto;border-radius:0;box-shadow:none}
+.hero-photo .badge span{color:#fff;font-size:13px;font-weight:600;line-height:1.3}
+
+.strip{background:var(--white);border-bottom:1px solid var(--line)}
+.strip ul{list-style:none;margin:0;padding:22px 0;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;font-weight:700;font-size:15px;color:var(--ink-2)}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip svg{width:18px;height:18px;color:var(--teal-d)}
+
+.sec{padding:clamp(68px,9vw,112px) 0}
+.sec-white{background:var(--white)}
+.sec-ink{background:var(--ink);color:#fff}
+.kicker{font-size:14px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-d)}
+.sec-ink .kicker{color:var(--lime)}
+.sec h2{font-size:clamp(30px,4.6vw,50px);margin-top:10px}
+.intro{max-width:640px;margin-top:14px;color:var(--muted);font-size:18px}
+.sec-ink .intro{color:var(--muted-d)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:40px}
+
+.sol{display:grid;gap:16px}
+@media (min-width:640px){.sol{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.sol{grid-template-columns:repeat(4,1fr)}}
+.s{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.s:hover{transform:translateY(-4px);box-shadow:0 22px 44px -28px rgba(15,46,51,.45)}
+.s img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.s div{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.s h3{font-size:21px}
+.s p{color:var(--muted);font-size:16px}
+
+.eff{display:grid;gap:40px;align-items:center}
+@media (min-width:920px){.eff{grid-template-columns:1fr 1fr;gap:64px}}
+.eff-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:22px}
+.ben{display:grid;gap:10px;margin-top:24px}
+@media (min-width:560px){.ben{grid-template-columns:1fr 1fr}}
+.b{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--ink-2);border:1px solid var(--line-d)}
+.b svg{width:20px;height:20px;color:var(--lime);flex:none;margin-top:3px}
+.note{margin-top:22px;font-size:15px;color:var(--muted-d)}
+.classe{display:flex;align-items:center;gap:16px;margin-top:26px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--line-d);color:#dfecee}
+.classe img{width:120px;flex:none}
+.classe p{font-size:15px}
+
+.works{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:900px){.works{grid-template-columns:repeat(4,1fr)}}
+.w{position:relative;border-radius:16px;overflow:hidden;margin:0;background:#dde}
+.w img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .5s ease}
+.w:hover img{transform:scale(1.05)}
+.w figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:14px;font-weight:600;line-height:1.3}
+
+.about{display:grid;gap:40px;align-items:start}
+@media (min-width:900px){.about{grid-template-columns:1.1fr .9fr;gap:64px}}
+.mv{display:grid;gap:14px}
+.mv div{padding:22px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.mv b{display:block;font-size:18px;color:var(--ink);margin-bottom:6px}
+.mv p{color:var(--muted);font-size:16px}
+.vals{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.vals span{padding:8px 14px;border-radius:999px;background:var(--teal-l);color:var(--teal-d);font-weight:700;font-size:15px}
+.locs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.locs span{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:15px;background:#fff}
+
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.1fr;gap:60px}}
+.channels{display:grid;gap:12px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:16px;background:var(--ink-2);text-decoration:none;color:#fff;border:1px solid var(--line-d);transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--lime);transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:var(--lime);flex:none}
+.ch small{display:block;color:var(--muted-d);font-size:13px;font-weight:600}
+.ch b{font-weight:700;font-size:17px;word-break:break-word}
+form.qf{background:var(--white);color:var(--text);padding:clamp(24px,4vw,40px);border-radius:22px;display:grid;gap:16px}
+.qf h3{font-size:28px}
+.qf label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.qf input,.qf textarea,.qf select{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #c9d6d7;border-radius:12px;background:var(--white);color:var(--text);width:100%}
+.qf input:focus,.qf textarea:focus,.qf select:focus{border-color:var(--teal-d);outline:none;box-shadow:0 0 0 3px rgba(31,154,143,.25)}
+.qf .row{display:grid;gap:16px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#0a2226;color:#a9c3c6;padding:46px 0 120px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:42px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot img{height:32px;width:auto}
+.foot a{color:#fff}
+.demo{margin-top:26px;padding-top:16px;border-top:1px solid #1b3a3e;font-size:13px;color:#7d9b9e}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,46,51,.97);border-top:1px solid var(--line-d)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:700;color:#fff;border:1.5px solid rgba(255,255,255,.3);white-space:nowrap}
+.mbar a.go{background:var(--lime);border-color:var(--lime);color:#13300a}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:14px;gap:5px}.mbar svg{width:16px;height:16px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .d1{transition-delay:.08s}.js .d2{transition-delay:.16s}.js .d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Alviterm, início"><img src="img/logo.webp" alt="Alviterm, eficiência energética" width="480" height="98"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#solucoes">Soluções</a>
+      <a href="#eficiencia">Janelas eficientes</a>
+      <a href="#portefolio">Portefólio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-tel" href="tel:+351210990910">210 990 910</a>
+      <a class="btn btn-lime" href="#contacto">Orçamento grátis</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Empresa aderente ao sistema CLASSE+</p>
+      <h1>Aumente o seu conforto e <span>poupe na fatura energética!</span></h1>
+      <p class="lead">Fornecimento e aplicação de caixilharias em alumínio e PVC, vidros e estores, com elevada eficiência energética.</p>
+      <div class="ctas">
+        <a class="btn btn-lime" href="#contacto">Pedir orçamento grátis</a>
+        <a class="btn btn-ghost" href="tel:+351210990910">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          210 990 910
+        </a>
+      </div>
+      <p class="trust"><span><b>Tradição familiar</b> com mais de 40 anos</span><span><b>Sede em Lisboa</b></span></p>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/hero.webp" alt="Moradia moderna com grandes janelas de alumínio iluminadas ao anoitecer" width="770" height="516" fetchpriority="high">
+      <div class="badge"><img src="img/classe.webp" alt="CLASSE+, a eficiência tem classe" width="300" height="89"><span>Etiqueta energética<br>para janelas</span></div>
+    </figure>
+  </div>
+</section>
+
+<div class="strip" aria-label="Em resumo">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fornecimento e montagem</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Manutenção e reparação</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Séries com corte térmico</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Orçamento grátis</li>
+  </ul>
+</div>
+
+<section class="sec" id="solucoes">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">As nossas soluções</p>
+        <h2 class="reveal d1">Portas, janelas, vidros e estores</h2>
+      </div>
+      <p class="intro reveal d2">Mais do que vender, incentivamos uma compra esclarecida e ideal para cada imóvel.</p>
+    </div>
+    <div class="sol">
+      <article class="s reveal"><img src="img/quinta-marinha.webp" alt="Instaladores a montar caixilharia numa moradia" loading="lazy" width="600" height="600"><div><h3>Alumínios e PVC</h3><p>Séries de batente e de correr com corte térmico, portas e complementos certificados. Fornecimento, montagem, manutenção e reparação.</p></div></article>
+      <article class="s reveal d1"><img src="img/estores.webp" alt="Lâminas de estore exterior em alumínio" loading="lazy" width="770" height="513"><div><h3>Estores</h3><p>Os estores de exterior contribuem para a proteção solar, térmica e acústica, reforçando a segurança. Também redes mosquiteiras e portas de fole.</p></div></article>
+      <article class="s reveal d2"><img src="img/vidros.webp" alt="Sala com grandes vidros do chão ao teto" loading="lazy" width="770" height="577"><div><h3>Vidros</h3><p>Vidro duplo, laminado, temperado, refletante, lacado e espelho. Resguardos de varanda, fachadas, polibans e divisórias.</p></div></article>
+      <article class="s reveal d3"><img src="img/claraboia.webp" alt="Claraboia vista do interior com céu azul" loading="lazy" width="770" height="513"><div><h3>Janelas eficientes</h3><p>Mais isolamento térmico e acústico, mais segurança e valorização do seu imóvel.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ink" id="eficiencia">
+  <div class="wrap eff">
+    <div class="eff-photo reveal"><img src="img/janelas-eficientes.webp" alt="Moradia com portas envidraçadas junto à piscina" loading="lazy" width="770" height="513"></div>
+    <div>
+      <p class="kicker reveal">Janelas eficientes</p>
+      <h2 class="reveal d1">Poupe até 50% no consumo energético da sua casa</h2>
+      <p class="intro reveal d2">A instalação de janelas eficientes aumenta o isolamento térmico, com aquecimento no inverno e arrefecimento no verão.</p>
+      <div class="ben">
+        <div class="b reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Redução do valor da fatura de energia</div>
+        <div class="b reveal d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Melhoria do conforto térmico e acústico</div>
+        <div class="b reveal d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mais segurança anti-intrusão</div>
+        <div class="b reveal d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Valorização do seu imóvel</div>
+      </div>
+      <div class="classe reveal"><img src="img/classe.webp" alt="Etiqueta CLASSE+" loading="lazy" width="300" height="89"><p>A Alviterm é aderente ao sistema CLASSE+ da ADENE, que classifica janelas de "F" a "A+" para comparar propostas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="portefolio">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Portefólio</p>
+        <h2 class="reveal d1">Obras realizadas</h2>
+      </div>
+    </div>
+    <div class="works">
+      <figure class="w reveal"><img src="img/nova-moradia.webp" alt="Moradia branca com estores e varandas" loading="lazy" width="600" height="600"><figcaption>Nova moradia</figcaption></figure>
+      <figure class="w reveal d1"><img src="img/mafra.webp" alt="Moradia amarela requalificada com janelas novas" loading="lazy" width="600" height="600"><figcaption>Requalificação de moradia em Mafra</figcaption></figure>
+      <figure class="w reveal d2"><img src="img/via-graca.webp" alt="Sala do restaurante com vista sobre Lisboa" loading="lazy" width="600" height="600"><figcaption>Restaurante Via Graça</figcaption></figure>
+      <figure class="w reveal d3"><img src="img/rooftop.webp" alt="Cobertura de edifício com envidraçados" loading="lazy" width="600" height="600"><figcaption>Rooftop em Lisboa</figcaption></figure>
+      <figure class="w reveal"><img src="img/alenquer.webp" alt="Moradia branca com janelas de caixilho vermelho" loading="lazy" width="600" height="600"><figcaption>Nova moradia em Alenquer</figcaption></figure>
+      <figure class="w reveal d1"><img src="img/predio.webp" alt="Prédio de habitação com varandas envidraçadas" loading="lazy" width="600" height="600"><figcaption>Prédio habitacional</figcaption></figure>
+      <figure class="w reveal d2"><img src="img/novo-edificio.webp" alt="Edifício novo com janelas em PVC" loading="lazy" width="600" height="600"><figcaption>Aplicação de PVC em novo edifício</figcaption></figure>
+      <figure class="w reveal d3"><img src="img/vivenda.webp" alt="Janelas de uma vivenda unifamiliar vistas do interior" loading="lazy" width="600" height="600"><figcaption>Vivenda unifamiliar</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="sobre">
+  <div class="wrap about">
+    <div>
+      <p class="kicker reveal">A Alviterm</p>
+      <h2 class="reveal d1">Uma tradição familiar com mais de 40 anos</h2>
+      <p class="intro reveal d2">A Alviterm nasce de uma tradição familiar com mais de 40 anos no fornecimento e aplicação de caixilharias em alumínios e PVC, vidros e estores. Contamos com os principais fabricantes mundiais, representando, comercializando e aplicando materiais inovadores que cumprem rigorosos critérios de qualidade.</p>
+      <p class="vals reveal"><span>Profissionalismo</span><span>Inovação em produtos e serviços</span><span>Responsabilidade ambiental</span></p>
+      <p class="intro reveal" style="margin-top:28px"><b>Sede:</b> Rua Hermano Neves 18, 1600-477 Lisboa.</p>
+      <p class="locs reveal"><span>Lisboa</span><span>Torres Vedras</span><span>Frielas, Loures</span><span>Fernão Ferro, Seixal</span><span>Caldas da Rainha</span><span>Loulé</span></p>
+    </div>
+    <div class="mv">
+      <div class="reveal"><b>A nossa missão</b><p>Representar, comercializar e aplicar produtos de qualidade, que garantam mais eficiência energética em cada habitação, contribuindo para uma construção sustentável.</p></div>
+      <div class="reveal d1"><b>A nossa visão</b><p>Ser reconhecidos como uma empresa de excelência no fornecimento e aplicação de alumínios, PVC, vidros e estores, sempre com a preocupação de inovar em produtos que contribuam para mais eficiência energética.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ink" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker reveal">Contactos</p>
+      <h2 class="reveal d1">Peça o seu orçamento grátis</h2>
+      <p class="intro reveal d2">Fale connosco por telefone, WhatsApp ou e-mail, ou deixe o pedido no formulário.</p>
+      <div class="channels">
+        <a class="ch reveal" href="tel:+351210990910"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone (rede fixa nacional)</small><b>210 990 910 · 261 050 225</b></span></a>
+        <a class="ch reveal d1" href="tel:+351919181034"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel (rede móvel nacional)</small><b>919 181 034</b></span></a>
+        <a class="ch reveal d2" href="https://wa.me/351911997387" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg><span><small>WhatsApp</small><b>911 997 387</b></span></a>
+        <a class="ch reveal d3" href="mailto:geral@alviterm.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@alviterm.com</b></span></a>
+      </div>
+    </div>
+    <form class="qf reveal d1" id="form" action="mailto:geral@alviterm.com" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento grátis</h3>
+      <div class="row">
+        <label>Nome *<input name="nome" required autocomplete="name"></label>
+        <label>Telefone *<input name="telefone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Localidade<input name="localidade" placeholder="Ex.: Lisboa"></label>
+        <label>Solução
+          <select name="solucao"><option>Janelas de alumínio</option><option>Janelas de PVC</option><option>Portas</option><option>Estores</option><option>Vidros</option><option>Manutenção ou reparação</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="4" placeholder="Ex.: substituir 6 janelas num apartamento T2."></textarea></label>
+      <button class="btn btn-ink" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Alviterm" width="480" height="98">
+      <p><a href="tel:+351210990910">210 990 910</a> · <a href="mailto:geral@alviterm.com">geral@alviterm.com</a> · Rua Hermano Neves 18, Lisboa</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da Alviterm. Textos e fotografias do site alviterm.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351210990910"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@alviterm.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+  d.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f=ev.target, v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nLocalidade: '+v('localidade')+'\nSolução: '+v('solucao')+'\n\n'+v('mensagem');
+    location.href='mailto:geral@alviterm.com?subject='+encodeURIComponent('Pedido de orçamento: '+v('solucao'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

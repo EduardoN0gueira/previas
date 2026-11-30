@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JCosta · Estores, toldos e caixilharia em Coimbra desde 1993</title>
+<meta name="description" content="JCosta, Antanhol (Coimbra): fabrico, instalação e reparação de estores interiores e exteriores, toldos, cortinados e caixilharia de alumínio e PVC. Ligue +351 239 438 929.">
+<meta name="theme-color" content="#14242f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --ink:#14242f; --ink-2:#1d3442; --ink-3:#2a4757;
+  --blue:#3fa9c9; --blue-d:#1f7f9c; --blue-l:#e6f4f8; --sand:#f6f4f0; --white:#fff;
+  --text:#18252e; --muted:#5b6b75; --muted-d:#a8bcc6;
+  --line:#e2e6e8; --line-d:rgba(255,255,255,.14);
+  --sans:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--text);background:var(--sand);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.02em;font-weight:800}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:700 16px/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-blue{background:var(--blue);color:#06232e}
+.btn-blue:hover{background:#79c7de}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink-3)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo img{height:30px;width:auto}
+@media (min-width:600px){.logo img{height:36px}}
+.nav{display:none;gap:26px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--blue-d)}
+.top-right{display:flex;align-items:center;gap:16px}
+.top-tel{display:none;text-decoration:none;font-weight:700}
+.top .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media (min-width:1000px){.nav{display:flex}.top-tel{display:inline}}
+
+.hero{background:radial-gradient(900px 500px at 90% 10%,#24566a 0%,transparent 60%),var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center;padding:clamp(44px,7vw,96px) 0}
+@media (min-width:920px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:60px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(63,169,201,.16);color:#bfe7f3;font-size:14px;font-weight:600}
+.pill svg{width:16px;height:16px}
+.hero h1{font-size:clamp(38px,6.2vw,70px);margin:18px 0}
+.hero h1 span{color:var(--blue)}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:#cfdde4;max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;color:#cfdde4}
+.trust b{color:#fff}
+.hero-photo{position:relative;width:100%;max-width:560px;margin-inline:auto}
+.hero-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.hero-photo .badge{position:absolute;left:-10px;bottom:24px;background:#fff;color:var(--text);border-radius:16px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);max-width:calc(100% - 24px)}
+@media (max-width:520px){.hero-photo .badge{left:12px}}
+.hero-photo .badge b{display:block;font-size:22px;color:var(--ink)}
+.hero-photo .badge small{color:var(--muted);font-size:13px}
+
+.strip{background:var(--white);border-bottom:1px solid var(--line)}
+.strip ul{list-style:none;margin:0;padding:22px 0;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;font-weight:700;font-size:15px;color:var(--ink-2)}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip svg{width:18px;height:18px;color:var(--blue-d)}
+
+.sec{padding:clamp(68px,9vw,112px) 0}
+.sec-white{background:var(--white)}
+.sec-ink{background:var(--ink);color:#fff}
+.kicker{font-size:14px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-d)}
+.sec-ink .kicker{color:var(--blue)}
+.sec h2{font-size:clamp(30px,4.6vw,50px);margin-top:10px}
+.intro{max-width:640px;margin-top:14px;color:var(--muted);font-size:18px}
+.sec-ink .intro{color:var(--muted-d)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 40px;margin-bottom:40px}
+
+.prod{display:grid;gap:16px}
+@media (min-width:640px){.prod{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1040px){.prod{grid-template-columns:repeat(3,1fr)}}
+.p{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.p:hover{transform:translateY(-4px);box-shadow:0 22px 44px -28px rgba(20,36,47,.45)}
+.p img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--blue-l)}
+.p div{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.p h3{font-size:22px}
+.p p{color:var(--muted);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tags span{font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--blue-l);color:var(--blue-d)}
+
+.cx{display:grid;gap:40px;align-items:center}
+@media (min-width:920px){.cx{grid-template-columns:1fr 1fr;gap:64px}}
+.cx-photos{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}
+.cx-photos img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.cx-photos img:first-child{grid-row:span 2;aspect-ratio:3/4}
+.cx-photos img:not(:first-child){aspect-ratio:1/1;background:#fff}
+.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;color:#e2eef3}
+.checks svg{width:22px;height:22px;color:var(--blue);flex:none;margin-top:2px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.brands span{padding:8px 14px;border-radius:999px;border:1px solid var(--line-d);font-weight:700;font-size:15px}
+
+.about{display:grid;gap:40px;align-items:center}
+@media (min-width:900px){.about{grid-template-columns:1fr 1fr;gap:64px}}
+.about-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+.vals{display:grid;gap:12px;margin-top:26px}
+@media (min-width:560px){.vals{grid-template-columns:1fr 1fr}}
+.v{padding:16px 18px;border-radius:16px;background:var(--sand);border:1px solid var(--line)}
+.v b{display:block;color:var(--ink)}
+.v span{font-size:15px;color:var(--muted)}
+
+.shops{display:grid;gap:14px}
+@media (min-width:700px){.shops{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.shops{grid-template-columns:repeat(4,1fr)}}
+.shop{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.shop small{font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-d);font-size:12px}
+.shop h3{font-size:20px}
+.shop p{color:var(--muted);font-size:15px}
+.shop a{font-weight:700;text-decoration:none;color:var(--ink)}
+.shop a:hover{color:var(--blue-d)}
+
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.1fr;gap:60px}}
+.channels{display:grid;gap:12px;margin-top:26px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:16px;background:var(--ink-2);text-decoration:none;color:#fff;border:1px solid var(--line-d);transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--blue);transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:var(--blue);flex:none}
+.ch small{display:block;color:var(--muted-d);font-size:13px;font-weight:600}
+.ch b{font-weight:700;font-size:17px;word-break:break-word}
+form.qf{background:var(--white);color:var(--text);padding:clamp(24px,4vw,40px);border-radius:22px;display:grid;gap:16px}
+.qf h3{font-size:28px}
+.qf label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.qf input,.qf textarea,.qf select{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #cdd7dc;border-radius:12px;background:var(--white);color:var(--text);width:100%}
+.qf input:focus,.qf textarea:focus,.qf select:focus{border-color:var(--blue-d);outline:none;box-shadow:0 0 0 3px rgba(63,169,201,.3)}
+.qf .row{display:grid;gap:16px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#0c171e;color:#a8bcc6;padding:46px 0 120px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:42px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot img{height:34px;width:auto}
+.foot a{color:#fff}
+.demo{margin-top:26px;padding-top:16px;border-top:1px solid #1e3440;font-size:13px;color:#7f97a3}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,36,47,.97);border-top:1px solid var(--line-d)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:700;color:#fff;border:1.5px solid rgba(255,255,255,.3);white-space:nowrap}
+.mbar a.go{background:var(--blue);border-color:var(--blue);color:#06232e}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:14px;gap:5px}.mbar svg{width:16px;height:16px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .d1{transition-delay:.08s}.js .d2{transition-delay:.16s}.js .d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="JCosta, início"><img src="img/logo.webp" alt="JCosta" width="240" height="46"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#produtos">Estores</a>
+      <a href="#caixilharia">Caixilharia</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#showrooms">Showrooms</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <div class="top-right">
+      <a class="top-tel" href="tel:+351239438929">239 438 929</a>
+      <a class="btn btn-ink" href="#contacto">Orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>Antanhol, Coimbra · Showrooms em Coimbra, Lisboa e Funchal</p>
+      <h1>Proteção, conforto e <span>controlo solar</span></h1>
+      <p class="lead">Fabricamos, reparamos, instalamos e comercializamos estores e sistemas de controlo solar interiores e exteriores, toldos, cortinados e caixilharia de alumínio e PVC.</p>
+      <div class="ctas">
+        <a class="btn btn-blue" href="#contacto">Pedir orçamento</a>
+        <a class="btn btn-ghost" href="tel:+351239438929">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          239 438 929
+        </a>
+      </div>
+      <p class="trust"><span><b>Fabrico</b>, comercialização e manutenção</span><span><b>Equipa especializada</b> na instalação e reparação</span></p>
+    </div>
+    <figure class="hero-photo" style="margin:0">
+      <img src="img/hero.webp" alt="Moradia com brise solar e portas envidraçadas junto à piscina" width="770" height="578" fetchpriority="high">
+      <div class="badge"><b>Desde 1993</b><small>Soluções de estores e caixilharia premium</small></div>
+    </figure>
+  </div>
+</section>
+
+<div class="strip" aria-label="Em resumo">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Planeamos, projetamos e aplicamos estores</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Representantes Schüco</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Parceiros ADENE · CLASSE+</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Apoio pós venda</li>
+  </ul>
+</div>
+
+<section class="sec" id="produtos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Produtos</p>
+        <h2 class="reveal d1">Soluções de confiança para a sua casa</h2>
+      </div>
+      <p class="intro reveal d2">Decoramos as suas janelas de uma forma prática, simples e funcional, com sistemas manuais ou motorizados.</p>
+    </div>
+    <div class="prod">
+      <article class="p reveal"><img src="img/estores-interiores.webp" alt="Sala moderna com estores interiores de rolo" loading="lazy" width="800" height="737"><div><h3>Estores interiores</h3><p>Sistemas simples e muito usuais na decoração contemporânea, em screen, blackout e tela translúcida.</p><p class="tags"><span>Rolo</span><span>Verticais</span><span>Veneziano</span><span>Plissados</span><span>Romanos</span></p></div></article>
+      <article class="p reveal d1"><img src="img/estores-exteriores.webp" alt="Terraço com estores exteriores de alumínio" loading="lazy" width="800" height="737"><div><h3>Estores exteriores</h3><p>Perfeito para qualquer clima ou estação do ano.</p><p class="tags"><span>Alumínio térmico</span><span>Alta segurança</span><span>JC ZIP</span><span>Brisa solar</span><span>Domótica</span></p></div></article>
+      <article class="p reveal d2"><img src="img/toldos.webp" alt="Toldo aberto sobre um terraço" loading="lazy" width="800" height="737"><div><h3>Toldos</h3><p>Reajustável, graças às várias opções de toldos.</p></div></article>
+      <article class="p reveal"><img src="img/mosquiteiras.webp" alt="Divisão com rede mosquiteira na porta envidraçada" loading="lazy" width="800" height="737"><div><h3>Redes mosquiteiras</h3><p>Proteção total contra a entrada de insetos.</p></div></article>
+      <article class="p reveal d1"><img src="img/cortinados.webp" alt="Cortinados numa sala com vista para o exterior" loading="lazy" width="800" height="737"><div><h3>Cortinados</h3><p>Acionamento manual por cordão, "bengalim" ou motorizado.</p></div></article>
+      <article class="p reveal d2"><img src="img/estores-vidro.webp" alt="Estore exterior numa janela de grandes dimensões" loading="lazy" width="770" height="578"><div><h3>Reparação</h3><p>Equipa técnica especializada em reparar e instalar estores interiores, exteriores e caixilharia de alumínio.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ink" id="caixilharia">
+  <div class="wrap cx">
+    <div class="cx-photos reveal">
+      <img src="img/sala-exterior.webp" alt="Sala aberta para o exterior com grandes vãos envidraçados" loading="lazy" width="900" height="669">
+      <img src="img/perfil-aluminio.webp" alt="Perfil de caixilharia de alumínio com vidro" loading="lazy" width="500" height="500">
+      <img src="img/caixilharia-pvc.webp" alt="Perfis de caixilharia em PVC" loading="lazy" width="800" height="365">
+    </div>
+    <div>
+      <p class="kicker reveal">Caixilharia de alumínio e PVC</p>
+      <h2 class="reveal d1">Fabrico e montagem de caixilharia</h2>
+      <p class="intro reveal d2">Dispomos de uma equipa totalmente dedicada à caixilharia de alumínio e PVC, que procura a melhor solução para as necessidades de cada estrutura, sem descurar a otimização energética e a estética.</p>
+      <ul class="checks reveal d2">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>De abrir, de correr, oscilo-batente, entre outras soluções</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Portas, janelas, portadas, marquises fechadas ou coberturas, com vidros simples, duplos ou triplos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Parceiros da ADENE para a etiquetagem CLASSE+, para escolher janelas mais eficientes</li>
+      </ul>
+      <p class="brands reveal"><span>Schüco</span><span>Anicolor</span><span>Extrusal</span></p>
+      <div class="ctas reveal"><a class="btn btn-blue" href="#contacto">Pedir estudo da sua caixilharia</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="sobre">
+  <div class="wrap about">
+    <div class="about-photo reveal"><img src="img/toldo-terraco.webp" alt="Toldo de braços num terraço com árvore" loading="lazy" width="770" height="578"></div>
+    <div>
+      <p class="kicker reveal">Sobre nós</p>
+      <h2 class="reveal d1">Grandes resultados requerem grandes ambições</h2>
+      <p class="intro reveal d2">Somos uma empresa especializada no fabrico de estores interiores e exteriores, caixilharia de alumínio e PVC e na aplicação e reparação dos mesmos, sediada em Antanhol, Coimbra.</p>
+      <p class="intro reveal d2">Estamos ao seu lado ao longo de todo o processo, desde a escolha dos produtos ao apoio pós venda.</p>
+      <div class="vals reveal">
+        <div class="v"><b>Respeitar os clientes</b><span>Estamos sempre atentos às suas necessidades e fazemos tudo para satisfazê-las.</span></div>
+        <div class="v"><b>Paixão</b><span>Somos apaixonados por cada projeto que desenvolvemos.</span></div>
+        <div class="v"><b>Excelência</b><span>Traçamos objetivos ambiciosos e usamos todas as nossas competências para os alcançar.</span></div>
+        <div class="v"><b>Honestidade</b><span>Pautamos todas as relações por princípios éticos de integridade.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="showrooms">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker reveal">Fábrica e showrooms</p>
+        <h2 class="reveal d1">Venha conhecer a nossa gama de produtos</h2>
+      </div>
+      <p class="intro reveal d2">Toque num número para ligar.</p>
+    </div>
+    <div class="shops">
+      <div class="shop reveal"><small>Fábrica</small><h3>Antanhol, Coimbra</h3><p>Moinho de Vento, Armazém n.º 4, 10 e 11, Murteira · 3040-202 Coimbra</p><a href="tel:+351239438929">239 438 929</a><a href="tel:+351919381380">919 381 380</a></div>
+      <div class="shop reveal d1"><small>Showroom</small><h3>Coimbra</h3><p>Rua D. Manuel I, 131, Loja 129, Solum</p><a href="tel:+351239702555">239 702 555</a></div>
+      <div class="shop reveal d2"><small>Showroom</small><h3>Lisboa</h3><p>Rua Carlos Reis, 45-B · 1600-031 Lisboa</p><a href="tel:+351915094746">915 094 746</a></div>
+      <div class="shop reveal d3"><small>Showroom</small><h3>Funchal, Madeira</h3><p>Rua da Ponte Nova, 27 · 9050-440 Funchal</p><a href="tel:+351914357001">914 357 001</a><a href="tel:+351291244223">291 244 223</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ink" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker reveal">Contactos</p>
+      <h2 class="reveal d1">Fale connosco</h2>
+      <p class="intro reveal d2">Contacte-nos para mais informações ou suporte e apoio técnico imediato.</p>
+      <div class="channels">
+        <a class="ch reveal" href="tel:+351239438929"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telefone (rede fixa nacional)</small><b>+351 239 438 929</b></span></a>
+        <a class="ch reveal d1" href="tel:+351919381380"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><span><small>Telemóvel (rede móvel nacional)</small><b>+351 919 381 380</b></span></a>
+        <a class="ch reveal d2" href="mailto:geral@estoresjcosta.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>geral@estoresjcosta.pt</b></span></a>
+        <a class="ch reveal d3" href="https://www.google.com/maps/search/?api=1&amp;query=JCosta+Estores+Antanhol+Coimbra" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Fábrica</small><b>Murteira, Antanhol · 3040-202 Coimbra (EN1, Variante de Cernache)</b></span></a>
+      </div>
+    </div>
+    <form class="qf reveal d1" id="form" action="mailto:geral@estoresjcosta.pt" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento</h3>
+      <div class="row">
+        <label>Nome *<input name="nome" required autocomplete="name"></label>
+        <label>Telefone *<input name="telefone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Localidade<input name="localidade" placeholder="Ex.: Coimbra"></label>
+        <label>Produto
+          <select name="produto"><option>Estores interiores</option><option>Estores exteriores</option><option>Toldos</option><option>Redes mosquiteiras</option><option>Cortinados</option><option>Caixilharia de alumínio</option><option>Caixilharia de PVC</option><option>Reparação</option></select>
+        </label>
+      </div>
+      <label>Mensagem<textarea name="mensagem" rows="4" placeholder="Ex.: estores exteriores para 4 janelas de um T3."></textarea></label>
+      <button class="btn btn-ink" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo-branco.webp" alt="JCosta" width="240" height="46">
+      <p><a href="tel:+351239438929">239 438 929</a> · <a href="mailto:geral@estoresjcosta.pt">geral@estoresjcosta.pt</a> · Antanhol, Coimbra</p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira, não é o site oficial da JCosta. Textos e imagens do site estoresjcosta.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351239438929"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@estoresjcosta.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }
+  d.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f=ev.target, v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nLocalidade: '+v('localidade')+'\nProduto: '+v('produto')+'\n\n'+v('mensagem');
+    location.href='mailto:geral@estoresjcosta.pt?subject='+encodeURIComponent('Pedido de orçamento: '+v('produto'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
