@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fotarte · Fotografia e vídeo de casamento em Bragança</title>
+<meta name="description" content="Fotarte Fotografia & Vídeo, Bragança: casamentos, sessões pré e pós wedding, batizados, grávidas, família e estúdio. Batista Ruivo, fotógrafo profissional.">
+<meta name="theme-color" content="#1c1a17">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/sonia-paulo-2.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/festa.webp" media="(min-width:761px)">
+<style>
+:root{
+  --ink:#1c1a17; --ink-2:#2a2723; --muted:#6b645b; --muted-d:#c9c1b4;
+  --cream:#f6f2ec; --paper:#fffdf9; --line:#e6dfd4;
+  --gold:#a8814f; --gold-d:#8c6a3e; --gold-l:#efe5d6;
+  --r:4px;
+  --head:"Cormorant Garamond",Georgia,serif;
+  --body:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--cream);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.05;margin:0}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-family:var(--body);font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:var(--gold-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-2)}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,253,249,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:46px;object-fit:contain;mix-blend-mode:multiply}
+.brand span{font-family:var(--head);font-weight:600;font-size:25px;letter-spacing:.02em}
+.brand small{display:block;font-family:var(--body);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:-2px}
+.nav{display:none;gap:28px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--gold-d)}
+.top .btn{min-height:42px;padding:0 18px;font-size:13px}
+@media (min-width:980px){.nav{display:flex}}
+@media (max-width:520px){.top .btn{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--ink);isolation:isolate;overflow:hidden;min-height:min(90svh,780px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,18,15,.05) 0%,rgba(20,18,15,.35) 40%,rgba(20,18,15,.9) 100%)}
+@media (min-width:861px){.hero::after{background:linear-gradient(90deg,rgba(20,18,15,.82) 0%,rgba(20,18,15,.5) 45%,rgba(20,18,15,0) 75%)}.hero{align-items:center}}
+.hero .wrap{padding:150px 0 calc(96px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:110px 0}}
+.eyebrow{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:#eadfcd}
+.hero h1{font-size:clamp(44px,8vw,86px);font-weight:500;margin:14px 0 16px;max-width:12ch}
+.hero h1 em{font-style:italic;color:#e3c99f}
+.hero .lead{font-size:clamp(17px,2vw,19px);max-width:520px;color:#efe9df}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.hero .cap{position:absolute;right:18px;bottom:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);display:none}
+@media (min-width:861px){.hero .cap{display:block}}
+
+/* faixa */
+.facts{background:var(--ink);color:#fff}
+.facts ul{list-style:none;margin:0;padding:24px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px 16px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,1fr)}}
+.facts b{display:block;font-family:var(--head);font-weight:600;font-size:clamp(22px,4vw,30px);line-height:1.1;color:#e3c99f}
+.facts span{font-size:14.5px;color:var(--muted-d)}
+
+/* secções */
+section{scroll-margin-top:72px}
+.sec{padding:clamp(68px,10vw,120px) 0}
+.kicker{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-d)}
+.sec h2{font-size:clamp(36px,5.6vw,58px);margin-top:10px}
+.intro{max-width:580px;margin-top:14px;color:var(--muted)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:40px}
+.dark{background:var(--ink);color:#fff}
+.dark .kicker{color:#e3c99f}
+.dark .intro{color:var(--muted-d)}
+
+/* histórias */
+.stories{display:grid;gap:22px}
+@media (min-width:900px){.stories{grid-template-columns:repeat(3,1fr)}}
+.story{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.story .ph{display:grid;grid-template-columns:2fr 1fr;gap:3px;background:var(--line)}
+.story .ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.story .ph img:last-child{aspect-ratio:auto}
+.story .tx{padding:22px 22px 26px}
+.story h3{font-size:30px}
+.story p{color:var(--muted);margin-top:6px;font-size:15.5px}
+.story .tag{display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d)}
+
+/* serviços */
+.svcs{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:900px){.svcs{grid-template-columns:repeat(4,1fr);gap:18px}}
+.svc{position:relative;border-radius:var(--r);overflow:hidden;background:#2a2723;aspect-ratio:3/4}
+.svc img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.svc:hover img{transform:scale(1.04)}
+.svc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%)}
+.svc div{position:absolute;left:14px;right:14px;bottom:14px;z-index:1}
+.svc h3{font-size:clamp(21px,3.4vw,27px);color:#fff}
+.svc p{font-size:13.5px;color:#e9e2d6;line-height:1.4;margin-top:3px}
+
+/* galeria */
+.gal{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}}
+.g{position:relative;border:0;padding:0;margin:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:#2a2723}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.g:hover img{transform:scale(1.04)}
+.g.tall{grid-row:span 2}
+.g.wide{grid-column:span 2}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(14,12,10,.93)}
+dialog.lb img{max-height:84vh;width:auto;margin:auto;border-radius:3px}
+dialog.lb p{color:#fff;text-align:center;font-family:var(--head);font-size:22px;margin-top:10px}
+.lb-x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+
+/* sobre */
+.about{display:grid;gap:42px;align-items:center}
+@media (min-width:900px){.about{grid-template-columns:.85fr 1.15fr;gap:72px}}
+.about-ph img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover}
+.about-tx p{margin-top:16px;color:var(--muted)}
+.about-tx strong{color:var(--ink);font-weight:600}
+.sig{font-family:var(--head);font-style:italic;font-size:26px;color:var(--ink);margin-top:22px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.areas li{background:var(--gold-l);color:var(--gold-d);border-radius:999px;padding:6px 14px;font-size:14px}
+blockquote.q{margin:56px auto 0;max-width:760px;text-align:center}
+blockquote.q p{font-family:var(--head);font-style:italic;font-size:clamp(24px,3.6vw,34px);line-height:1.3}
+blockquote.q cite{display:block;margin-top:12px;font-style:normal;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d)}
+
+/* contacto */
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.05fr;gap:60px}}
+.chs{display:grid;gap:10px;margin-top:28px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:var(--r);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:border-color .2s ease}
+.ch:hover{border-color:#e3c99f}
+.ch svg{width:24px;height:24px;color:#e3c99f;flex:none}
+.ch small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:500;font-size:17px;overflow-wrap:anywhere}
+@media (max-width:420px){.ch{padding:14px;gap:12px}.ch b{font-size:15px}}
+form.qf{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,38px);display:grid;gap:15px;border-top:4px solid var(--gold)}
+.qf h3{font-size:32px}
+.qf label{display:grid;gap:6px;font-size:14.5px;font-weight:500}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d8d0c3;border-radius:3px;background:#fff;color:var(--ink);width:100%}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--gold);outline:none}
+.qf .row{display:grid;gap:15px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:13.5px;color:var(--muted)}
+
+footer{background:#12110f;color:#bdb5a8;padding:44px 0 118px;font-size:14.5px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot a{color:#fff}
+.demo{margin-top:26px;padding-top:18px;border-top:1px solid #2c2925;font-size:13px;color:#8f877b}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,249,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:999px;text-decoration:none;font-weight:500;font-size:14px;color:var(--ink);border:1.5px solid #d8d0c3;white-space:nowrap}
+.mbar a.go{background:var(--gold);border-color:var(--gold);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:13px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Fotarte, início"><img src="img/logo.webp" alt="" width="46" height="46"><span>Fotarte<small>Fotografia &amp; Vídeo</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#casamentos">Casamentos</a>
+      <a href="#sessoes">Sessões</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-gold" href="#contacto">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/sonia-paulo-2.webp">
+    <img src="img/festa.webp" alt="Noivos e convidados a dançar numa festa de casamento fotografada pela Fotarte" width="1400" height="933" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Fotografia &amp; vídeo · Bragança</p>
+    <h1>Fotografia de casamento com <em>sentimento e emoção</em></h1>
+    <p class="lead">Sessão pré wedding, casamento e sessão pós wedding. Momentos felizes, entre o estilo artístico e o espontâneo.</p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="#contacto">Pedir orçamento</a>
+      <a class="btn btn-line" href="https://wa.me/351938010644" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+    </div>
+  </div>
+  <p class="cap">Festa de casamento · Fotarte</p>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>30 e alguns anos</b><span>centenas de eventos fotografados</span></li>
+    <li><b>Desde 1998</b><span>sócio da Associação de Fotógrafos Profissionais</span></li>
+    <li><b>Estúdio próprio</b><span>Av. Sá Carneiro, Bragança</span></li>
+    <li><b>Todo o país</b><span>Bragança, concelhos vizinhos e mais longe</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="casamentos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Casamentos</p>
+        <h2 class="rv">Histórias que fotografámos</h2>
+      </div>
+      <p class="intro rv">Do pré wedding ao dia do casamento. Três casais, três dias diferentes.</p>
+    </div>
+    <div class="stories">
+      <article class="story rv">
+        <div class="ph"><img src="img/cristine-hugo-m.webp" alt="Cristine e Hugo ao pôr do sol, em silhueta" loading="lazy" width="800" height="521"><img src="img/cristine-hugo-3.webp" alt="Cristine e Hugo num momento a dois" loading="lazy" width="1200" height="871"></div>
+        <div class="tx"><h3>Cristine &amp; Hugo</h3><p>Rebordainhos, Bragança · Estalagem Turismo</p><span class="tag">Casamento</span></div>
+      </article>
+      <article class="story rv">
+        <div class="ph"><img src="img/sonia-paulo.webp" alt="Sónia e Paulo junto a arcos de pedra" loading="lazy" width="1200" height="799"><img src="img/sonia-paulo-2.webp" alt="Sónia e Paulo, retrato próximo" loading="lazy" width="1045" height="1400"></div>
+        <div class="tx"><h3>Sónia &amp; Paulo</h3><p>Bragança · Quinta de La Charrete, Macedo de Cavaleiros</p><span class="tag">Casamento</span></div>
+      </article>
+      <article class="story rv">
+        <div class="ph"><img src="img/luis-vanessa-m.webp" alt="Luís e Vanessa abraçados entre a folhagem" loading="lazy" width="800" height="553"><img src="img/luis-vanessa-2.webp" alt="Luís e Vanessa sentados numa escadaria" loading="lazy" width="1200" height="822"></div>
+        <div class="tx"><h3>Luís &amp; Vanessa</h3><p>Sessão pré wedding, casamento e sessão pós wedding</p><span class="tag">Casamento</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="sessoes">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Sessões fotográficas</p>
+        <h2 class="rv">Para todos os momentos da família</h2>
+      </div>
+      <p class="intro rv">Sessões fotográficas de estúdio, grávidas, família, bebés e crianças. O estúdio fica na Avenida Sá Carneiro, em Bragança.</p>
+    </div>
+    <div class="svcs">
+      <a class="svc rv" href="#contacto"><img src="img/batizado.webp" alt="Pormenor de um batizado" loading="lazy" width="1200" height="801"><div><h3>Batizados</h3><p>Batizado Jonathan · Mogadouro</p></div></a>
+      <a class="svc rv" href="#contacto"><img src="img/gravidas.webp" alt="Sessão de grávida a preto e branco" loading="lazy" width="1050" height="1400"><div><h3>Grávidas</h3><p>No Estúdio Fotarte</p></div></a>
+      <a class="svc rv" href="#contacto"><img src="img/familia.webp" alt="Criança num banco vermelho, sessão de família" loading="lazy" width="934" height="1400"><div><h3>Família</h3><p>Polis · Bragança</p></div></a>
+      <a class="svc rv" href="#contacto"><img src="img/smash.webp" alt="Bebé numa sessão Smash The Cake" loading="lazy" width="1200" height="900"><div><h3>Smash The Cake</h3><p>E acompanhamento do 1.º ano</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="galeria">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Galeria</p>
+        <h2 class="rv">Trabalhos recentes</h2>
+      </div>
+      <p class="intro rv">Fotografias reais da Fotarte. Toque numa imagem para a ver em grande.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g wide rv" data-full="img/capa.webp" data-cap="Casamento"><img src="img/capa-m.webp" alt="Noivos com o ramo de flores" loading="lazy"></button>
+      <button class="g tall rv" data-full="img/sonia-paulo-2.webp" data-cap="Sónia &amp; Paulo"><img src="img/sonia-paulo-2.webp" alt="Sónia e Paulo" loading="lazy"></button>
+      <button class="g rv" data-full="img/hugo-ewelina.webp" data-cap="Hugo &amp; Ewelina"><img src="img/hugo-ewelina.webp" alt="Hugo e Ewelina à luz das velas" loading="lazy"></button>
+      <button class="g rv" data-full="img/cristine-hugo-2.webp" data-cap="Cristine &amp; Hugo"><img src="img/cristine-hugo-2.webp" alt="Cristine e Hugo sentados junto a uma rocha" loading="lazy"></button>
+      <button class="g rv" data-full="img/sonia-paulo-3.webp" data-cap="Sónia &amp; Paulo"><img src="img/sonia-paulo-3.webp" alt="Sónia e Paulo num comboio turístico" loading="lazy"></button>
+      <button class="g rv" data-full="img/natal.webp" data-cap="Sessões de Natal"><img src="img/natal.webp" alt="Criança numa sessão de Natal em estúdio" loading="lazy"></button>
+      <button class="g wide rv" data-full="img/primeiro-ano.webp" data-cap="Acompanhamento do 1.º ano"><img src="img/primeiro-ano.webp" alt="Bebé numa sessão de estúdio" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Imagem ampliada">
+  <button class="lb-x" id="lbX" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/logo.webp" alt="">
+  <p id="lbCap"></p>
+</dialog>
+
+<section class="sec" id="sobre" style="padding-top:0">
+  <div class="wrap about">
+    <figure class="about-ph rv" style="margin:0"><img src="img/retrato.webp" alt="Retrato feito pela Fotarte, entre a folhagem" loading="lazy" width="1400" height="935"><figcaption style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px">Retrato · trabalho da Fotarte</figcaption></figure>
+    <div class="about-tx">
+      <p class="kicker rv">Sobre</p>
+      <h2 class="rv">Sou Batista Ruivo</h2>
+      <p class="rv">Fotógrafo profissional natural do concelho de <strong>Macedo de Cavaleiros</strong>, apaixonado por registar momentos de felicidade através da fotografia. Moro em Bragança, onde tenho o meu estúdio na Avenida Sá Carneiro.</p>
+      <p class="rv">Fiz a formação fotográfica no Porto, depois de me licenciar em Filosofia. Sou <strong>sócio desde 1998 da Associação de Fotógrafos Profissionais</strong> e frequento workshops de fotografia de estúdio, iluminação criativa e fotografia de casamento.</p>
+      <p class="rv">Procuro aliar o estilo artístico com o espontâneo. Amo imenso a minha profissão e gostaria de fotografar o seu casamento.</p>
+      <ul class="areas rv" aria-label="Onde fotografamos">
+        <li>Bragança</li><li>Macedo de Cavaleiros</li><li>Mirandela</li><li>Miranda do Douro</li><li>Vinhais</li><li>Todo o país</li>
+      </ul>
+      <p class="sig rv">Batista Ruivo · Fotarte</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <blockquote class="q rv"><p>“Muito obrigado a toda a equipa da Fotarte Bragança pelo excelente trabalho realizado.”</p><cite>Paulo Miranda</cite></blockquote>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker rv">Contacto</p>
+      <h2 class="rv">Vamos falar do vosso dia?</h2>
+      <p class="intro rv">Contacte-nos por telefone, WhatsApp ou e-mail. Diga-nos a data e o local do casamento ou da sessão.</p>
+      <div class="chs">
+        <a class="ch rv" href="tel:+351938010644"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel</small><b>938 010 644</b></span></a>
+        <a class="ch rv" href="tel:+351273327352"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span><small>Estúdio</small><b>273 327 352</b></span></a>
+        <a class="ch rv" href="https://wa.me/351938010644" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span><small>WhatsApp</small><b>Enviar mensagem</b></span></a>
+        <a class="ch rv" href="mailto:fotarte.braganca19@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>fotarte.braganca19@gmail.com</b></span></a>
+        <a class="ch rv" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20S%C3%A1%20Carneiro%2C%20Edif%C3%ADcio%20Montesinho%2C%205300-252%20Bragan%C3%A7a" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Estúdio</small><b>Av.ª Sá Carneiro, Edf. Montesinho, Loja 77, 5300-252 Bragança</b></span></a>
+      </div>
+    </div>
+    <form class="qf rv" id="form" action="mailto:fotarte.braganca19@gmail.com" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telemovel" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Serviço
+          <select name="servico">
+            <option>Casamento</option>
+            <option>Pré ou pós wedding</option>
+            <option>Batizado</option>
+            <option>Grávidas</option>
+            <option>Família</option>
+            <option>Bebés e crianças</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>Data<input name="data" type="date"></label>
+      </div>
+      <label>Local e mensagem<textarea name="mensagem" rows="4" placeholder="Onde vai ser e o que gostaria de fotografar."></textarea></label>
+      <button class="btn btn-gold" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <p><strong style="color:#fff">Fotarte</strong> · Fotografia &amp; Vídeo · Bragança</p>
+      <p><a href="tel:+351938010644">938 010 644</a> · <a href="mailto:fotarte.braganca19@gmail.com">fotarte.braganca19@gmail.com</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da Fotarte. Fotos e textos do site fotarte.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351938010644"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="https://wa.me/351938010644" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+  <a class="go" href="#contacto">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'),li=d.getElementById('lbImg'),lc=d.getElementById('lbCap');
+  d.getElementById('gal').addEventListener('click',function(ev){
+    var b=ev.target.closest('.g');if(!b||!lb.showModal)return;
+    li.src=b.getAttribute('data-full');li.alt=b.querySelector('img').alt;lc.textContent=b.getAttribute('data-cap');lb.showModal();
+  });
+  d.getElementById('lbX').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(ev){if(ev.target===lb)lb.close();});
+  d.getElementById('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telemovel')+'\nServiço: '+v('servico')+'\nData: '+v('data')+'\n\n'+v('mensagem');
+    location.href='mailto:fotarte.braganca19@gmail.com?subject='+encodeURIComponent('Pedido de orçamento — '+v('servico'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

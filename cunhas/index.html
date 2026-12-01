@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Móveis Cunhas · Mobiliário por medida em Lousada</title>
+<meta name="description" content="Móveis Cunhas: mobiliário por medida em Lousada, de cozinhas funcionais e estantes a peças feitas à medida. Desenho 3D, fabrico, entrega e montagem. Orçamento gratuito.">
+<meta name="theme-color" content="#231b16">
+<link rel="icon" href="img/favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/capa-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/capa.webp" media="(min-width:761px)">
+<style>
+:root{
+  --wood:#231b16; --wood-2:#33271f; --wood-l:#f3ece4;
+  --cop:#c57b52; --cop-d:#a9623c;
+  --ink:#1f1a17; --muted:#625a54; --muted-d:#cbbfb4;
+  --paper:#faf7f3; --line:#e7dfd6;
+  --r:12px;
+  --head:"DM Serif Display",Georgia,serif;
+  --body:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--cop);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-family:var(--body);font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-cop{background:var(--cop);color:#fff}
+.btn-cop:hover{background:var(--cop-d)}
+.btn-line{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-line:hover{background:#fff;color:var(--wood)}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(35,27,22,.97);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.brand img{width:146px;height:auto}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:#efe6dd}
+.nav a:hover{color:var(--cop)}
+.top-tel{display:none;text-decoration:none;font-weight:600;font-size:15px;color:#fff}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px}
+@media (min-width:1000px){.nav{display:flex}.top-tel{display:inline}}
+@media (max-width:380px){.brand img{width:120px}.top .btn{padding:0 12px;font-size:13px}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--wood);isolation:isolate;overflow:hidden;min-height:min(88svh,760px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(25,18,14,.1) 0%,rgba(25,18,14,.5) 42%,rgba(25,18,14,.93) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(25,18,14,.9) 0%,rgba(25,18,14,.62) 45%,rgba(25,18,14,.05) 80%)}}
+.hero .wrap{padding:120px 0 calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:96px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--cop)}
+.hero h1{font-size:clamp(40px,7.4vw,76px);margin:16px 0 16px;max-width:12ch}
+.hero h1 em{font-style:italic;color:#f0c2a3}
+.hero .lead{font-size:clamp(17px,2vw,20px);max-width:540px;color:#efe7df}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .note{margin-top:16px;display:flex;gap:8px;align-items:center;font-size:16px;color:#e2d8ce}
+.hero .note svg{width:18px;height:18px;color:var(--cop);flex:none}
+.hero .cap{position:absolute;right:16px;bottom:14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);display:none}
+@media (min-width:861px){.hero .cap{display:block}}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%;padding:0 12px;white-space:nowrap}}
+
+/* faixa */
+.facts{background:var(--wood-2);color:#fff}
+.facts ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px 14px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,1fr)}}
+.facts b{display:block;font-family:var(--head);font-weight:400;font-size:clamp(21px,4vw,30px);line-height:1.1;color:#fff}
+.facts span{font-size:15px;color:var(--muted-d)}
+
+/* secções */
+section{scroll-margin-top:72px}
+.sec{padding:clamp(68px,10vw,120px) 0}
+.kicker{font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cop-d)}
+.sec h2{font-size:clamp(34px,5.4vw,54px);margin-top:12px;color:var(--wood)}
+.intro{max-width:600px;margin-top:16px;color:var(--muted)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
+.dark{background:var(--wood);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:#e3a27c}
+.dark .intro{color:var(--muted-d)}
+
+/* o que fazemos */
+.svcs{display:grid;gap:16px}
+@media (min-width:640px){.svcs{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.svcs{grid-template-columns:repeat(3,1fr)}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc .tx{padding:20px 22px 24px}
+.svc h3{font-size:25px;color:var(--wood)}
+.svc p{margin-top:6px;color:var(--muted);font-size:16.5px}
+
+/* processo */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.steps{grid-template-columns:repeat(5,1fr)}}
+.steps li{counter-increment:s;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:22px 20px}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--head);font-size:34px;color:#e3a27c;line-height:1}
+.steps b{display:block;margin-top:12px;font-size:18px;font-weight:600}
+.steps span{display:block;margin-top:6px;font-size:15.5px;color:var(--muted-d)}
+
+/* galeria */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);grid-auto-rows:170px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}}
+.g{position:relative;border:0;padding:0;margin:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:var(--wood-2);font:inherit}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.g:hover img{transform:scale(1.05)}
+.g span{position:absolute;left:10px;bottom:10px;width:max-content;max-width:calc(100% - 20px);background:rgba(255,255,255,.94);color:var(--wood);font-weight:600;font-size:12px;padding:5px 10px;border-radius:999px;text-align:left}
+.g.tall{grid-row:span 2}
+.g.wide{grid-column:span 2}
+.g.big{grid-column:span 2;grid-row:span 2}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(20,14,10,.93)}
+dialog.lb img{max-height:84vh;width:auto;margin:auto;border-radius:8px}
+dialog.lb p{color:#fff;text-align:center;font-weight:600;margin-top:10px}
+.lb-x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--wood);font-size:26px;line-height:1;cursor:pointer}
+.more{margin-top:26px;text-align:center}
+
+/* sobre */
+.about{display:grid;gap:44px;align-items:center}
+@media (min-width:900px){.about{grid-template-columns:.95fr 1.05fr;gap:72px}}
+.about-ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.about-ph img{border-radius:var(--r);width:100%;aspect-ratio:3/4;object-fit:cover}
+.about-ph img:last-child{margin-top:40px}
+.about-tx p{margin-top:16px;color:var(--muted)}
+.about-tx strong{color:var(--ink)}
+.idea{margin-top:28px;background:var(--wood-l);border-left:4px solid var(--cop);border-radius:10px;padding:20px 22px}
+.idea b{font-family:var(--head);font-weight:400;font-size:24px;color:var(--wood);display:block}
+.idea span{color:var(--muted);font-size:16.5px}
+
+/* contacto */
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.05fr;gap:60px}}
+.chs{display:grid;gap:10px;margin-top:28px}
+.ch{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--cop);transform:translateX(4px)}
+.ch svg{width:24px;height:24px;color:#e3a27c;flex:none}
+.ch small{display:block;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:500;font-size:17px;overflow-wrap:anywhere}
+@media (max-width:420px){.ch{padding:13px 14px;gap:12px}.ch b{font-size:15.5px}}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,38px);display:grid;gap:15px;border-top:5px solid var(--cop)}
+.qf h3{font-size:30px;color:var(--wood)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:500}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #d9d0c6;border-radius:9px;background:#fcfaf7;color:var(--ink);width:100%}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--cop);outline:none;box-shadow:0 0 0 3px rgba(197,123,82,.2)}
+.qf .row{display:grid;gap:15px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#17110d;color:#cbbfb4;padding:44px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot a{color:#fff}
+.legal{margin-top:16px;font-size:13.5px;color:#a3978c}
+.demo{margin-top:22px;padding-top:18px;border-top:1px solid #2e241d;font-size:13px;color:#9a8e83}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;color:var(--wood);border:1.5px solid #d9d0c6;white-space:nowrap}
+.mbar a.go{background:var(--cop);border-color:var(--cop);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:13px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Móveis Cunhas, início"><img src="img/logo.webp" alt="Móveis Cunhas" width="146" height="42"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#fazemos">O que fazemos</a>
+      <a href="#processo">Processo</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="top-tel" href="tel:+351916238660">916 238 660</a>
+    <a class="btn btn-cop" href="#contacto">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/capa-m.webp">
+    <img src="img/capa.webp" alt="Cozinha por medida da Móveis Cunhas" width="1400" height="1050" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Mobiliário por medida em Lousada</p>
+    <h1>Móveis que transformam o seu <em>espaço</em></h1>
+    <p class="lead">Cozinhas funcionais, estantes e peças feitas à medida do seu estilo e das suas necessidades. Cada peça é feita com atenção aos detalhes, para lhe dar conforto e beleza.</p>
+    <div class="ctas">
+      <a class="btn btn-cop" href="#contacto">Pedir orçamento gratuito</a>
+      <a class="btn btn-line" href="tel:+351916238660"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 916 238 660</a>
+    </div>
+    <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Desenho 3D antes de produzir. Fazemos a entrega e a montagem.</p>
+  </div>
+  <p class="cap">Trabalho real · Cozinha por medida</p>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Desde os anos 50</b><span>um ofício passado entre gerações</span></li>
+    <li><b>Desenho 3D</b><span>veja cada detalhe antes</span></li>
+    <li><b>Fabrico próprio</b><span>madeiras de qualidade</span></li>
+    <li><b>Montagem</b><span>e serviço pós-venda</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="fazemos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">O que fazemos</p>
+        <h2 class="rv">Crie um espaço que espelhe a sua identidade</h2>
+      </div>
+      <p class="intro rv">Criamos ambientes únicos com móveis que expressam a sua personalidade e se adaptam ao seu estilo de vida. Fotografias da nossa galeria.</p>
+    </div>
+    <div class="svcs">
+      <article class="svc rv"><img src="img/cozinha-branca.webp" alt="Cozinha branca em L com bancada em granito" loading="lazy" width="800" height="600"><div class="tx"><h3>Cozinhas</h3><p>Cozinhas funcionais, desenhadas à medida da sua casa e da forma como a usa.</p></div></article>
+      <article class="svc rv"><img src="img/roupeiro.webp" alt="Roupeiro por medida aberto, com prateleiras e gavetas" loading="lazy" width="800" height="800"><div class="tx"><h3>Roupeiros</h3><p>Interiores pensados para arrumar tudo, com gavetas, prateleiras e cabides no sítio certo.</p></div></article>
+      <article class="svc rv"><img src="img/sala-tv.webp" alt="Móvel de televisão branco e madeira numa sala" loading="lazy" width="800" height="600"><div class="tx"><h3>Salas e estantes</h3><p>Móveis de televisão, aparadores e estantes elegantes, feitos para o seu espaço.</p></div></article>
+      <article class="svc rv"><img src="img/quarto.webp" alt="Quarto com cabeceira estofada e mesas de cabeceira" loading="lazy" width="800" height="800"><div class="tx"><h3>Quartos</h3><p>Cabeceiras, mesas de cabeceira e móveis que juntam conforto e durabilidade.</p></div></article>
+      <article class="svc rv"><img src="img/wc.webp" alt="Móvel de casa de banho suspenso com espelho iluminado" loading="lazy" width="600" height="800"><div class="tx"><h3>Casas de banho</h3><p>Móveis suspensos e arrumação à medida, mesmo nos espaços mais pequenos.</p></div></article>
+      <article class="svc rv"><img src="img/consola.webp" alt="Consola em madeira e branco com espelho na entrada" loading="lazy" width="600" height="800"><div class="tx"><h3>Peças sob medida</h3><p>Tem uma ideia, um desenho ou uma foto? Fazemos a peça que imaginou.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="processo">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Processo</p>
+        <h2 class="rv">Acompanhamento total, do desenho à montagem</h2>
+      </div>
+      <p class="intro rv">Acompanhamos todo o processo produtivo, para que cada móvel chegue a sua casa perfeito e pronto a usar.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv"><b>As melhores madeiras</b><span>Madeiras de alta qualidade e origem sustentável, para durabilidade e um acabamento impecável.</span></li>
+      <li class="rv"><b>Desenho 3D</b><span>Vê cada detalhe antes de produzirmos e ajustamos o desenho ao seu gosto.</span></li>
+      <li class="rv"><b>Construção dos móveis</b><span>Precisão artesanal e tecnologia, com um acabamento superior em cada etapa.</span></li>
+      <li class="rv"><b>Entrega e montagem</b><span>Com pontualidade e cuidado, para que cada peça fique perfeita no seu espaço.</span></li>
+      <li class="rv"><b>Pós-venda e garantia</b><span>Assistência rápida e eficiente depois da montagem.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="galeria">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Galeria</p>
+        <h2 class="rv">Móveis feitos à medida</h2>
+      </div>
+      <p class="intro rv">Móveis exclusivos, desenhados e executados por nós. Toque numa imagem para a ver em grande.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g big rv" data-full="img/g2.webp" data-cap="Cozinha branca com bancada em granito"><img src="img/g2.webp" alt="Cozinha branca com bancada em granito e mesa de refeições" loading="lazy"><span>Cozinha</span></button>
+      <button class="g tall rv" data-full="img/g1.webp" data-cap="Cozinha em madeira com iluminação"><img src="img/g1.webp" alt="Cozinha em madeira com iluminação nos armários" loading="lazy"><span>Cozinha</span></button>
+      <button class="g tall rv" data-full="img/g4.webp" data-cap="Cozinha em madeira com ilha"><img src="img/g4.webp" alt="Cozinha em madeira com ilha e candeeiros suspensos" loading="lazy"><span>Cozinha</span></button>
+      <button class="g rv" data-full="img/sala-movel.webp" data-cap="Móvel de televisão por medida"><img src="img/sala-movel.webp" alt="Móvel de televisão em madeira e branco" loading="lazy"><span>Sala</span></button>
+      <button class="g rv" data-full="img/roupeiro-2.webp" data-cap="Roupeiro por medida"><img src="img/roupeiro-2.webp" alt="Roupeiro por medida aberto, com gavetas" loading="lazy"><span>Roupeiro</span></button>
+      <button class="g wide rv" data-full="img/g7.webp" data-cap="Cozinha branca com ilha"><img src="img/g7.webp" alt="Cozinha branca com ilha e mesa de madeira" loading="lazy"><span>Cozinha com ilha</span></button>
+      <button class="g rv" data-full="img/g5.webp" data-cap="Ilha de cozinha com placa"><img src="img/g5.webp" alt="Ilha de cozinha com placa e exaustor de teto" loading="lazy"><span>Ilha</span></button>
+      <button class="g rv" data-full="img/wc-2.webp" data-cap="Móvel de casa de banho"><img src="img/wc-2.webp" alt="Móvel de casa de banho branco com espelho" loading="lazy"><span>Casa de banho</span></button>
+    </div>
+    <p class="more rv"><a class="btn btn-cop" href="#contacto">Quero um orçamento</a></p>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Imagem ampliada">
+  <button class="lb-x" id="lbX" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/logo.webp" alt="">
+  <p id="lbCap"></p>
+</dialog>
+
+<section class="sec" id="sobre" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about-ph rv">
+      <img src="img/cozinha-preta.webp" alt="Cozinha em branco e preto com armários até ao teto" loading="lazy" width="800" height="800">
+      <img src="img/g6.webp" alt="Cozinha com ilha e arrumação aberta" loading="lazy" width="1116" height="1395">
+    </div>
+    <div class="about-tx">
+      <p class="kicker rv">Sobre nós</p>
+      <h2 class="rv">Tradição e inovação em cada peça</h2>
+      <p class="rv">A marca <strong>Móveis Cunhas</strong> tem as suas raízes no legado de José Moreira da Silva, conhecido como “Cunhas” <strong>desde os anos 50</strong>, um artesão apaixonado pelo ofício que transmitiu a sua dedicação ao longo de gerações.</p>
+      <p class="rv">Hoje, Móveis Cunhas é uma marca registada. Especializamo-nos no <strong>fabrico de mobiliário por medida</strong>, de cozinhas funcionais e estantes elegantes a peças que se ajustam ao estilo e às necessidades de cada cliente.</p>
+      <div class="idea rv"><b>Tem uma ideia, um desenho ou uma foto?</b><span>Trabalhamos com decoradores para o ajudar a encontrar a melhor solução para a sua casa.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker rv">Contactos</p>
+      <h2 class="rv">Vamos criar juntos o mobiliário dos seus sonhos</h2>
+      <p class="intro rv">Solicite um orçamento gratuito. Conte com uma resposta rápida e uma equipa dedicada a transformar o seu espaço.</p>
+      <div class="chs">
+        <a class="ch rv" href="tel:+351916238660"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel · rede móvel</small><b>+351 916 238 660</b></span></a>
+        <a class="ch rv" href="tel:+351912581996"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel · rede móvel</small><b>+351 912 581 996</b></span></a>
+        <a class="ch rv" href="tel:+351255913724"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span><small>Telefone · rede fixa</small><b>+351 255 913 724</b></span></a>
+        <a class="ch rv" href="mailto:comercial@moveiscunhas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail comercial</small><b>comercial@moveiscunhas.pt</b></span></a>
+        <a class="ch rv" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20da%20Padaria%20243%2C%204620-927%20Nevogilde%20Lousada" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Morada</small><b>Rua da Padaria, 243, Nevogilde, 4620-927 Lousada</b></span></a>
+      </div>
+    </div>
+    <form class="qf rv" id="form" action="mailto:comercial@moveiscunhas.pt" method="post" enctype="text/plain">
+      <h3>Pedido de orçamento</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <label>O que procura
+        <select name="movel">
+          <option>Cozinha</option>
+          <option>Roupeiro</option>
+          <option>Sala ou estante</option>
+          <option>Quarto</option>
+          <option>Casa de banho</option>
+          <option>Outra peça por medida</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="4" placeholder="Conte-nos a sua ideia e as medidas do espaço, se as tiver."></textarea></label>
+      <button class="btn btn-cop" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.webp" alt="Móveis Cunhas" width="146" height="42" loading="lazy">
+      <p><a href="tel:+351916238660">916 238 660</a> · <a href="mailto:geral@moveiscunhas.pt">geral@moveiscunhas.pt</a></p>
+      <p>© 2026 Móveis Cunhas</p>
+    </div>
+    <p class="legal">José Carlos Moreira da Silva – Unipessoal, Lda. · NIPC 510343945 · Rua da Padaria, n.º 243, Nevogilde, 4620-927 Lousada</p>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da Móveis Cunhas. Fotos e textos do site moveiscunhas.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351916238660"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:comercial@moveiscunhas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Orçamento</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'),li=d.getElementById('lbImg'),lc=d.getElementById('lbCap');
+  d.getElementById('gal').addEventListener('click',function(ev){
+    var b=ev.target.closest('.g');if(!b||!lb.showModal)return;
+    li.src=b.getAttribute('data-full');li.alt=b.querySelector('img').alt;lc.textContent=b.getAttribute('data-cap');lb.showModal();
+  });
+  d.getElementById('lbX').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(ev){if(ev.target===lb)lb.close();});
+  d.getElementById('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nE-mail: '+v('email')+'\nO que procura: '+v('movel')+'\n\n'+v('mensagem');
+    location.href='mailto:comercial@moveiscunhas.pt?subject='+encodeURIComponent('Pedido de orçamento — '+v('movel'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

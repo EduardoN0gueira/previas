@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Land Tours · Tours em São Jorge, Pico e Faial, Açores</title>
+<meta name="description" content="Land Tours: tours em São Jorge, subida ao Pico, trilhos, passeios de barco, snorkel e pesca nas ilhas do triângulo, com guias certificados pelo Parque Natural dos Açores.">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/piscina-m.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="img/piscina.webp" media="(min-width:761px)">
+<style>
+:root{
+  --sea:#0f3d5c; --sea-d:#0a2a40; --sea-l:#e6f0f5;
+  --sky:#2a9fd6; --sun:#f5b82e; --sun-d:#dc9c10;
+  --ink:#14212b; --muted:#566673; --muted-d:#b9cad6;
+  --paper:#f6f8f7; --line:#dfe6ea;
+  --r:16px;
+  --head:"Archivo",system-ui,sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font-family:var(--head);font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-sun{background:var(--sun);color:var(--sea-d)}
+.btn-sun:hover{background:var(--sun-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--sea)}
+.btn-sea{background:var(--sea);color:#fff}
+.btn-sea:hover{background:var(--sea-d)}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--sea)}
+.brand img{width:44px;height:auto}
+.brand b{font-family:var(--head);font-weight:800;font-size:21px;line-height:1;display:block}
+.brand small{display:block;font-size:12.5px;color:var(--muted)}
+.nav{display:none;gap:24px;font-family:var(--head);font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink)}
+.nav a:hover{color:var(--sky)}
+.top .btn{min-height:44px;padding:0 18px;font-size:14px}
+@media (min-width:1000px){.nav{display:flex}}
+@media (max-width:520px){.top .btn{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--sea-d);isolation:isolate;overflow:hidden;min-height:min(90svh,780px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,28,44,.1) 0%,rgba(6,28,44,.45) 42%,rgba(6,28,44,.93) 100%)}
+@media (min-width:861px){.hero{align-items:center}.hero::after{background:linear-gradient(90deg,rgba(6,28,44,.88) 0%,rgba(6,28,44,.6) 45%,rgba(6,28,44,.05) 80%)}}
+.hero .wrap{padding:150px 0 calc(96px + env(safe-area-inset-bottom))}
+@media (min-width:861px){.hero .wrap{padding:96px 0}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--sun)}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--sun)}
+.hero h1{font-size:clamp(38px,7vw,74px);margin:16px 0;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .lead{font-size:clamp(17px,2vw,20px);max-width:540px;color:#e2edf3}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.hero .cap{position:absolute;right:16px;bottom:14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8);display:none}
+@media (min-width:861px){.hero .cap{display:block}}
+
+/* faixa */
+.facts{background:var(--sea);color:#fff}
+.facts ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px 14px}
+@media (min-width:860px){.facts ul{grid-template-columns:repeat(4,1fr)}}
+.facts b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(18px,3.4vw,25px);line-height:1.15;color:#fff}
+.facts span{font-size:15px;color:var(--muted-d)}
+
+/* secções */
+section{scroll-margin-top:76px}
+.sec{padding:clamp(68px,10vw,116px) 0}
+.kicker{font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--sky)}
+.sec h2{font-size:clamp(32px,5.2vw,54px);margin-top:10px;color:var(--sea)}
+.intro{max-width:600px;margin-top:14px;color:var(--muted)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
+.dark{background:var(--sea-d);color:#fff}
+.dark h2{color:#fff}
+.dark .kicker{color:var(--sun)}
+.dark .intro{color:var(--muted-d)}
+
+/* tours */
+.tours{display:grid;gap:16px}
+@media (min-width:680px){.tours{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1040px){.tours{grid-template-columns:repeat(3,1fr)}}
+.tour{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.tour img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.tour .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tour h3{font-size:22px;color:var(--sea)}
+.tour ul{margin:0;padding:0;list-style:none;display:grid;gap:4px;color:var(--muted);font-size:16px}
+.tour li{padding-left:18px;position:relative}
+.tour li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sky)}
+.tour a.more{margin-top:auto;padding-top:8px;font-family:var(--head);font-weight:700;font-size:15px;color:var(--sky);text-decoration:none}
+
+/* destaque */
+.feature{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.feature{grid-template-columns:1.1fr .9fr;gap:60px}}
+.feature img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}
+.feature p{margin-top:16px;color:var(--muted-d)}
+.feature strong{color:#fff}
+.tip{margin-top:24px;display:inline-flex;gap:10px;align-items:center;background:rgba(245,184,46,.14);border:1px solid rgba(245,184,46,.5);color:#fff;border-radius:12px;padding:12px 16px;font-size:16px}
+
+/* pacotes */
+.packs{display:grid;gap:16px}
+@media (min-width:860px){.packs{grid-template-columns:1fr 1fr}}
+.pack{position:relative;border-radius:var(--r);overflow:hidden;min-height:360px;display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+.pack img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pack::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,28,44,0) 30%,rgba(6,28,44,.9) 100%)}
+.pack .tx{padding:26px}
+.pack .days{display:inline-block;background:var(--sun);color:var(--sea-d);font-family:var(--head);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px}
+.pack h3{font-size:clamp(24px,3.6vw,32px);margin-top:12px}
+.pack p{margin-top:6px;color:#dde9f0}
+
+/* galeria */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}}
+.g{position:relative;border:0;padding:0;margin:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--sea);font:inherit}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.g:hover img{transform:scale(1.05)}
+.g span{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:rgba(255,255,255,.94);color:var(--sea);font-family:var(--head);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
+.g.tall{grid-row:span 2}
+.g.wide{grid-column:span 2}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(5,20,32,.93)}
+dialog.lb img{max-height:84vh;width:auto;margin:auto;border-radius:8px}
+dialog.lb p{color:#fff;text-align:center;font-family:var(--head);font-weight:700;margin-top:10px}
+.lb-x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--sea);font-size:26px;line-height:1;cursor:pointer}
+
+/* testemunhos */
+.quotes{display:grid;gap:14px}
+@media (min-width:900px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.quotes blockquote{margin:0;background:#fff;border:1px solid var(--line);border-top:5px solid var(--sun);border-radius:14px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.quotes h3{font-size:19px;color:var(--sea)}
+.quotes p{font-size:17px;color:var(--ink)}
+.quotes cite{margin-top:auto;font-style:normal;font-family:var(--head);font-weight:700;font-size:14px;color:var(--muted)}
+
+/* contacto */
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.05fr;gap:60px}}
+.chs{display:grid;gap:10px;margin-top:28px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--sun);transform:translateX(4px)}
+.ch svg{width:26px;height:26px;color:var(--sun);flex:none}
+.ch small{display:block;font-family:var(--head);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+@media (max-width:420px){.ch{padding:14px;gap:12px}.ch b{font-size:15px}}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,38px);display:grid;gap:15px;border-top:6px solid var(--sun)}
+.qf h3{font-size:26px;color:var(--sea)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;font-weight:400;padding:13px 14px;border:1.5px solid #cfd9df;border-radius:10px;background:#f9fbfc;color:var(--ink);width:100%}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--sea);outline:none;box-shadow:0 0 0 3px rgba(15,61,92,.16)}
+.qf .row{display:grid;gap:15px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:#071d2d;color:#b3c3ce;padding:44px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot a{color:#fff}
+.demo{margin-top:28px;padding-top:18px;border-top:1px solid #1a3445;font-size:13px;color:#8aa0ae}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:14px;color:var(--sea);border:1.5px solid #cbd7de;white-space:nowrap}
+.mbar a.go{background:var(--sun);border-color:var(--sun);color:var(--sea-d)}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:13px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Land Tours, início"><img src="img/logo.webp" alt="" width="44" height="48"><span><b>Land Tours</b><small>São Jorge · Açores</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#tours">Tours</a>
+      <a href="#simao-dias">Snorkel</a>
+      <a href="#pacotes">Pacotes</a>
+      <a href="#testemunhos">Testemunhos</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="btn btn-sun" href="#contacto">Reservar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/piscina-m.webp">
+    <img src="img/piscina.webp" alt="Piscina natural entre rochas basálticas, na ilha de São Jorge" width="1400" height="1050" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">São Jorge · Pico · Faial</p>
+    <h1>Muito mais do que uma <em>«volta à ilha»</em></h1>
+    <p class="lead">Tours com guias certificados pelo Parque Natural dos Açores. Experiências e alguns segredos escondidos, apenas conhecidos dos habitantes locais.</p>
+    <div class="ctas">
+      <a class="btn btn-sun" href="#contacto">Reservar um tour</a>
+      <a class="btn btn-line" href="#tours">Ver tours</a>
+    </div>
+  </div>
+  <p class="cap">Piscinas naturais · São Jorge</p>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b>Guias certificados</b><span>pelo Parque Natural dos Açores</span></li>
+    <li><b>Terra e mar</b><span>viatura, trilhos, barco, snorkel e pesca</span></li>
+    <li><b>Ilhas do triângulo</b><span>São Jorge, Pico e Faial</span></li>
+    <li><b>Suporte dedicado</b><span>100% satisfeito ou garantido</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="tours">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Atividades</p>
+        <h2 class="rv">Atividades de terra e de mar</h2>
+      </div>
+      <p class="intro rv">Quer conhecer os principais locais e os mistérios de São Jorge, Pico e Faial? Explore as ilhas com conforto, com um guia especializado!</p>
+    </div>
+    <div class="tours">
+      <article class="tour rv"><img src="img/miradouro.webp" alt="Grupo num miradouro de São Jorge, junto às carrinhas do passeio" loading="lazy" width="1400" height="1050"><div class="tx"><h3>Passeio em viatura</h3><ul><li>Tour full-day São Jorge com atividades</li><li>«Volta à Ilha», dia inteiro ou meio dia</li><li>City tour, Velas</li></ul><a class="more" href="#contacto">Pedir reserva →</a></div></article>
+      <article class="tour rv"><img src="img/pico-grupo.webp" alt="Grupo a caminhar na Montanha do Pico" loading="lazy" width="1400" height="1050"><div class="tx"><h3>Montanha do Pico</h3><ul><li>Subida diurna ou noturna</li><li>Subida ao Pico com partida de São Jorge</li><li>Acampar na cratera</li></ul><a class="more" href="#contacto">Pedir reserva →</a></div></article>
+      <article class="tour rv"><img src="img/trilho.webp" alt="Caminhantes num trilho verde com vista para o mar" loading="lazy" width="1400" height="1050"><div class="tx"><h3>Walking Trails</h3><ul><li>Dia todo, Fajã da Caldeira de Santo Cristo</li><li>Serra do Topo, Fajã dos Vimes</li><li>Fajã d'Além, Fajãs do Toledo, Fajã do Sanguinhal</li></ul><a class="more" href="#contacto">Pedir reserva →</a></div></article>
+      <article class="tour rv"><img src="img/gruta.webp" alt="Gruta à beira-mar com água transparente" loading="lazy" width="1400" height="1050"><div class="tx"><h3>Passeios de barco</h3><ul><li>Velas, Urzelina, Manadas, Fajã das Almas</li><li>Velas, Ponta dos Rosais</li><li>Fajã do Ouvidor · Velas–Pico–Velas</li></ul><a class="more" href="#contacto">Pedir reserva →</a></div></article>
+      <article class="tour rv"><img src="img/poca.webp" alt="Poça Simão Dias, piscina natural entre falésias" loading="lazy" width="1400" height="1050"><div class="tx"><h3>Snorkel</h3><ul><li>Grutas da Urzelina e Poça Simão Dias</li><li>Fajã do Ouvidor e Ponta dos Rosais</li><li>Manadas, barco afundado Irisky</li></ul><a class="more" href="#contacto">Pedir reserva →</a></div></article>
+      <article class="tour rv"><img src="img/caldeira.webp" alt="Paisagem vulcânica com uma caldeira ao fundo" loading="lazy" width="1400" height="1050"><div class="tx"><h3>Tours temáticas</h3><ul><li>Rota dos vulcões, meio dia ou full-day</li><li>Tour do Queijo de São Jorge</li><li>e-bike tour · Acampar na fajã · Pesca turística</li></ul><a class="more" href="#contacto">Pedir reserva →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="simao-dias">
+  <div class="wrap feature">
+    <img class="rv" src="img/poca.webp" alt="Poça Simão Dias vista de cima" loading="lazy" width="1400" height="1050">
+    <div>
+      <p class="kicker rv">Tours em São Jorge · Full day</p>
+      <h2 class="rv">Um mergulho numa piscina natural</h2>
+      <p class="rv">Um mergulho numa piscina natural, no meio das rochas basálticas, é uma opção a não perder que pode incluir no passeio de viatura pela ilha. A <strong>Poça Simão Dias</strong> foi classificada como a mais bela piscina natural de Portugal.</p>
+      <p class="rv">Barbatanas e máscara são fornecidas por nós, para que possa ver a diversidade de peixes coloridos que habitam os mares dos Açores.</p>
+      <p class="tip rv"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/></svg>A nossa sugestão: 1 dia de tour + 1 dia de trilho</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pacotes">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Pacotes Tours</p>
+        <h2 class="rv">Uma semana pelos Açores</h2>
+      </div>
+      <p class="intro rv">Experiências únicas, de sabores e aventuras, onde a natureza, ainda intacta, faz o tempo parar.</p>
+    </div>
+    <div class="packs">
+      <article class="pack rv"><img src="img/horta.webp" alt="Baía com uma cidade ao fundo, nas ilhas do triângulo" loading="lazy" width="1400" height="1050"><div class="tx"><span class="days">8 dias · 7 noites</span><h3>Pacote Tour pelo Triângulo</h3><p>Faial, Pico e São Jorge. Venha descobrir as ilhas mais procuradas dos Açores.</p></div></article>
+      <article class="pack rv"><img src="img/pico.webp" alt="A Montanha do Pico sob céu azul" loading="lazy" width="1400" height="1015"><div class="tx"><span class="days">8 dias · 7 noites</span><h3>Pacote Tour Wild Azores</h3><p>Faial, Flores e Corvo. Descubra as ilhas mais selvagens dos Açores numa viagem.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="galeria" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Galeria</p>
+        <h2 class="rv">Paisagens de belezas únicas</h2>
+      </div>
+      <p class="intro rv">Fotografias dos nossos passeios. Toque numa imagem para a ver em grande.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g wide rv" data-full="img/arco-iris.webp" data-cap="Arco-íris sobre a costa"><img src="img/arco-iris.webp" alt="Arco-íris sobre a costa, com dois visitantes num miradouro" loading="lazy"><span>Miradouros</span></button>
+      <button class="g tall rv" data-full="img/pico-cume.webp" data-cap="Cume do Pico"><img src="img/pico-cume.webp" alt="Grupo no cume da Montanha do Pico" loading="lazy"><span>Cume do Pico</span></button>
+      <button class="g wide rv" data-full="img/velas.webp" data-cap="Ilha de São Jorge"><img src="img/velas.webp" alt="Vista sobre uma vila de São Jorge" loading="lazy"><span>São Jorge</span></button>
+      <button class="g rv" data-full="img/barco.webp" data-cap="Passeio de barco"><img src="img/barco.webp" alt="Passeio de barco semirrígido" loading="lazy"><span>Barco</span></button>
+      <button class="g rv" data-full="img/queijo.webp" data-cap="Tour do Queijo de São Jorge"><img src="img/queijo.webp" alt="Visitantes com um queijo de São Jorge na fábrica" loading="lazy"><span>Queijo</span></button>
+      <button class="g rv" data-full="img/snorkel.webp" data-cap="Snorkel"><img src="img/snorkel.webp" alt="Costa rochosa com água transparente" loading="lazy"><span>Snorkel</span></button>
+      <button class="g rv" data-full="img/pesca.webp" data-cap="Pesca turística"><img src="img/pesca.webp" alt="Pesca a partir de um barco" loading="lazy"><span>Pesca</span></button>
+      <button class="g rv" data-full="img/walk.webp" data-cap="Walking Trails"><img src="img/walk.webp" alt="Trilho entre vegetação" loading="lazy"><span>Trilhos</span></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Imagem ampliada">
+  <button class="lb-x" id="lbX" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/logo.webp" alt="">
+  <p id="lbCap"></p>
+</dialog>
+
+<section class="sec" id="testemunhos" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">O que dizem sobre nós</p>
+        <h2 class="rv">Testemunhos</h2>
+      </div>
+    </div>
+    <div class="quotes">
+      <blockquote class="rv"><h3>10/10 – São Jorge imperdível!</h3><p>«Este passeio de dia inteiro foi o melhor para ver e celebrar tudo o que há na ilha de São Jorge! […] 10/10 recomendaria e faria tudo de novo.»</p><cite>Zoe F · 08/2023</cite></blockquote>
+      <blockquote class="rv"><h3>Pico Top</h3><p>«Experiência muito bem organizada, boa disposição, simpatia do Sr. Jaime que está disponível desde o início até ao fim. Adorámos tudo. A melhor experiência dos Açores.»</p><cite>Diana · 12/2020</cite></blockquote>
+      <blockquote class="rv"><h3>Ótima experiência</h3><p>«Experiência muito completa. O Sr. Jaime (guia) demonstrou ter grande conhecimento da sua ilha e dos seus lugares. Tivemos a possibilidade de escolher entre várias atividades consoante aquilo que mais nos agradava.»</p><cite>Teresa · 09/2020</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker rv">Reservas</p>
+      <h2 class="rv">Reserve o seu tour</h2>
+      <p class="intro rv">Para algumas atividades é necessária confirmação: finalize o pedido e recebe um e-mail a confirmar, com os dados para pagamento.</p>
+      <div class="chs">
+        <a class="ch rv" href="tel:+351919821513"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel (rede móvel nacional)</small><b>+351 919 821 513</b></span></a>
+        <a class="ch rv" href="mailto:jaimefbpereira@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>jaimefbpereira@hotmail.com</b></span></a>
+        <a class="ch rv" href="https://www.google.com/maps/search/?api=1&amp;query=Velas%2C%20S%C3%A3o%20Jorge%2C%20A%C3%A7ores" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Ilha</small><b>São Jorge, Açores</b></span></a>
+      </div>
+    </div>
+    <form class="qf rv" id="form" action="mailto:jaimefbpereira@hotmail.com" method="post" enctype="text/plain">
+      <h3>Pedido de reserva</h3>
+      <div class="row">
+        <label>Nome<input name="nome" required autocomplete="name"></label>
+        <label>Telemóvel<input name="telemovel" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Atividade
+          <select name="atividade">
+            <option>Passeio em viatura</option>
+            <option>Montanha do Pico</option>
+            <option>Walking Trails</option>
+            <option>Passeio de barco</option>
+            <option>Snorkel</option>
+            <option>Tour temática</option>
+            <option>Pesca turística</option>
+            <option>Pacote de 8 dias</option>
+          </select>
+        </label>
+        <label>Data<input name="data" type="date"></label>
+      </div>
+      <label>N.º de participantes<input name="pessoas" type="number" min="1" value="2"></label>
+      <label>Mensagem<textarea name="mensagem" rows="3" placeholder="Onde fica alojado e o que gostaria de fazer."></textarea></label>
+      <button class="btn btn-sea" type="submit">Enviar pedido</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <p><strong style="color:#fff">Land Tours</strong> · Tours with adventure · São Jorge, Açores</p>
+      <p><a href="tel:+351919821513">+351 919 821 513</a> · <a href="mailto:jaimefbpereira@hotmail.com">jaimefbpereira@hotmail.com</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da Land Tours. Fotos e textos do site landtours.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351919821513"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:jaimefbpereira@hotmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#contacto">Reservar</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'),li=d.getElementById('lbImg'),lc=d.getElementById('lbCap');
+  d.getElementById('gal').addEventListener('click',function(ev){
+    var b=ev.target.closest('.g');if(!b||!lb.showModal)return;
+    li.src=b.getAttribute('data-full');li.alt=b.querySelector('img').alt;lc.textContent=b.getAttribute('data-cap');lb.showModal();
+  });
+  d.getElementById('lbX').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(ev){if(ev.target===lb)lb.close();});
+  d.getElementById('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telemovel')+'\nAtividade: '+v('atividade')+'\nData: '+v('data')+'\nParticipantes: '+v('pessoas')+'\n\n'+v('mensagem');
+    location.href='mailto:jaimefbpereira@hotmail.com?subject='+encodeURIComponent('Pedido de reserva — '+v('atividade'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
