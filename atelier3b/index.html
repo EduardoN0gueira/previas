@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Atelier 3B · Atelier de Artes e Ofícios em Leiria</title>
+<meta name="description" content="Atelier 3B, em Leiria: aulas e workshops de Belas Artes, Artes Decorativas, Cerâmica, Carpintaria, Costura e Renovação de Mobiliário, para adultos e crianças. Workshops de Natal Kids a 21, 22 e 23 de dezembro.">
+<meta name="theme-color" content="#151313">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --ink:#151313; --ink-2:#2a2626; --muted:#625b58; --muted-l:#b9b0ab;
+  --rose:#ec4f6b; --rose-d:#d13a57; --rose-l:#fdeef1;
+  --paper:#faf7f3; --card:#fff; --line:#e9e1da; --xmas:#1f5c45;
+  --r:18px;
+  --head:"Playfair Display",Georgia,serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-d)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s,color .2s;cursor:pointer;font-family:var(--body);max-width:100%}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--rose-d)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink-2)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+/* topo */
+.top{position:sticky;top:0;z-index:40;background:rgba(250,247,243,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:block;text-decoration:none}
+.brand img{width:150px;height:auto}
+.nav{display:none;gap:24px;font-weight:600;font-size:16px}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--rose-d)}
+.top .btn{min-height:44px;padding:0 18px;font-size:16px}
+@media (min-width:1020px){.nav{display:flex}}
+@media (max-width:520px){.top .btn{display:none}.brand img{width:132px}}
+
+/* hero */
+.hero{padding:40px 0 56px}
+.hero .wrap{display:grid;gap:34px;align-items:center}
+.hero h1{font-size:clamp(36px,6.4vw,64px);margin:14px 0 18px}
+.hero h1 em{font-style:italic;color:var(--rose-d)}
+.hero .lead{font-size:19px;color:var(--muted);max-width:560px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero figure{margin:0;position:relative}
+.hero figure img{border-radius:28px;aspect-ratio:1/1;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(21,19,19,.45)}
+.hero .tag{position:absolute;left:16px;bottom:16px;right:16px;max-width:330px;background:#fff;border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.4;box-shadow:0 12px 30px -12px rgba(0,0,0,.35)}
+.hero .tag b{display:block;font-family:var(--head);font-size:19px;color:var(--xmas)}
+@media (min-width:900px){.hero{padding:64px 0 80px}.hero .wrap{grid-template-columns:1.05fr .95fr;gap:56px}}
+
+.facts{background:var(--ink);color:#f1ece8}
+.facts .wrap{display:grid;grid-template-columns:1fr;gap:0}
+.facts div{padding:18px 0;border-bottom:1px solid #2e2a29;font-size:16px}
+.facts div:last-child{border-bottom:0}
+.facts b{display:block;font-family:var(--head);font-size:20px;color:#fff}
+@media (min-width:760px){.facts .wrap{grid-template-columns:repeat(3,1fr);gap:28px}.facts div{border-bottom:0;padding:24px 0}}
+
+section{padding:64px 0}
+@media (min-width:900px){section{padding:92px 0}}
+.head{max-width:720px;margin-bottom:34px}
+.head h2{font-size:clamp(30px,4.6vw,46px);margin:10px 0 14px}
+.head p{color:var(--muted)}
+
+/* natal */
+.natal{background:linear-gradient(180deg,#eaf2ee 0,#f4f8f5 100%)}
+.natal .eyebrow{color:var(--xmas)}
+.ws{display:grid;gap:18px}
+@media (min-width:760px){.ws{grid-template-columns:repeat(3,1fr)}}
+.w{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid #d7e5dd;display:flex;flex-direction:column}
+.w img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.w .in{padding:16px 18px 20px}
+.w .d{font-weight:700;color:var(--xmas);font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.w h3{font-size:24px;margin:4px 0 6px}
+.w p{font-size:16px;color:var(--muted)}
+.info{display:grid;gap:22px;margin-top:30px;background:#fff;border-radius:var(--r);padding:24px;border:1px solid #d7e5dd}
+.info ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.info li{display:flex;gap:10px;font-size:17px}
+.info li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;border-radius:50%;background:var(--rose)}
+.info .act{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.info .act strong{font-family:var(--head);font-size:22px}
+@media (min-width:900px){.info{grid-template-columns:1.3fr 1fr;padding:32px;align-items:center}}
+
+/* aulas */
+.cards{display:grid;gap:18px}
+@media (min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media (min-width:1020px){.cards{grid-template-columns:repeat(4,1fr)}}
+.c{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.c img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.c .in{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.c h3{font-size:21px}
+.c p{font-size:16px;color:var(--muted)}
+.c .pr{margin-top:auto;padding-top:8px;font-weight:700;color:var(--rose-d);font-size:16px}
+.note{margin-top:26px;color:var(--muted);font-size:16px}
+
+/* serviços */
+.serv{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sv{display:grid;gap:28px}
+@media (min-width:900px){.sv{grid-template-columns:1fr 1fr;gap:48px;align-items:start}}
+.sv-list{display:grid;gap:22px}
+.sv-list h3{font-size:24px;margin-bottom:6px}
+.sv-list p{color:var(--muted);font-size:17px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba figure{margin:0;position:relative}
+.ba img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.ba figcaption{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.ba figure:last-child figcaption{background:var(--rose)}
+.tb{margin-top:12px;grid-column:1/-1}
+.tb img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%}
+
+/* cartão presente */
+.gift{background:var(--ink);color:#efe9e5}
+.gift .wrap{display:grid;gap:30px}
+.gift h2{color:#fff}
+.gift .head p{color:#c9c0bb}
+.gift .eyebrow{color:#ff8aa0}
+.prices{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.prices li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #332e2d;font-size:17px}
+.prices li span:last-child{font-weight:700;color:#fff;white-space:nowrap}
+@media (min-width:900px){.gift .wrap{grid-template-columns:1fr 1fr;gap:56px;align-items:center}}
+
+/* visite */
+.visit .grid{display:grid;gap:28px}
+@media (min-width:900px){.visit .grid{grid-template-columns:1.1fr .9fr;gap:48px}}
+.visit figure{margin:0}
+.visit figure img{border-radius:var(--r);width:100%;aspect-ratio:3/2;object-fit:cover}
+.visit .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.visit .two img{aspect-ratio:1/1}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.box h3{font-size:24px;margin-bottom:12px}
+.box dl{margin:0;display:grid;gap:14px}
+.box dt{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.box dd{margin:2px 0 0;font-size:17px}
+.box dd a{font-weight:700;text-decoration:none;color:var(--rose-d)}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:16px}
+
+/* formulário */
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;margin-top:22px}
+.form h3{font-size:24px;margin-bottom:6px}
+.form label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid #d9d0c8;border-radius:12px;background:#fff;color:var(--ink)}
+.form textarea{min-height:96px;resize:vertical}
+.form .row{display:grid;gap:14px;margin-top:14px}
+@media (min-width:560px){.form .row.two{grid-template-columns:1fr 1fr}}
+.form .btn{margin-top:18px;width:100%}
+.form .small{font-size:14px;color:var(--muted);margin-top:10px}
+
+footer{background:#0d0c0c;color:#a49b96;padding:44px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot a{color:#fff}
+.foot .logo{background:#fff;border-radius:12px;padding:10px 14px}
+.foot .logo img{width:130px}
+.demo{margin-top:28px;padding-top:18px;border-top:1px solid #2a2626;font-size:13px;color:#857c77}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;color:var(--ink);border:1.5px solid #d6ccc4}
+.mbar a.go{background:var(--rose);border-color:var(--rose);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:15px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Atelier 3B, início"><img src="img/logo.webp" alt="Atelier 3B · artes e ofícios" width="150" height="41"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#natal">Workshops de Natal</a>
+      <a href="#aulas">Aulas</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#cartao">Cartão Presente</a>
+      <a href="#visite">Contactos</a>
+    </nav>
+    <a class="btn btn-rose" href="#natal">Inscrições abertas</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Atelier de Artes e Ofícios · Leiria</p>
+      <h1>Um espaço para aprender, criar e dar <em>uma nova vida</em> às ideias.</h1>
+      <p class="lead">Situado em Leiria, o Atelier 3B é um espaço dedicado à criatividade e à aprendizagem, onde pode explorar, aprender e dar vida às suas ideias. Oferecemos aulas e serviços criativos para quem gosta de criar e experimentar.</p>
+      <div class="ctas">
+        <a class="btn btn-rose" href="#natal">Workshops de Natal Kids</a>
+        <a class="btn btn-line" href="tel:+351966627929"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>966 627 929</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/hero.webp" alt="Alunos a trabalhar nas mesas do Atelier 3B" width="1000" height="1000">
+      <figcaption class="tag"><b>21, 22 e 23 de dezembro</b>Workshops de Natal para crianças dos 6 aos 13 anos. Inscrições limitadas!</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div><b>Adultos e crianças</b>Belas Artes, Artes Decorativas, Cerâmica, Carpintaria, Costura e Renovação de Mobiliário</div>
+    <div><b>Loja física</b>Materiais e ferramentas para acompanhar as aulas ou continuar os projetos em casa</div>
+    <div><b>Rua da Carreira de Tiro, 260</b>2415-592 Leiria · <a href="tel:+351966627929" style="color:#fff">966 627 929</a></div>
+  </div>
+</div>
+
+<section class="natal" id="natal">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Workshops de Natal Kids · inscrições abertas</p>
+      <h2>Três workshops distintos para as férias de Natal</h2>
+      <p>Os workshops de natal kids serão dinamizados no Atelier 3B, para crianças entre os 6 e os 13 anos (preferencialmente). Nos dias 21, 22 e 23 de dezembro, teremos três workshops distintos.</p>
+    </div>
+    <div class="ws">
+      <article class="w rv"><img src="img/natal-ceramica.webp" alt="Cartaz do workshop Pintura em Cerâmica, 21 de dezembro" width="1000" height="993" loading="lazy"><div class="in"><p class="d">21 de dezembro · 10h–17h</p><h3>Pintura em Cerâmica</h3><p>35 € · material incluído</p></div></article>
+      <article class="w rv"><img src="img/natal-tela.webp" alt="Cartaz do workshop Pintura em Tela, 22 de dezembro" width="1000" height="991" loading="lazy"><div class="in"><p class="d">22 de dezembro · 10h–17h</p><h3>Pintura em Tela</h3><p>35 € · material incluído</p></div></article>
+      <article class="w rv"><img src="img/natal-totebag.webp" alt="Cartaz do workshop Pintura de Totebag, 23 de dezembro" width="1000" height="998" loading="lazy"><div class="in"><p class="d">23 de dezembro · 10h–17h</p><h3>Pintura de Totebag</h3><p>35 € · material incluído</p></div></article>
+    </div>
+    <div class="info rv">
+      <ul>
+        <li>Horário das 10h às 17h, com uma pausa para almoço das 13h às 14h.</li>
+        <li>Cada criança deverá trazer um lanche da manhã e um da tarde e, se quiser almoçar connosco, poderá ainda trazer o seu almoço.</li>
+        <li>Todas as atividades têm o material incluído.</li>
+        <li>Inscrições limitadas!</li>
+      </ul>
+      <div class="act">
+        <strong>Inscreva-se já</strong>
+        <a class="btn btn-rose" href="tel:+351966627929"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar 966 627 929</a>
+        <a class="btn btn-line" href="#inscricao">Inscrever por e-mail</a>
+      </div>
+    </div>
+
+    <form class="form rv" id="inscricao" novalidate>
+      <h3>Inscrição nos Workshops de Natal</h3>
+      <p class="small" style="margin-top:0">Ou contacte o Atelier 3B através do número 966 627 929 ou do e-mail geral@atelier3b.com.</p>
+      <div class="row two">
+        <div><label for="f-nome">Nome *</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+        <div><label for="f-tel">Contacto telefónico</label><input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="row two">
+        <div><label for="f-email">E-mail *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="f-ws">Workshop</label><select id="f-ws" name="workshop"><option>21 dez · Pintura em Cerâmica</option><option>22 dez · Pintura em Tela</option><option>23 dez · Pintura de Totebag</option><option>Os três dias</option></select></div>
+      </div>
+      <div class="row"><div><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" placeholder="Nome e idade da criança"></textarea></div></div>
+      <button class="btn btn-ink" type="submit">Inscreva-se</button>
+      <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+
+<section id="aulas">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Aprenda, experimente e crie</p>
+      <h2>As nossas aulas</h2>
+      <p>Nas aulas do Atelier 3B, cada pessoa desenvolve o seu próprio trabalho, com acompanhamento próximo do professor e orientação adaptada ao seu projeto, ao longo de todo o processo.</p>
+    </div>
+    <div class="cards">
+      <article class="c rv"><img src="img/pintura-ceramica.webp" alt="Mão a pintar um prato de cerâmica" width="1400" height="934" loading="lazy"><div class="in"><h3>Pintura em Cerâmica</h3><p>Dê cor às suas ideias, pintando peças de cerâmica à sua escolha e explorando diferentes cores, padrões e técnicas para criar uma peça única.</p><p class="pr">35 € a 200 €</p></div></article>
+      <article class="c rv"><img src="img/ceramica.webp" alt="Peça de barro a ganhar forma na roda de oleiro" width="768" height="512" loading="lazy"><div class="in"><h3>Cerâmica</h3><p>Explore a cerâmica de forma criativa, aprendendo a moldar, esmaltar e criar peças únicas com as suas mãos.</p><p class="pr">35 € a 200 €</p></div></article>
+      <article class="c rv"><img src="img/artes-decorativas.webp" alt="Aluna a decorar uma peça com découpage" width="1400" height="934" loading="lazy"><div class="in"><h3>Artes Decorativas</h3><p>Transforme superfícies em obras de arte com técnicas como pintura em madeira, vidro, porcelana e découpage.</p><p class="pr">20 € a 140 €</p></div></article>
+      <article class="c rv"><img src="img/mobiliario.webp" alt="Canapé renovado com estofo azul e dourado" width="720" height="960" loading="lazy"><div class="in"><h3>Renovação de Mobiliário</h3><p>Restaure e renove móveis antigos e dê-lhes uma nova vida.</p><p class="pr">20 € a 140 €</p></div></article>
+      <article class="c rv"><img src="img/belas-artes.webp" alt="Retrato pintado numa aula de Belas Artes" width="900" height="900" loading="lazy"><div class="in"><h3>Belas Artes</h3><p>Explore o mundo da pintura e do desenho com a nossa variedade de técnicas.</p><p class="pr">20 € a 140 €</p></div></article>
+      <article class="c rv"><img src="img/costura.webp" alt="Aula de costura com máquinas no atelier" width="900" height="900" loading="lazy"><div class="in"><h3>Costura</h3><p>Costure, crie e personalize peças únicas com as nossas aulas de costura, abrangendo desde iniciantes até projetos mais avançados.</p><p class="pr">20 € a 95 €</p></div></article>
+      <article class="c rv"><img src="img/kids.webp" alt="Crianças com as telas que pintaram" width="900" height="601" loading="lazy"><div class="in"><h3>Artes para Crianças: Kids/Teens</h3><p>Inspire as crianças com a arte, ajudando-as a desenvolver as suas habilidades de pintura e desenho de forma divertida, educativa e criativa.</p><p class="pr">45 €</p></div></article>
+      <article class="c rv"><img src="img/carpintaria.webp" alt="Peças de madeira na bancada de carpintaria" width="1400" height="934" loading="lazy"><div class="in"><h3>Carpintaria e Marcenaria</h3><p>Domine as habilidades da carpintaria e da marcenaria enquanto cria projetos personalizados que refletem a sua criatividade.</p><p class="pr">25 € a 150 €</p></div></article>
+    </div>
+    <p class="note rv">Novidade: novo horário. Para saber horários e vagas, ligue para o <a href="tel:+351966627929">966 627 929</a> ou escreva para <a href="mailto:geral@atelier3b.com">geral@atelier3b.com</a>.</p>
+  </div>
+</section>
+
+<section class="serv" id="servicos">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Damos vida às suas ideias</p>
+      <h2>Ideias, peças e experiências pensadas à sua medida</h2>
+      <p>No Atelier 3B, cada projeto começa com uma ideia. Desenvolvemos propostas personalizadas que combinam criatividade, conhecimento técnico e diferentes técnicas artísticas.</p>
+    </div>
+    <div class="sv">
+      <div class="sv-list">
+        <div class="rv"><h3>Consultoria Criativa</h3><p>Tem uma ideia, mas não sabe por onde começar? Ajudamos a desenvolver projetos criativos, explorar possibilidades e encontrar as melhores soluções para transformar a sua ideia em realidade.</p></div>
+        <div class="rv"><h3>Transformação de Peças</h3><p>Damos uma nova vida a móveis, objetos e peças especiais através da renovação, pintura, estofagem e outras técnicas, respeitando a identidade de cada peça.</p></div>
+        <div class="rv"><h3>Experiências para Grupos</h3><p>Organizamos teambuildings, despedidas de solteiro/a, aniversários, encontros de amigos e outras celebrações. Pensamos cada experiência de acordo com o grupo, a ocasião e o tipo de momento que querem criar.</p></div>
+        <div class="rv"><a class="btn btn-ink" href="mailto:geral@atelier3b.com?subject=Pedido%20de%20servi%C3%A7o%20%E2%80%94%20Atelier%203B">Fale connosco sobre a sua ideia</a></div>
+      </div>
+      <div class="ba rv">
+        <figure><img src="img/antes.webp" alt="Cadeirão antes da renovação" width="600" height="750" loading="lazy"><figcaption>Antes</figcaption></figure>
+        <figure><img src="img/depois.webp" alt="O mesmo cadeirão depois da renovação" width="600" height="738" loading="lazy"><figcaption>Depois</figcaption></figure>
+        <div class="tb"><img src="img/teambuilding.webp" alt="Grupo numa experiência de teambuilding no atelier" width="1050" height="1400" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="cartao">
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:0">
+      <p class="eyebrow">Ofereça uma experiência criativa</p>
+      <h2>Cartão Presente</h2>
+      <p>Com um Cartão Presente do Atelier 3B, ofereça a oportunidade de aprender, experimentar e criar. Quem o recebe pode escolher uma das nossas aulas e descobrir uma nova forma de pôr as mãos na massa, com o acompanhamento de quem sabe.</p>
+      <p style="margin-top:22px"><a class="btn btn-rose" href="https://atelier3b.com/cartao-presente-do-atelier3b/">Escolher um cartão</a></p>
+    </div>
+    <ul class="prices rv">
+      <li><span>Cartão Presente Livre</span><span>85 €</span></li>
+      <li><span>Cerâmica</span><span>35 € a 200 €</span></li>
+      <li><span>Pintura em Cerâmica</span><span>35 € a 200 €</span></li>
+      <li><span>Kids / Teens</span><span>45 €</span></li>
+      <li><span>Costura</span><span>20 € a 95 €</span></li>
+      <li><span>Artes Decorativas, Belas Artes, Renovação de Mobiliário</span><span>20 € a 85 €</span></li>
+      <li><span>Carpintaria</span><span>25 € a 150 €</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="visit" id="visite">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Visite-nos</p>
+      <h2>Aulas, workshops e uma loja de materiais</h2>
+      <p>Para além das aulas e workshops, o Atelier 3B dispõe de uma loja física com materiais e ferramentas relacionados com as diferentes áreas de formação.</p>
+    </div>
+    <div class="grid">
+      <div class="rv">
+        <figure><img src="img/fachada.webp" alt="Fachada do Atelier 3B à noite" width="1080" height="486" loading="lazy"></figure>
+        <div class="two">
+          <img src="img/loja.webp" alt="Prateleiras com materiais na loja do atelier" width="1400" height="934" loading="lazy">
+          <img src="img/kids-totebags.webp" alt="Crianças com os sacos de pano que pintaram" width="900" height="899" loading="lazy">
+        </div>
+      </div>
+      <div class="box rv">
+        <h3>Atelier 3B</h3>
+        <dl>
+          <div><dt>Morada</dt><dd>Rua da Carreira de Tiro, 260<br>2415-592 Leiria<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20da%20Carreira%20de%20Tiro%20260%202415-592%20Leiria">Ver no mapa</a></dd></div>
+          <div><dt>Telefone</dt><dd><a href="tel:+351966627929">+351 966 627 929</a><br><small>Chamada para a rede móvel nacional</small></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:geral@atelier3b.com">geral@atelier3b.com</a></dd></div>
+          <div><dt>Horário</dt><dd class="hours"><span>Segunda</span><span>14h – 21h30</span><span>Terça</span><span>9h30 – 18h</span><span>Quarta</span><span>9h30 – 19h30</span><span>Quinta</span><span>9h30 – 21h30</span><span>Sexta</span><span>9h30 – 18h</span><span>Sábado</span><span>9h30 – 12h30</span><span>Domingo</span><span>Encerrado</span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="logo"><img src="img/logo.webp" alt="Atelier 3B" width="130" height="36" loading="lazy"></span>
+      <p><a href="tel:+351966627929">+351 966 627 929</a> · <a href="mailto:geral@atelier3b.com">geral@atelier3b.com</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial do Atelier 3B. Fotos e textos do site atelier3b.com.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351966627929"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@atelier3b.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#inscricao">Inscrever</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+  d.getElementById('inscricao').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelefone: '+v('telefone')+'\nE-mail: '+v('email')+'\nWorkshop: '+v('workshop')+'\n\n'+v('mensagem');
+    location.href='mailto:geral@atelier3b.com?subject='+encodeURIComponent('Inscrição Workshops de Natal Kids — '+v('workshop'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
