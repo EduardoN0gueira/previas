@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>João Sousa Escolinhas · Escolas e campos de férias de ténis</title>
+<meta name="description" content="João Sousa Escolinhas: treina ténis com a metodologia desenvolvida por João Sousa. Academias em colégios de Lisboa e arredores, Jardins-Escolas João de Deus e Campos de Férias de Natal.">
+<meta name="theme-color" content="#16233a">
+<link rel="icon" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/coach-3.webp">
+<style>
+:root{
+  --navy:#16233a; --navy-d:#0e172a; --navy-l:#eef1f6;
+  --clay:#e95c26; --clay-d:#c9461a; --amber:#f2921a; --green:#3bb289; --purple:#6e4b99; --xmas:#c8102e;
+  --ink:#172033; --muted:#5d6779; --muted-d:#aeb8ca;
+  --paper:#fbf8f4; --line:#e6dfd6;
+  --r:16px;
+  --head:"Barlow Condensed",system-ui,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1180px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:.98;margin:0;text-transform:uppercase;letter-spacing:.005em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-family:var(--head);font-weight:700;font-size:19px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-clay{background:var(--clay);color:#fff}
+.btn-clay:hover{background:var(--clay-d)}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-d)}
+.btn-white{background:#fff;color:var(--xmas)}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(22,35,58,.97);backdrop-filter:blur(8px);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:auto}
+.brand b{font-family:var(--head);font-weight:800;font-size:22px;line-height:1;text-transform:uppercase;display:block}
+.brand small{display:block;font-size:12.5px;color:var(--muted-d)}
+.nav{display:none;gap:26px;font-family:var(--head);font-weight:700;font-size:18px;text-transform:uppercase;letter-spacing:.04em}
+.nav a{text-decoration:none;color:#dfe5ef}
+.nav a:hover{color:var(--amber)}
+.top .btn{min-height:42px;padding:0 18px;font-size:16px}
+@media (min-width:1000px){.nav{display:flex}}
+@media (max-width:520px){.top .btn{display:none}}
+
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:0;align-items:stretch}
+@media (min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;min-height:min(84svh,700px)}}
+.hero .ph{margin-inline:-16px;position:relative}
+.hero .ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;max-height:62svh}
+@media (min-width:900px){.hero .ph{margin:0 calc(-1 * max(16px, (100vw - 1180px) / 2)) 0 0}.hero .ph img{max-height:none;aspect-ratio:auto;position:absolute;inset:0}}
+.hero .tx{padding:36px 0 calc(96px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center}
+@media (min-width:900px){.hero .tx{padding:70px 56px 70px 0;order:-1}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--amber)}
+.hero h1{font-size:clamp(46px,7.6vw,92px);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--clay)}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:#d4dbe7;max-width:520px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media (max-width:420px){.ctas .btn{flex:1 1 100%}}
+.stripe{display:flex;height:8px}
+.stripe i{flex:1}
+.stripe i:nth-child(1){background:var(--clay)}.stripe i:nth-child(2){background:var(--amber)}.stripe i:nth-child(3){background:var(--green)}.stripe i:nth-child(4){background:var(--purple)}
+
+section{scroll-margin-top:74px}
+.sec{padding:clamp(68px,10vw,112px) 0}
+.kicker{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
+.sec h2{font-size:clamp(38px,6vw,66px);margin-top:8px;color:var(--navy)}
+.intro{max-width:600px;margin-top:14px;color:var(--muted)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
+
+/* natal */
+.xmas{background:var(--xmas);color:#fff;position:relative;overflow:hidden}
+.xmas .wrap{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.xmas .wrap{grid-template-columns:.85fr 1.15fr;gap:60px}}
+.xmas .poster{border-radius:var(--r);width:100%;max-width:440px;margin-inline:auto;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.xmas .ttl{width:min(340px,80%);filter:brightness(0) invert(1)}
+.xmas h2{color:#fff;font-size:clamp(34px,5vw,54px);margin-top:16px}
+.xmas p{margin-top:14px;color:#ffe3e6}
+.prog{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+@media (min-width:560px){.prog{grid-template-columns:repeat(3,1fr)}}
+.prog li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:12px 14px;font-family:var(--head);font-weight:700;font-size:20px;text-transform:uppercase;line-height:1.1}
+.locs{display:grid;gap:10px;margin-top:18px}
+@media (min-width:560px){.locs{grid-template-columns:1fr 1fr}}
+.loc{background:#fff;color:var(--ink);border-radius:12px;padding:14px 16px}
+.loc b{font-family:var(--head);font-weight:800;font-size:24px;text-transform:uppercase;color:var(--xmas);display:block;line-height:1}
+.loc span{font-size:15px;color:var(--muted)}
+
+/* metodologia */
+.method{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.method{grid-template-columns:1fr 1fr;gap:60px}}
+.method .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.method .pics img{border-radius:var(--r);aspect-ratio:1/1;object-fit:cover;width:100%}
+.method .pics img:nth-child(2){margin-top:36px}
+.method p{margin-top:16px;color:var(--muted)}
+.pill{display:inline-flex;gap:8px;align-items:center;margin-top:22px;background:var(--navy-l);color:var(--navy);border-radius:999px;padding:8px 16px;font-family:var(--head);font-weight:700;font-size:18px;text-transform:uppercase}
+.pill i{width:10px;height:10px;border-radius:50%;background:var(--green)}
+
+/* academias */
+.acad{display:grid;gap:14px}
+@media (min-width:760px){.acad{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.acad{grid-template-columns:repeat(3,1fr)}}
+.club{background:#fff;border:1px solid var(--line);border-left:5px solid var(--clay);border-radius:12px;padding:18px 20px}
+.club h3{font-size:24px;color:var(--navy)}
+.club p{margin-top:6px;font-size:16px;color:var(--muted)}
+.club.jd{border-left-color:var(--green);grid-column:1/-1;background:var(--navy);color:#fff;border-color:var(--navy);border-left-color:var(--green)}
+.club.jd h3{color:#fff}
+.club.jd p{color:var(--muted-d)}
+.towns{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:0;list-style:none}
+.towns li{background:rgba(255,255,255,.1);border-radius:999px;padding:3px 11px;font-size:14.5px;color:#e5ebf4}
+
+/* galeria */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);grid-auto-rows:160px;grid-auto-flow:dense}
+@media (min-width:760px){.gal{grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}}
+.g{position:relative;border:0;padding:0;margin:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--navy);font:inherit}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.g:hover img{transform:scale(1.05)}
+.g.tall{grid-row:span 2}
+.g.wide{grid-column:span 2}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh}
+dialog.lb::backdrop{background:rgba(10,16,30,.93)}
+dialog.lb img{max-height:86vh;width:auto;margin:auto;border-radius:8px}
+.lb-x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:26px;line-height:1;cursor:pointer}
+
+/* contacto */
+.contact-sec{background:var(--navy);color:#fff}
+.contact-sec h2{color:#fff}
+.contact-sec .kicker{color:var(--amber)}
+.contact-sec .intro{color:var(--muted-d)}
+.contact{display:grid;gap:40px}
+@media (min-width:960px){.contact{grid-template-columns:1fr 1.1fr;gap:60px}}
+.chs{display:grid;gap:10px;margin-top:28px}
+.ch{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#fff;transition:border-color .2s ease,transform .2s ease}
+.ch:hover{border-color:var(--amber);transform:translateX(4px)}
+.ch svg{width:26px;height:26px;color:var(--amber);flex:none}
+.ch small{display:block;font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.ch b{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+@media (max-width:420px){.ch{padding:14px;gap:12px}.ch b{font-size:15.5px}}
+form.qf{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,4vw,38px);display:grid;gap:14px;border-top:6px solid var(--clay)}
+.qf h3{font-size:34px;color:var(--navy)}
+.qf label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.qf input,.qf select,.qf textarea{font:inherit;font-size:16px;font-weight:400;padding:12px 14px;border:1.5px solid #d4d9e2;border-radius:10px;background:#f8f9fb;color:var(--ink);width:100%}
+.qf input:focus,.qf select:focus,.qf textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(22,35,58,.15)}
+.qf .row{display:grid;gap:14px}
+@media (min-width:560px){.qf .row{grid-template-columns:1fr 1fr}}
+.qf .small{font-size:14px;color:var(--muted)}
+
+footer{background:var(--navy-d);color:#a9b4c6;padding:44px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot a{color:#fff}
+.foot img{width:54px}
+.demo{margin-top:28px;padding-top:18px;border-top:1px solid #23314b;font-size:13px;color:#8692a8}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:17px;text-transform:uppercase;color:var(--navy);border:1.5px solid #cfd5df;white-space:nowrap}
+.mbar a.go{background:var(--clay);border-color:var(--clay);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:15.5px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="João Sousa Escolinhas, início"><img src="img/logo.svg" alt="" width="46" height="43"><span><b>João Sousa</b><small>Escolinhas de ténis</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#natal">Campo de Natal</a>
+      <a href="#metodologia">Metodologia</a>
+      <a href="#academias">Onde jogamos</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="btn btn-clay" href="#inscricao">Inscreve-te</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div class="ph"><img src="img/coach-3.webp" alt="Treinador a ensinar uma jovem tenista num campo de terra batida" width="1000" height="1000" fetchpriority="high"></div>
+    <div class="tx">
+      <p class="eyebrow">Época 2026/2027 · Inscrições abertas</p>
+      <h1>Treina com a metodologia <em>João Sousa</em></h1>
+      <p class="lead">Desde a primeira vez que pegas numa raquete até ao aperfeiçoamento mais pormenorizado. Academias em colégios e campos de férias de ténis.</p>
+      <div class="ctas">
+        <a class="btn btn-clay" href="#inscricao">Inscreve-te já</a>
+        <a class="btn btn-line" href="#natal">Campo de Natal</a>
+      </div>
+    </div>
+  </div>
+  <div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section class="sec xmas" id="natal">
+  <div class="wrap">
+    <img class="poster rv" src="img/natal.webp" alt="Cartaz do Campo de Férias de Natal: jovem tenista com gorro de Natal" loading="lazy" width="900" height="1125">
+    <div>
+      <img class="ttl rv" src="img/natal-titulo.webp" alt="Natal · Campos de Férias" width="700" height="300" loading="lazy">
+      <h2 class="rv">Em dezembro, garante o teu lugar</h2>
+      <p class="rv">Os Campos de Férias João Sousa Escolinhas oferecem uma oportunidade única e emocionante de introdução ao ténis, sob uma metodologia desenvolvida por João Sousa. Se a escola ou o colégio não tem campo de ténis, a metodologia adapta-se à área disponível, com redes, raquetes e bolas disponibilizadas aos participantes.</p>
+      <ul class="prog rv">
+        <li>Treinos técnicos</li>
+        <li>Torneio de ténis</li>
+        <li>Circuito João Sousa</li>
+      </ul>
+      <div class="locs rv">
+        <div class="loc"><b>Lisboa</b><span>Datas, horário e refeições: em breve. Pede informações.</span></div>
+        <div class="loc"><b>Cascais</b><span>Datas, horário e refeições: em breve. Pede informações.</span></div>
+      </div>
+      <div class="ctas rv"><a class="btn btn-white" href="#inscricao">Reserva já o teu lugar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="metodologia">
+  <div class="wrap method">
+    <div class="pics rv">
+      <img src="img/coach-1.webp" alt="Treinador de costas, com a camisola COACH, a acompanhar uma aluna" loading="lazy" width="1000" height="1000">
+      <img src="img/clube-3.webp" alt="Jovem tenista a esticar-se para chegar à bola" loading="lazy" width="1000" height="1000">
+    </div>
+    <div>
+      <p class="kicker rv">Metodologia João Sousa</p>
+      <h2 class="rv">Da primeira raquete ao detalhe</h2>
+      <p class="rv">A João Sousa Escolinhas oferece uma oportunidade única e emocionante aos seus alunos de treinar sob a metodologia desenvolvida por João Sousa, desde a primeira vez que pegam numa raquete até ao aperfeiçoamento mais pormenorizado.</p>
+      <p class="pill rv"><i></i>A partir de setembro · Época 2026/2027</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="academias" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Academias</p>
+        <h2 class="rv">Onde jogamos</h2>
+      </div>
+      <p class="intro rv">Treinos durante o ano letivo, em colégios da região de Lisboa e nos Jardins-Escolas João de Deus.</p>
+    </div>
+    <div class="acad">
+      <div class="club rv"><h3>Colégio de São Tomás</h3><p>Quinta das Conchas · Av. Maria Helena Vieira da Silva 39, 1750-184 Lisboa</p></div>
+      <div class="club rv"><h3>Parkids</h3><p>R. Serrado do Velhinho 8C, 2770-162 Paço de Arcos</p></div>
+      <div class="club rv"><h3>Real Colégio</h3><p>R. Direita 5, 1600-038 Lisboa</p></div>
+      <div class="club rv"><h3>Colégio Santo André</h3><p>2665-601 Venda do Pinheiro</p></div>
+      <div class="club rv"><h3>Centro Paroquial de Carnide</h3><p>Estr. da Correia 6, 1600-582 Lisboa</p></div>
+      <div class="club jd rv">
+        <h3>Ass. Jardins-Escolas João de Deus · 38 localizações</h3>
+        <ul class="towns">
+          <li>Albarraque</li><li>Alcobaça</li><li>Alhadas</li><li>Belas</li><li>Braga</li><li>Castelo Branco</li><li>Chaves</li><li>Coimbra (2)</li><li>Entroncamento</li><li>Estarreja</li><li>Faro</li><li>Figueira da Foz (2)</li><li>Funchal</li><li>Leiria</li><li>Lisboa: Alvalade</li><li>Lisboa: Estrela</li><li>Lisboa: Olivais</li><li>Matosinhos</li><li>Mortágua</li><li>Odivelas</li><li>Penafiel</li><li>Ponta Delgada</li><li>Ponte de Sor</li><li>Porto</li><li>Santarém</li><li>Santo Tirso</li><li>São Bartolomeu de Messines</li><li>Tavira</li><li>Tomar (2)</li><li>Torres Novas</li><li>Torres Vedras</li><li>Tramagal</li><li>Urgeiriça</li><li>Vila Nova de Gaia</li><li>Viseu</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="galeria" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker rv">Galeria</p>
+        <h2 class="rv">Nos nossos campos</h2>
+      </div>
+      <p class="intro rv">Toque numa imagem para a ver em grande.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g tall rv" data-full="img/clube-1.webp"><img src="img/clube-1.webp" alt="Treinador a corrigir o movimento de uma aluna" loading="lazy"></button>
+      <button class="g rv" data-full="img/escola-2.webp"><img src="img/escola-2.webp" alt="Treinador a demonstrar uma pancada a um aluno" loading="lazy"></button>
+      <button class="g rv" data-full="img/escola-3.webp"><img src="img/escola-3.webp" alt="Jovem tenista a bater a bola junto à rede" loading="lazy"></button>
+      <button class="g wide rv" data-full="img/escola-6.webp"><img src="img/escola-6.webp" alt="Grupo de crianças num treino com mini-redes" loading="lazy"></button>
+      <button class="g rv" data-full="img/coach-2.webp"><img src="img/coach-2.webp" alt="Treinador com dois alunos no campo de terra batida" loading="lazy"></button>
+      <button class="g rv" data-full="img/escola-4.webp"><img src="img/escola-4.webp" alt="Treinador a mostrar a direção da bola a um aluno" loading="lazy"></button>
+      <button class="g rv" data-full="img/escola-5.webp"><img src="img/escola-5.webp" alt="Dois treinadores durante uma aula" loading="lazy"></button>
+      <button class="g rv" data-full="img/clube-2.webp"><img src="img/clube-2.webp" alt="Aluno a treinar, visto através da rede do campo" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Imagem ampliada">
+  <button class="lb-x" id="lbX" aria-label="Fechar">×</button>
+  <img id="lbImg" src="img/natal.webp" alt="">
+</dialog>
+
+<section class="sec contact-sec" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker rv">Contactos</p>
+      <h2 class="rv">Fala connosco</h2>
+      <p class="intro rv">Para mais informações sobre academias e campos de férias, entra em contacto. No caso de 2 ou mais inscrições, indica cada atleta.</p>
+      <div class="chs">
+        <a class="ch rv" href="tel:+351929068796"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Telemóvel</small><b>+351 929 068 796</b></span></a>
+        <a class="ch rv" href="mailto:admin@joaosousaescolinhas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg><span><small>E-mail</small><b>admin@joaosousaescolinhas.pt</b></span></a>
+      </div>
+    </div>
+    <form class="qf rv" id="inscricao" action="mailto:admin@joaosousaescolinhas.pt" method="post" enctype="text/plain">
+      <h3>Formulário de inscrição</h3>
+      <div class="row">
+        <label>Nome do enc. de educação<input name="enc" required autocomplete="name"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Nome do atleta<input name="atleta"></label>
+        <label>Idade do atleta<input name="idade" type="number" min="3" max="18"></label>
+      </div>
+      <label>Inscrição em
+        <select name="tipo">
+          <option>Campo de Férias de Natal · Lisboa</option>
+          <option>Campo de Férias de Natal · Cascais</option>
+          <option>Academia · Colégio de São Tomás</option>
+          <option>Academia · Parkids</option>
+          <option>Academia · Real Colégio</option>
+          <option>Academia · Colégio Santo André</option>
+          <option>Academia · Centro Paroquial de Carnide</option>
+          <option>Academia · Jardins-Escolas João de Deus</option>
+        </select>
+      </label>
+      <label>Questões / dúvidas<textarea name="mensagem" rows="3"></textarea></label>
+      <button class="btn btn-navy" type="submit">Reservar</button>
+      <p class="small">O pedido abre no teu programa de e-mail, pronto a enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="img/logo.svg" alt="João Sousa Escolinhas" width="54" height="51" loading="lazy">
+      <p><a href="tel:+351929068796">+351 929 068 796</a> · <a href="mailto:admin@joaosousaescolinhas.pt">admin@joaosousaescolinhas.pt</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial da João Sousa Escolinhas. Fotos e textos do site joaosousaescolinhas.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351929068796"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:admin@joaosousaescolinhas.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#inscricao">Inscrever</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+  var lb=d.getElementById('lb'),li=d.getElementById('lbImg');
+  d.getElementById('gal').addEventListener('click',function(ev){
+    var b=ev.target.closest('.g');if(!b||!lb.showModal)return;
+    li.src=b.getAttribute('data-full');li.alt=b.querySelector('img').alt;lb.showModal();
+  });
+  d.getElementById('lbX').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(ev){if(ev.target===lb)lb.close();});
+  d.getElementById('inscricao').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Enc. de educação: '+v('enc')+'\nTelefone: '+v('telefone')+'\nE-mail: '+v('email')+'\nAtleta: '+v('atleta')+' ('+v('idade')+' anos)\nInscrição: '+v('tipo')+'\n\n'+v('mensagem');
+    location.href='mailto:admin@joaosousaescolinhas.pt?subject='+encodeURIComponent('Inscrição — '+v('tipo'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
