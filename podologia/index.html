@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Podologista Dr. Ricardo Vale Moreira · Podologia e Cirurgia do Pé no Porto</title>
+<meta name="description" content="Dr. Ricardo do Vale Moreira, podologista no Porto (Oporto Medical Center, Av. da Boavista). Joanetes, fungos nas unhas, fascite plantar, verrugas, calos e cirurgia do pé.">
+<meta name="theme-color" content="#0f2a3a">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/ricardo.webp">
+<style>
+:root{
+  --ink:#0f2a3a; --ink-2:#1d3d50; --muted:#5a6d78; --muted-l:#a9bac3;
+  --teal:#1e8a8a; --teal-d:#156e6f; --teal-l:#e6f3f2;
+  --sand:#f6f3ee; --card:#fff; --line:#e3e8ea;
+  --r:20px;
+  --head:"Fraunces",Georgia,serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1160px, 100% - 32px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--sand);overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:8px 12px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s,color .2s;cursor:pointer;font-family:var(--body);max-width:100%}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink-2)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+.top{position:sticky;top:0;z-index:40;background:rgba(246,243,238,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand img{width:34px;height:auto;flex:none}
+.brand span{font-family:var(--head);font-weight:600;font-size:19px;line-height:1.1}
+.brand small{display:block;font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.nav{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--teal-d)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:1020px){.nav{display:flex}}
+@media (max-width:560px){.top .btn{display:none}}
+
+.hero{padding:36px 0 56px}
+.hero .wrap{display:grid;gap:34px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,60px);margin:14px 0 18px}
+.hero h1 em{font-style:italic;color:var(--teal-d)}
+.hero .lead{font-size:18px;color:var(--muted);max-width:560px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero figure{margin:0;position:relative;background:radial-gradient(120% 90% at 50% 100%,#cfe6e3 0,#e9f2f0 55%,#f6f3ee 100%);border-radius:32px;overflow:hidden;aspect-ratio:1/1.02}
+.hero figure img{position:absolute;inset:auto 0 0 0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;mix-blend-mode:multiply}
+.hero .tag{position:absolute;left:16px;bottom:16px;right:16px;max-width:320px;background:#fff;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.45;box-shadow:0 14px 32px -14px rgba(15,42,58,.45)}
+.hero .tag b{display:block;font-family:var(--head);font-size:19px;color:var(--ink)}
+@media (min-width:900px){.hero{padding:60px 0 84px}.hero .wrap{grid-template-columns:1.1fr .9fr;gap:60px}}
+
+.facts{background:var(--ink);color:#d9e5ea}
+.facts .wrap{display:grid;grid-template-columns:1fr;gap:0}
+.facts div{padding:18px 0;border-bottom:1px solid #24465a;font-size:15px}
+.facts div:last-child{border-bottom:0}
+.facts b{display:block;font-family:var(--head);font-size:21px;color:#fff;font-weight:600}
+@media (min-width:760px){.facts .wrap{grid-template-columns:repeat(3,1fr);gap:28px}.facts div{border-bottom:0;padding:26px 0}}
+
+section{padding:64px 0}
+@media (min-width:900px){section{padding:92px 0}}
+.head{max-width:720px;margin-bottom:34px}
+.head h2{font-size:clamp(30px,4.4vw,44px);margin:10px 0 14px}
+.head p{color:var(--muted)}
+
+.about .grid{display:grid;gap:28px}
+@media (min-width:900px){.about .grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}}
+.about p+p{margin-top:16px}
+.about .quote{font-family:var(--head);font-size:clamp(24px,3vw,32px);line-height:1.25;color:var(--ink);border-left:3px solid var(--teal);padding-left:22px}
+
+.pat{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;gap:16px}
+@media (min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media (min-width:1020px){.cards{grid-template-columns:repeat(4,1fr)}}
+.c{background:var(--sand);border-radius:var(--r);padding:22px 20px 24px;border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.c .n{font-family:var(--head);font-size:15px;color:var(--teal-d);font-weight:700}
+.c h3{font-size:22px}
+.c p{font-size:15px;color:var(--muted)}
+.c.hl{background:var(--ink);border-color:var(--ink);color:#fff}
+.c.hl .n{color:#7fd0cc}
+.c.hl p{color:#c7d6dd}
+.c.hl .badge{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--teal);color:#fff;border-radius:999px;padding:3px 10px}
+
+.doc .grid{display:grid;gap:30px}
+@media (min-width:900px){.doc .grid{grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}}
+.doc figure{margin:0;background:linear-gradient(180deg,#e3efed,#f6f3ee);border-radius:var(--r);overflow:hidden}
+.doc figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;mix-blend-mode:multiply}
+.doc figcaption{padding:14px 18px;font-size:14px;color:var(--muted)}
+.cv{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cv li{display:flex;gap:12px;font-size:16px}
+.cv li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--teal)}
+
+.test{background:var(--teal-l)}
+.tg{display:grid;gap:16px}
+@media (min-width:760px){.tg{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.tg{grid-template-columns:repeat(3,1fr)}}
+.t{background:#fff;border-radius:var(--r);padding:24px;border:1px solid #cfe4e1;font-size:16px}
+.t::before{content:"\201C";display:block;font-family:var(--head);font-size:52px;line-height:.6;color:var(--teal);margin-bottom:10px}
+
+.visit .grid{display:grid;gap:24px}
+@media (min-width:900px){.visit .grid{grid-template-columns:1fr 1fr;gap:40px;align-items:start}}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.box h3{font-size:24px;margin-bottom:14px}
+.box dl{margin:0;display:grid;gap:16px}
+.box dt{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.box dd{margin:3px 0 0;font-size:17px}
+.box dd a{font-weight:600;text-decoration:none;color:var(--teal-d)}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.form h3{font-size:24px;margin-bottom:6px}
+.form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #d3dcdf;border-radius:12px;background:#fff;color:var(--ink)}
+.form textarea{min-height:96px;resize:vertical}
+.form .row{display:grid;gap:14px;margin-top:14px}
+@media (min-width:560px){.form .row.two{grid-template-columns:1fr 1fr}}
+.form .btn{margin-top:18px;width:100%}
+.form .small{font-size:13px;color:var(--muted);margin-top:10px}
+
+footer{background:#0a1d28;color:#93a8b3;padding:44px 0 118px;font-size:15px}
+@media (min-width:761px){footer{padding-bottom:40px}}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot a{color:#fff}
+.foot .brand span{color:#fff}
+.foot .brand img{background:#fff;border-radius:10px;padding:5px;width:40px}
+.demo{margin-top:28px;padding-top:18px;border-top:1px solid #1c3644;font-size:13px;color:#7a909c}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);border:1.5px solid #cfd9dc}
+.mbar a.go{background:var(--teal);border-color:var(--teal);color:#fff}
+.mbar svg{width:18px;height:18px;flex:none}
+@media (max-width:370px){.mbar{gap:6px;padding-inline:8px}.mbar a{font-size:14px;gap:4px}}
+@media (min-width:761px){.mbar{display:none}}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Podologia.pt, início"><img src="img/logo.webp" alt="" width="44" height="50"><span>Dr. Ricardo Vale Moreira<small>Podologista · Porto</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#podologia">A Podologia</a>
+      <a href="#patologias">Patologias</a>
+      <a href="#podologista">O Podologista</a>
+      <a href="#testemunhos">Testemunhos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-teal" href="tel:+351913919911">Marcar consulta</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Podologia e cirurgia do pé · Porto</p>
+      <h1>A caminhar nunca está sozinho… <em>deste lado cuidamos da sua saúde!</em></h1>
+      <p class="lead">Há vinte anos iniciamos um caminho com o propósito de oferecer aos nossos pacientes uma nova forma de experienciarem os cuidados de saúde dos pés.</p>
+      <div class="ctas">
+        <a class="btn btn-teal" href="tel:+351913919911"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>913 919 911</a>
+        <a class="btn btn-line" href="#marcar">Pedir marcação por e-mail</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/ricardo.webp" alt="Dr. Ricardo do Vale Moreira, podologista, de farda clínica" width="1100" height="1178">
+      <figcaption class="tag"><b>Oporto Medical Center</b>Av. da Boavista, 117 · 5.º piso, sala 503 · Segunda a sexta, das 09:00 às 20:00</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div><b>Experiência Internacional</b>Fellowship em cirurgia de ante-pé pelo New York College of Podiatric Medicine e pela Universidade Complutense de Madrid</div>
+    <div><b>Resultados Estéticos</b>Somos aficionados pelo bem-estar e beleza dos pés dos nossos pacientes</div>
+    <div><b>Técnicas Inovadoras</b>Uma equipe experiente e motivada, capaz das mais recentes técnicas para o tratamento dos pés</div>
+  </div>
+</div>
+
+<section class="about" id="podologia">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">O que é a Podologia?</p>
+      <p class="quote" style="margin-top:14px">A podologia é a ciência que estuda o pé.</p>
+    </div>
+    <div class="rv">
+      <p>Segundo características médicas com a capacidade científica, clínica e técnica para actuar nas diversas alterações dos pés, promovendo a saúde e o bem-estar dos pacientes pela prevenção, diagnóstico e tratamentos definitivos e sem dor na generalidade das patologias.</p>
+      <p>A dor do pé é algo que as pessoas, por vezes, tendem a ignorar. Mas se a dor do pé persiste por algum tempo é sinal que eles podem estar a sofrer alterações e a causar problemas, inclusivamente nos tornozelos, joelhos, anca e até mesmo na coluna.</p>
+      <p>É sempre importante consultar um Podologista quando se verifica alguma alteração patológica para que, com os cuidados apropriados e conhecimentos específicos, o Podologista possa prevenir o agravamento da patologia e proceder ao tratamento mais adequado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pat" id="patologias">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Patologias mais frequentes</p>
+      <h2>Do joanete aos fungos nas unhas</h2>
+      <p>Oferecer apenas uma boa qualidade de tratamentos é mediano e o expectável num qualquer serviço de saúde; a nossa filosofia é proporcionar o acesso a uma excelente experiência pessoal para os nossos pacientes.</p>
+    </div>
+    <div class="cards">
+      <article class="c hl rv"><span class="badge">Mais procurado</span><p class="n">01</p><h3>Fungos nas unhas</h3><p>As unhas desempenham um papel muito importante nas extremidades dos dedos, realizando a contenção da pressão exercida ao caminhar e protegendo de lesões.</p></article>
+      <article class="c rv"><p class="n">02</p><h3>Joanetes</h3><p>O joanete, tecnicamente designa-se de “hállux valgo” e é uma deformação da primeira articulação dos dedos do pé que origina tal desvio.</p></article>
+      <article class="c rv"><p class="n">03</p><h3>Fascite plantar e esporão do calcâneo</h3><p>Os pés estão sujeitos ao longo da vida a suportarem o peso do corpo, e essa carga pode triplicar se praticarmos desporto, nomeadamente, a corrida.</p></article>
+      <article class="c rv"><p class="n">04</p><h3>Neuroma de Morton</h3><p>Os neuromas são neoplasias benignas que surgem no tecido nervoso, sendo mais comum nas mulheres com idade compreendida entre os 35 e os 65 anos.</p></article>
+      <article class="c rv"><p class="n">05</p><h3>Verrugas</h3><p>São lesões benignas da pele provocadas por vírus. Entram na pele através de micro-cortes ou feridas e são mais frequentes na planta dos pés.</p></article>
+      <article class="c rv"><p class="n">06</p><h3>Calos e calosidades</h3><p>São uma formação de pele dura, geralmente nas zonas por cima ou entre os dedos e na planta dos pés.</p></article>
+      <article class="c rv"><p class="n">07</p><h3>Dedos em garra</h3><p>Os dedos dos pés têm uma função extremamente importante, nomeadamente na estabilidade, balanço e impulso.</p></article>
+      <article class="c rv"><p class="n">08</p><h3>Pé de atleta</h3><p>É uma erupção na pele causada por uma infeção fúngica. Estes fungos desenvolvem-se melhor com o calor e a humidade.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="doc" id="podologista">
+  <div class="wrap grid">
+    <figure class="rv">
+      <img src="img/ricardo.webp" alt="Retrato do Dr. Ricardo do Vale Moreira" width="1100" height="1178" loading="lazy">
+      <figcaption>Cédula profissional n.º 286 · Administração Central do Sistema de Saúde</figcaption>
+    </figure>
+    <div class="rv">
+      <p class="eyebrow">O Podologista</p>
+      <h2 style="font-size:clamp(30px,4.4vw,44px);margin:10px 0 22px">Dr. Ricardo do Vale Moreira</h2>
+      <ul class="cv">
+        <li>Licenciado em Podologia desde 2003.</li>
+        <li>Máster em Cirurgia Avançada do Pé pela Universidade Católica de San Antonio de Múrcia.</li>
+        <li>Fellowship de especialização em cirurgia de ante-pé pelo New York College of Podiatric Medicine e pela Universidade Complutense de Madrid.</li>
+        <li>XI Curso de Cirurgia Maior Ambulatória e Medicina Regenerativa do pé e tornozelo – Universidade Católica de Valencia e Associação Espanhola de Cirurgia do Pé.</li>
+        <li>Curso superior universitário de ecografia diagnóstica em patologia do pé e tornozelo – Universidade Complutense de Madrid.</li>
+        <li>Membro da Associação Portuguesa de Podologia e da Associação Espanhola de Cirurgia Podológica.</li>
+      </ul>
+      <p style="margin-top:24px;color:var(--muted)">É um privilégio poder fazer o que se gosta e ao mesmo tempo oferecer um novo nível de excelência de tratamentos em Podologia e cirurgia do pé.</p>
+    </div>
+  </div>
+</section>
+
+<section class="test" id="testemunhos">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Testemunhos</p>
+      <h2>O que dizem os nossos pacientes</h2>
+    </div>
+    <div class="tg">
+      <blockquote class="t rv" style="margin:0">Excelente profissional de saúde. Fiquei muito satisfeita com o tratamento. Sem dúvida que recomendo. Obrigada Dr. Ricardo Moreira.</blockquote>
+      <blockquote class="t rv" style="margin:0">Fui muito bem atendida, recorri por causa de um fungo nas unhas e do aparecimento dos joanetes e fiquei satisfeita com os resultados. Excelente profissional.</blockquote>
+      <blockquote class="t rv" style="margin:0">Gostei essencialmente da atenção que o Dr. Ricardo deu ao meu caso dando-me as soluções que eu procurei durante muito tempo, principalmente para o meu problema de unhas encravadas.</blockquote>
+      <blockquote class="t rv" style="margin:0">Consultei vários médicos da especialidade e tratavam o meu caso com pouca “minuciosidade”. Depois que mudei para o Dr. Ricardo resolvi o problema. Recomendo.</blockquote>
+      <blockquote class="t rv" style="margin:0">Totalmente disponível para o doente, muito atencioso e preocupado.</blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="contacto">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Contacto</p>
+      <h2>Marque a sua consulta no Porto</h2>
+    </div>
+    <div class="grid">
+      <div class="box rv">
+        <h3>Oporto Medical Center</h3>
+        <dl>
+          <div><dt>Morada</dt><dd>Av. da Boavista, 117 – 5.º Piso – Sala 503<br>4050-115 Porto<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20da%20Boavista%20117%204050-115%20Porto">Ver no mapa</a></dd></div>
+          <div><dt>Telemóvel</dt><dd><a href="tel:+351913919911">+351 913 919 911</a><br><small>Chamada para a rede móvel nacional</small></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:geral@podologia.pt">geral@podologia.pt</a></dd></div>
+          <div><dt>Horário de funcionamento</dt><dd>Segunda a Sexta, 09:00 às 20:00<br>Encerrados ao fim-de-semana</dd></div>
+        </dl>
+      </div>
+      <form class="form rv" id="marcar" novalidate>
+        <h3>Pedido de marcação</h3>
+        <p class="small" style="margin-top:0">Ou ligue para o 913 919 911.</p>
+        <div class="row two">
+          <div><label for="f-nome">Nome *</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+          <div><label for="f-tel">Telemóvel</label><input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        </div>
+        <div class="row two">
+          <div><label for="f-email">E-mail *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="f-mot">Motivo</label><select id="f-mot" name="motivo"><option>Fungos nas unhas</option><option>Joanetes</option><option>Fascite plantar / esporão</option><option>Neuroma de Morton</option><option>Verrugas</option><option>Calos e calosidades</option><option>Dedos em garra</option><option>Pé de atleta</option><option>Outro</option></select></div>
+        </div>
+        <div class="row"><div><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" placeholder="Dias e horas que lhe dão mais jeito"></textarea></div></div>
+        <button class="btn btn-ink" type="submit">Pedir marcação</button>
+        <p class="small">O pedido abre no seu programa de e-mail, pronto a enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="brand"><img src="img/logo.webp" alt="" width="44" height="50" loading="lazy"><span>Podologia.pt</span></span>
+      <p><a href="tel:+351913919911">+351 913 919 911</a> · <a href="mailto:geral@podologia.pt">geral@podologia.pt</a></p>
+    </div>
+    <p class="demo">Prévia de demonstração criada por Eduardo Nogueira — não é o site oficial do Dr. Ricardo Vale Moreira. Fotos e textos do site podologia.pt.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Ações rápidas">
+  <a href="tel:+351913919911"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ligar</a>
+  <a href="mailto:geral@podologia.pt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>E-mail</a>
+  <a class="go" href="#marcar">Marcar</a>
+</nav>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window&&!reduce){
+    root.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  }
+  d.getElementById('marcar').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,v=function(n){return (f.elements[n].value||'').trim();};
+    var body='Nome: '+v('nome')+'\nTelemóvel: '+v('telefone')+'\nE-mail: '+v('email')+'\nMotivo: '+v('motivo')+'\n\n'+v('mensagem');
+    location.href='mailto:geral@podologia.pt?subject='+encodeURIComponent('Pedido de marcação — '+v('motivo'))+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
