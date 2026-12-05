@@ -1,15 +1,42 @@
 (function(){
   var d=document,root=d.documentElement;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if('IntersectionObserver' in window&&!reduce){
+  if('IntersectionObserver' in window){
     root.classList.add('js');
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:.05});
     d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
   }
 
+  /* cabeçalho transparente sobre a capa + barra de progresso da leitura */
+  var top=d.querySelector('.top'),heroTop=d.querySelector('main>.hero:first-child');
+  if(top){
+    var pr=d.createElement('div');pr.className='prog';top.appendChild(pr);
+    var tick=false;
+    var upd=function(){tick=false;var y=window.scrollY||0,h=root.scrollHeight-innerHeight;
+      pr.style.width=(h>0?Math.min(100,y/h*100):0)+'%';
+      if(heroTop)top.classList.toggle('ontop',y<40&&!(mn&&mn.classList.contains('open')));};
+    window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});
+    upd();
+  }
+
+  /* capa: fotos que se trocam a cada 6 s */
+  var sl=d.getElementById('slides');
+  if(sl){
+    var ss=[].slice.call(sl.querySelectorAll('.s')),dots=[].slice.call(d.querySelectorAll('#dots i')),cap=d.getElementById('slideCap'),k=0;
+    var carrega=function(){ss.forEach(function(p){[].forEach.call(p.querySelectorAll('[data-srcset]'),function(x){x.srcset=x.getAttribute('data-srcset');x.removeAttribute('data-srcset');});var im=p.querySelector('img[data-src]');if(im){im.src=im.getAttribute('data-src');im.removeAttribute('data-src');}});};
+    var passa=function(){var n=(k+1)%ss.length,im=ss[n].querySelector('img');
+      if(!im.complete||!im.naturalWidth){setTimeout(passa,800);return;}
+      ss[k].classList.remove('on');ss[n].classList.add('on');
+      if(dots.length){dots[k].classList.remove('on');void dots[n].offsetWidth;dots[n].classList.add('on');}
+      if(cap){cap.style.opacity=0;setTimeout(function(){cap.textContent=ss[n].getAttribute('data-cap');cap.style.opacity=1;},400);}
+      k=n;};
+    var go=function(){carrega();setInterval(function(){if(!d.hidden)passa();},6000);};
+    if(d.readyState==='complete')go();else window.addEventListener('load',go);
+  }
+
   /* menu do telemóvel */
   var mb=d.getElementById('menuB'),mn=d.getElementById('mnav');
-  if(mb&&mn){mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});}
+  if(mb&&mn){mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');if(o&&top)top.classList.remove('ontop');});}
 
   /* galeria: filtros + ampliação com setas */
   var gal=d.getElementById('gal');

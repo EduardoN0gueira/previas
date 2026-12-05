@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 <link rel="preload" as="image" href="img/capoto-1-m.webp" media="(max-width:760px)"><link rel="preload" as="image" href="img/capoto-1.webp" media="(min-width:761px)">
 </head>
 <body>
@@ -44,10 +44,24 @@
 
 <main id="conteudo">
 <section class="hero" aria-label="Apresentação">
-  <picture>
-    <source media="(max-width:760px)" srcset="img/capoto-1-m.webp">
-    <img src="img/capoto-1.webp" alt="Fachada de prédio com andaimes durante a aplicação de capoto, obra da Ogieg Construction" width="1600" height="1200" fetchpriority="high">
-  </picture>
+  <div class="slides" id="slides">
+    <picture class="s on" data-cap="Obra real · Capoto em Aljezur">
+      <source media="(max-width:760px)" srcset="img/capoto-1-m.webp">
+      <img src="img/capoto-1.webp" alt="Fachada de prédio com andaimes durante a aplicação de capoto, obra da Ogieg Construction" width="1600" height="1200" fetchpriority="high">
+    </picture>
+    <picture class="s" data-cap="Obra real · Moradia de raiz em bloco térmico">
+      <source media="(max-width:760px)" data-srcset="img/raiz-bloco-1-m.webp">
+      <img data-src="img/raiz-bloco-1.webp" alt="Moradia de raiz com paredes em bloco térmico, obra da Ogieg Construction" width="1600" height="900">
+    </picture>
+    <picture class="s" data-cap="Obra real · Recuperação de fachada">
+      <source media="(max-width:760px)" data-srcset="img/fachada-recuperada-m.webp">
+      <img data-src="img/fachada-recuperada.webp" alt="Fachada antiga recuperada e pintada pela Ogieg Construction" width="1280" height="963">
+    </picture>
+    <picture class="s" data-cap="Obra real · Pavimento num terraço">
+      <source media="(max-width:760px)" data-srcset="img/pavimento-4-m.webp">
+      <img data-src="img/pavimento-4.webp" alt="Terraço com pavimento cerâmico acabado de assentar pela Ogieg Construction" width="1600" height="900">
+    </picture>
+  </div>
   <div class="wrap">
     <p class="eyebrow">Construção civil · Portimão, Algarve</p>
     <h1>Construímos, remodelamos e <em>renovamos</em> no Algarve</h1>
@@ -58,16 +72,21 @@
     </div>
     <p class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Orçamento gratuito e sem compromisso.</p>
   </div>
-  <p class="cap">Obra real · Capoto em Aljezur</p>
+  <p class="cap" id="slideCap">Obra real · Capoto em Aljezur</p>
+  <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
 </section>
 
 <div class="facts">
   <ul class="wrap">
-    <li><b>Portimão</b><span>sede no Algarve</span></li>
-    <li><b>Chave-na-mão</b><span>do planeamento à entrega</span></li>
-    <li><b>Bloco térmico</b><span>sistema usado na Alemanha</span></li>
-    <li><b>Prazos e preço</b><span>cumpridos como acordado</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>Portimão</b><span>sede no Algarve</span></div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.8-8.8M16.5 6.5l2.5 2.5M14.5 8.5l2 2"/></svg><div><b>Chave-na-mão</b><span>do planeamento à entrega</span></div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="4" width="8.5" height="6.5" rx=".6"/><rect x="13" y="4" width="8.5" height="6.5" rx=".6"/><rect x="7.7" y="13.5" width="8.5" height="6.5" rx=".6"/></svg><div><b>Bloco térmico</b><span>sistema usado na Alemanha</span></div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2.2"/></svg><div><b>Prazos e preço</b><span>cumpridos como acordado</span></div></li>
   </ul>
+</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="tk"><span>Construção de raiz</span><span>Remodelação total</span><span>Bloco térmico</span><span>Capoto e fachadas</span><span>Pavimentos</span><span>Trabalhos em altura</span><span>Limpezas</span><span>Construção de raiz</span><span>Remodelação total</span><span>Bloco térmico</span><span>Capoto e fachadas</span><span>Pavimentos</span><span>Trabalhos em altura</span><span>Limpezas</span></div>
 </div>
 
 <section class="sec" id="servicos">
@@ -167,13 +186,15 @@
         <p class="kicker rv">Obras</p>
         <h2 class="rv">Fotografias reais das nossas obras</h2>
       </div>
-      <a class="btn btn-dark rv" href="obras.html">Ver a galeria</a>
+      <a class="btn btn-dark rv" href="obras.html">Ver as 50 fotografias</a>
     </div>
-    <div class="strip">
-      <img class="rv" src="img/bloco-6-m.webp" alt="Paredes em bloco térmico com armaduras dos pilares" loading="lazy" width="820" height="461">
-      <img class="rv" src="img/remo-wc-m.webp" alt="Casa de banho remodelada com duche e móvel novo" loading="lazy" width="688" height="864">
-      <img class="rv" src="img/pavimento-1-m.webp" alt="Terraço com pavimento cerâmico e muretes" loading="lazy" width="820" height="461">
-      <img class="rv" src="img/altura-3-m.webp" alt="Técnico em cobertura a preparar trabalho em altura com cordas" loading="lazy" width="478" height="864">
+    <div class="bento">
+      <a class="b1 rv" href="obras.html"><img src="img/raiz-bloco-1-m.webp" alt="Moradia de raiz com paredes em bloco térmico" loading="lazy" width="820" height="462"><span>Obra de raiz em bloco térmico</span></a>
+      <a class="b2 rv" href="obras.html"><img src="img/armadura-1-m.webp" alt="Trabalhador junto às armaduras de aço em obra" loading="lazy"><span>Armaduras</span></a>
+      <a class="b3 rv" href="obras.html"><img src="img/remo-wc-m.webp" alt="Casa de banho remodelada com duche e móvel novo" loading="lazy" width="688" height="864"><span>Casa de banho</span></a>
+      <a class="b4 rv" href="obras.html"><img src="img/terraco-1-m.webp" alt="Ladrilhadores a assentar pavimento cerâmico num terraço" loading="lazy"><span>Pavimento exterior</span></a>
+      <a class="b5 rv" href="obras.html"><img src="img/fachada-recuperada-m.webp" alt="Fachada antiga recuperada e pintada" loading="lazy"><span>Fachada recuperada</span></a>
+      <a class="b6 rv" href="obras.html"><img src="img/altura-3-m.webp" alt="Técnico em cobertura a preparar trabalho em altura com cordas" loading="lazy" width="478" height="864"><span>Trabalho em altura</span></a>
     </div>
   </div>
 </section>
@@ -230,6 +251,6 @@
   <a href="https://wa.me/351911866550" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
   <a class="go" href="contactos.html#orcamento">Orçamento</a>
 </nav>
-<script src="assets/site.js?v=2"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>
