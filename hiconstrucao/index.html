@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HI Construção | Construção civil em Santa Maria da Feira</title>
+<meta name="description" content="HI Construção, empresa de construção civil em Rio Meão, Santa Maria da Feira. Construção de moradias, remodelações e reabilitação de edifícios em Aveiro e Porto.">
+<meta name="robots" content="noindex">
+<style>
+:root{--preto:#111214;--grafite:#1c1e22;--ouro:#d9a62e;--ouro2:#f1c75b;--suave:#6b6f78;--fundo:#f5f3ef;--raio:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--preto);background:#fff;line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(17,18,20,.96);color:#fff;border-bottom:1px solid #2a2c31}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:1px}
+.marca i{font-style:normal;display:grid;place-items:center;width:42px;height:42px;border:2px solid var(--ouro);color:var(--ouro);font-size:18px;border-radius:6px}
+.marca span{font-size:17px}
+.nav nav{display:flex;gap:24px;font-weight:600;font-size:15px}
+.nav nav a{text-decoration:none;color:#c9ccd3}
+.nav nav a:hover{color:var(--ouro2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--ouro);color:var(--preto)}
+.btn-l{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-v{background:#25a244;color:#fff}
+.hero{background:radial-gradient(circle at 80% 20%,#2b2d33 0%,var(--preto) 60%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding:80px 0}
+.tag{display:inline-block;color:var(--ouro2);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.4px}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p{font-size:19px;color:#c9ccd3;margin:20px 0 28px}
+.hero figure{position:relative}
+.hero figure img{border-radius:20px;width:100%;aspect-ratio:7/8;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.hero figcaption{position:absolute;left:18px;bottom:18px;background:var(--ouro);color:var(--preto);font-weight:700;padding:8px 14px;border-radius:8px;font-size:14px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.areas{background:var(--ouro);color:var(--preto)}
+.areas .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:24px 0;font-weight:700;text-align:center}
+section{padding:88px 0}
+.alt{background:var(--fundo)}
+.kicker{color:#a87b12;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:13px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px}
+.lead{color:var(--suave);max-width:780px;font-size:18px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.duas p{color:var(--suave);margin-bottom:14px}
+.duas img{border-radius:var(--raio);width:100%;box-shadow:0 20px 50px rgba(0,0,0,.15)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.box{background:#fff;border-radius:var(--raio);padding:30px;border-top:4px solid var(--ouro);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.box h3{font-size:21px;margin-bottom:10px}
+.box p{color:var(--suave);font-size:16px}
+.servicos{columns:2;column-gap:40px;margin-top:30px;list-style:none}
+.servicos li{break-inside:avoid;padding:12px 0 12px 34px;border-bottom:1px solid #e6e1d6;position:relative;font-weight:600}
+.servicos li::before{content:"";position:absolute;left:0;top:17px;width:18px;height:18px;border-radius:4px;background:var(--ouro)}
+.obras{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px}
+.obras figure{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.obras img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.obras figcaption{padding:14px 18px;font-weight:600;font-size:15px}
+.equipa{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.pessoa{background:var(--grafite);color:#fff;border-radius:var(--raio);padding:30px}
+.pessoa b{font-size:21px;display:block}
+.pessoa small{color:var(--ouro2);font-weight:700;display:block;margin-bottom:10px}
+.pessoa p{color:#c4c7ce;font-size:16px}
+.cta{background:var(--preto);color:#fff;border-radius:26px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.cta p{color:#c4c7ce;margin-top:10px}
+.contactos{display:grid;gap:14px}
+.ct{background:var(--grafite);border:1px solid #33363c;border-radius:14px;padding:16px 20px;text-decoration:none;display:block}
+.ct small{display:block;color:#9ea2ab;font-size:13px}
+.ct b{font-size:18px;word-break:break-word}
+footer{background:var(--preto);color:#9ea2ab;padding:44px 0 110px;font-size:15px;border-top:1px solid #2a2c31}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.aviso{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);width:100%;font-size:14px;color:#80848c}
+.barra{display:none}
+@media (max-width:980px){
+ .nav nav{display:none}
+ .hero .wrap,.duas,.cta{grid-template-columns:1fr}
+ .hero figure img{aspect-ratio:4/3}
+ .tres{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ section{padding:62px 0}
+ .nav .btn{display:none}
+ .hero .wrap{padding:50px 0}
+ .areas .wrap{grid-template-columns:1fr;gap:6px;padding:18px 0}
+ .tres,.obras,.equipa{grid-template-columns:1fr}
+ .servicos{columns:1}
+ .cta{padding:30px 22px}
+ .acoes .btn{flex:1 1 100%}
+ .barra{display:grid;grid-template-columns:repeat(2,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--preto);border-top:1px solid #33363c}
+ .barra a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 12px;font-size:13px;font-weight:700;text-decoration:none;color:#fff}
+ .barra a span{font-size:20px;line-height:1}
+ .barra a:first-child{background:var(--ouro);color:var(--preto)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="marca" href="#topo"><i>HI</i><span>CONSTRUÇÃO</span></a>
+  <nav aria-label="Menu"><a href="#empresa">Quem somos</a><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#orcamento">Contactos</a></nav>
+  <a class="btn btn-o" href="#orcamento">Pedir orçamento</a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero" style="padding:0">
+ <div class="wrap">
+  <div>
+   <span class="tag">Construção Civil · Remodelações · Reabilitação de Edifícios</span>
+   <h1>Construímos confiança. <em>Concretizamos projetos.</em></h1>
+   <p>A HI Construção é uma empresa de construção civil sediada em Rio Meão, no concelho de Santa Maria da Feira, especializada em construção de moradias, remodelações e reabilitação de edifícios nos distritos de Aveiro e Porto.</p>
+   <div class="acoes">
+    <a class="btn btn-o" href="#orcamento">Peça o seu orçamento</a>
+    <a class="btn btn-l" href="tel:+351937888284">Ligar 937 888 284</a>
+   </div>
+  </div>
+  <figure>
+   <img src="img/interior-depois.webp" alt="Interior remodelado pela HI Construção, com escada em madeira" width="700" height="799">
+   <figcaption>Remodelação concluída</figcaption>
+  </figure>
+ </div>
+</section>
+
+<div class="areas"><div class="wrap"><span>Santa Maria da Feira</span><span>Distrito de Aveiro</span><span>Distrito do Porto</span></div></div>
+
+<section id="empresa">
+ <div class="wrap duas">
+  <div>
+   <span class="kicker">Quem somos</span>
+   <h2>Cada imóvel tem um potencial único</h2>
+   <p>A empresa Horas Inigualáveis Construção Lda nasce em setembro de 2021, em Santa Maria da Feira, com o objetivo de prestar serviços de excelência na área da Construção Civil, assentes em rigor técnico, qualidade de execução e compromisso com o cliente.</p>
+   <p>Asseguramos o acompanhamento técnico e a organização de cada obra, desde o planeamento inicial até aos acabamentos finais. A organização, o planeamento e a transparência são pilares fundamentais da HI Construção.</p>
+  </div>
+  <img src="img/fachada-capoto.webp" alt="Reabilitação de fachada com sistema ETICS (capoto): antes, em obra e depois" width="900" height="600" loading="lazy">
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <span class="kicker">Três áreas complementares</span>
+  <h2>Construção e remodelação chave na mão</h2>
+  <p class="lead">Centralize a execução dos trabalhos numa única empresa: do planeamento e coordenação das diferentes especialidades até à execução da obra e aos acabamentos finais.</p>
+  <div class="tres">
+   <div class="box"><h3>Construção Civil</h3><p>Projetos de construção de raiz, seguindo o conceito "Chave na Mão", com acompanhamento completo desde o início até à entrega final da obra.</p></div>
+   <div class="box"><h3>Remodelações</h3><p>Remodelações completas de habitações, apartamentos, moradias e espaços comerciais, combinando funcionalidade, estética e inovação.</p></div>
+   <div class="box"><h3>Reconstrução e Reabilitação Urbana</h3><p>Reabilitação de edifícios antigos e recuperação de telhados, coberturas, fachadas, prédios e estruturas antigas.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="servicos">
+ <div class="wrap">
+  <span class="kicker">Os nossos serviços</span>
+  <h2>Construção civil e remodelações em Santa Maria da Feira</h2>
+  <ul class="servicos">
+   <li>Construção de moradias de raiz</li>
+   <li>Remodelações gerais e parciais de habitações</li>
+   <li>Reabilitação de edifícios e fachadas</li>
+   <li>Aplicação de sistemas ETICS (capoto)</li>
+   <li>Construção e recuperação de telhados e coberturas</li>
+   <li>Execução de alvenarias e rebocos projetados</li>
+   <li>Pinturas interiores e exteriores</li>
+   <li>Assentamento de pavimentos e revestimentos</li>
+   <li>Remodelação de cozinhas e casas de banho</li>
+   <li>Trabalhos de construção e arranjos exteriores</li>
+   <li>Construção e remodelação chave na mão</li>
+  </ul>
+ </div>
+</section>
+
+<section id="obras" class="alt">
+ <div class="wrap">
+  <span class="kicker">Obras</span>
+  <h2>Antes e depois</h2>
+  <div class="obras">
+   <figure><img src="img/interior-antes-depois.webp" alt="Remodelação interior, antes e depois" width="900" height="600" loading="lazy"><figcaption>Remodelação interior</figcaption></figure>
+   <figure><img src="img/telhado-antes-depois.webp" alt="Recuperação de telhado, antes e depois" width="900" height="600" loading="lazy"><figcaption>Recuperação de telhado e cobertura</figcaption></figure>
+  </div>
+  <div class="equipa">
+   <div class="pessoa"><b>João Quinta</b><small>Sócio-gerente</small><p>Responsável pela área de gestão e desenvolvimento de projetos, com acompanhamento direto das obras.</p></div>
+   <div class="pessoa"><b>Carlos Silva</b><small>Sócio-gerente</small><p>Responsável pela coordenação operacional das obras, pela gestão das equipas em obra e pelo cumprimento dos prazos estabelecidos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="orcamento">
+ <div class="wrap">
+  <div class="cta">
+   <div>
+    <span class="kicker" style="color:var(--ouro2)">Peça o seu orçamento</span>
+    <h2>Pretende construir ou remodelar?</h2>
+    <p>Pretende construir uma moradia, remodelar a sua habitação ou reabilitar um imóvel? Apresente-nos o seu projeto. A nossa equipa está disponível para analisar as suas necessidades e apresentar uma proposta adequada aos trabalhos pretendidos.</p>
+   </div>
+   <div class="contactos">
+    <a class="ct" href="tel:+351937888284"><small>Telefone</small><b>937 888 284</b></a>
+    <a class="ct" href="mailto:geral.hi@hotmail.com?subject=Pedido%20de%20or%C3%A7amento"><small>E-mail</small><b>geral.hi@hotmail.com</b></a>
+    <div class="ct"><small>Áreas de atuação</small><b>Santa Maria da Feira, Aveiro e Porto</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong style="color:#fff">HI Construção</strong><br>Horas Inigualáveis Construção Lda · Rio Meão, Santa Maria da Feira</div>
+  <div><a href="tel:+351937888284">937 888 284</a><br><a href="mailto:geral.hi@hotmail.com">geral.hi@hotmail.com</a></div>
+  <p class="aviso">Prévia de demonstração feita por Eduardo Nogueira — não é o site oficial.</p>
+ </div>
+</footer>
+
+<nav class="barra" aria-label="Contacto rápido">
+ <a href="tel:+351937888284"><span>&#9742;</span>Ligar</a>
+ <a href="mailto:geral.hi@hotmail.com?subject=Pedido%20de%20or%C3%A7amento"><span>@</span>E-mail</a>
+</nav>
+</body>
+</html>

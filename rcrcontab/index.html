@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RCR Contabilidade | Contabilidade para PMEs e Startups em Matosinhos</title>
+<meta name="description" content="Empresa de contabilidade com serviços para PMEs e Startups, com mais de 30 anos de experiência, rigor, transparência e proximidade.">
+<meta name="robots" content="noindex">
+<style>
+:root{--escuro:#06163a;--azul:#0d3885;--vivo:#3764eb;--lima:#c4d600;--suave:#5a6478;--fundo:#f3f5fa;--raio:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--escuro);background:#fff;line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.topo-info{background:var(--escuro);color:#c9d3ea;font-size:14px}
+.topo-info .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px 0;flex-wrap:wrap}
+.topo-info a{color:#fff;text-decoration:none;font-weight:600}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid #e5e9f2}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.nav img{height:36px;width:auto}
+.nav nav{display:flex;gap:24px;font-weight:600;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--suave)}
+.nav nav a:hover{color:var(--vivo)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--vivo);color:#fff}
+.btn-l{background:var(--lima);color:var(--escuro)}
+.btn-o{border-color:rgba(255,255,255,.7);color:#fff}
+.hero{background:linear-gradient(120deg,var(--escuro) 0%,var(--azul) 60%,#1f4fc9 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center;padding:80px 0}
+.tag{display:inline-block;background:rgba(196,214,0,.16);border:1px solid rgba(196,214,0,.6);color:#e9f37a;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:18px}
+.hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.1;letter-spacing:-.4px}
+.hero p{font-size:19px;color:#d6def3;margin:18px 0 28px}
+.hero img{border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);width:100%;aspect-ratio:3/2;object-fit:cover}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.numeros{background:#fff;border-bottom:1px solid #e5e9f2}
+.numeros .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:34px 0;text-align:center}
+.numeros b{display:block;font-size:40px;color:var(--vivo);line-height:1.1}
+.numeros span{color:var(--suave);font-size:15px}
+section{padding:88px 0}
+.alt{background:var(--fundo)}
+.kicker{color:var(--vivo);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:13px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:8px 0 16px;letter-spacing:-.3px}
+.lead{color:var(--suave);max-width:780px;font-size:18px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.box{background:#fff;border-radius:var(--raio);padding:30px;box-shadow:0 10px 30px rgba(6,22,58,.07);display:flex;flex-direction:column}
+.box h3{font-size:21px;margin-bottom:10px}
+.box p{color:var(--suave);font-size:16px;flex:1}
+.box .n{width:44px;height:44px;border-radius:12px;background:var(--lima);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.item{background:#fff;border-radius:14px;padding:22px;border:1px solid #e3e8f2}
+.item h3{font-size:17px;margin-bottom:6px;color:var(--azul)}
+.item p{color:var(--suave);font-size:15px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.duas img{border-radius:var(--raio);width:100%;aspect-ratio:3/2;object-fit:cover;box-shadow:0 20px 50px rgba(6,22,58,.15)}
+.duas p{color:var(--suave);margin-bottom:14px}
+.setores{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.setores span{background:#fff;border:1px solid #d9e0ee;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.depo{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.dp{background:#fff;border-radius:var(--raio);padding:28px;border-left:5px solid var(--lima);box-shadow:0 10px 30px rgba(6,22,58,.06)}
+.dp q{display:block;font-size:18px;font-weight:600;margin-bottom:10px;quotes:"\201C" "\201D"}
+.dp p{color:var(--suave);font-size:15px;margin-bottom:12px}
+.dp b{color:var(--azul);font-size:15px}
+.cta{background:linear-gradient(120deg,var(--azul),var(--vivo));color:#fff;border-radius:26px;padding:54px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.cta p{color:#dbe5fb;margin:10px 0 0}
+.contactos{display:grid;gap:14px}
+.ct{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:16px 20px;text-decoration:none;display:block}
+.ct small{display:block;color:#c8d5f5;font-size:13px}
+.ct b{font-size:18px;word-break:break-word}
+footer{background:var(--escuro);color:#aab6d1;padding:44px 0 110px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.aviso{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);width:100%;font-size:14px;color:#8794b3}
+.barra{display:none}
+@media (max-width:980px){
+ .nav nav{display:none}
+ .hero .wrap,.duas,.cta{grid-template-columns:1fr}
+ .tres,.depo{grid-template-columns:1fr 1fr}
+ .grade{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ section{padding:62px 0}
+ .topo-info{display:none}
+ .nav .btn{display:none}
+ .hero .wrap{padding:52px 0}
+ .numeros .wrap{grid-template-columns:1fr;gap:14px}
+ .tres,.depo,.grade{grid-template-columns:1fr}
+ .cta{padding:30px 22px}
+ .acoes .btn{flex:1 1 100%}
+ .barra{display:grid;grid-template-columns:repeat(2,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid #dde3ee;box-shadow:0 -6px 20px rgba(6,22,58,.12)}
+ .barra a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 12px;font-size:13px;font-weight:700;text-decoration:none}
+ .barra a span{font-size:20px;line-height:1}
+ .barra a:first-child{background:var(--vivo);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="topo-info"><div class="wrap"><span>RCR Contabilidade, há + de 30 anos · Seg - Sex / 08:30 - 17:00</span><span><a href="tel:+351229397656">+351 229 397 656</a> · <a href="mailto:geral@rcrcontabilidade.pt">geral@rcrcontabilidade.pt</a></span></div></div>
+<header>
+ <div class="wrap nav">
+  <a href="#topo" aria-label="RCR Contabilidade"><img src="img/logo.webp" alt="RCR Contabilidade" width="600" height="121"></a>
+  <nav aria-label="Menu"><a href="#servicos">Contabilidade</a><a href="#porque">Porquê a RCR</a><a href="#setores">Setores</a><a href="#testemunhos">Testemunhos</a><a href="#contactos">Contactos</a></nav>
+  <a class="btn btn-p" href="#contactos">Fale connosco</a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero" style="padding:0">
+ <div class="wrap">
+  <div>
+   <span class="tag">Contabilidade em Matosinhos · clientes em todo o país</span>
+   <h1>Serviços de Contabilidade que funcionam!</h1>
+   <p>Somos uma empresa de serviços de contabilidade e soluções de gestão para PMEs e Startups. Com mais de 30 anos de experiência, fazemos da contabilidade uma ferramenta de gestão para a sua empresa e para o crescimento do seu negócio.</p>
+   <div class="acoes">
+    <a class="btn btn-l" href="tel:+351229397656">Ligar 229 397 656</a>
+    <a class="btn btn-o" href="mailto:geral@rcrcontabilidade.pt?subject=Pedido%20de%20reuni%C3%A3o">Agendar reunião por e-mail</a>
+   </div>
+  </div>
+  <img src="img/escritorio.webp" alt="Equipa da RCR Contabilidade em reunião" width="1024" height="683">
+ </div>
+</section>
+
+<div class="numeros">
+ <div class="wrap">
+  <div><b>200+</b><span>Clientes de contabilidade</span></div>
+  <div><b>12</b><span>Contabilistas certificados</span></div>
+  <div><b>25+</b><span>Cidades de atuação. Continente e Ilhas</span></div>
+ </div>
+</div>
+
+<section id="servicos">
+ <div class="wrap">
+  <span class="kicker">As nossas soluções</span>
+  <h2>Contabilidade à sua (verdadeira) medida</h2>
+  <p class="lead">Fale connosco, agende a sua reunião e saiba porque os nossos clientes nos recomendam, com total confiança no nosso rigor e proximidade.</p>
+  <div class="tres">
+   <div class="box"><div class="n">01</div><h3>Criação de Empresa</h3><p>Se quer criar uma empresa, fale connosco. Garantimos um arranque sólido e sustentável com assessoria especializada e acompanhamento próximo.</p></div>
+   <div class="box"><div class="n">02</div><h3>Mudar de Contabilista</h3><p>Se mudar de contabilista ou empresa de contabilidade o está a preocupar, fale ainda hoje connosco. Mudar é um processo simples e eficaz.</p></div>
+   <div class="box"><div class="n">03</div><h3>Contabilidade Online</h3><p>A nossa solução de contabilidade online simplifica processos, poupa-lhe tempo, gere melhor as despesas e ajuda na gestão do seu negócio.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="porque" class="alt">
+ <div class="wrap">
+  <span class="kicker">Porquê a RCR Contabilidade?</span>
+  <h2>A contabilidade como ferramenta de gestão</h2>
+  <div class="grade">
+   <div class="item"><h3>Contabilidade para PMEs</h3><p>Soluções pensadas para resolver os problemas típicos das pequenas e médias empresas portuguesas de forma simples e acessível.</p></div>
+   <div class="item"><h3>Contabilidade Sectorial</h3><p>Adequamos o preço, o serviço e as soluções à área onde a sua empresa se insere.</p></div>
+   <div class="item"><h3>Relatórios Financeiros Mensais</h3><p>Informação útil, sempre atualizada, para apoiar o processo de decisão.</p></div>
+   <div class="item"><h3>Contabilidade de Proximidade</h3><p>Lado a lado para que nada falhe nas obrigações fiscais. Enviamos notificações por SMS (alertas).</p></div>
+   <div class="item"><h3>Software de Gestão Comercial</h3><p>Uma visão integrada das principais áreas da sua empresa: vendas, stocks e compras.</p></div>
+   <div class="item"><h3>Acessível 24 horas por dia</h3><p>A sua contabilidade está acessível on-line para qualquer consulta ou exigência documental.</p></div>
+   <div class="item"><h3>Qualidade de Gestão</h3><p>Monitorizamos KPI's e implementamos sistemas de medição da performance da empresa.</p></div>
+   <div class="item"><h3>30 anos de experiência</h3><p>Fruto da nossa abertura, proximidade e rigor junto dos nossos clientes.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="setores">
+ <div class="wrap duas">
+  <img src="img/organizada.webp" alt="Equipa da RCR Contabilidade no escritório de Matosinhos" width="900" height="600" loading="lazy">
+  <div>
+   <span class="kicker">Setores</span>
+   <h2>Uma empresa portuguesa de contabilidade, em Matosinhos</h2>
+   <p>Com clientes de contabilidade espalhados por Portugal, de norte a sul, e estrangeiro. A contabilidade não é uma obrigação, é um ativo de enorme valor para a sua empresa. Investir no (bom) contabilista é fundamental.</p>
+   <div class="setores"><span>Comércio</span><span>Construção</span><span>Educação</span><span>Hotelaria</span><span>Imobiliário</span><span>Indústria</span><span>Restauração</span><span>Saúde</span><span>Serviços</span><span>Startups</span><span>Transportes</span><span>Turismo</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="testemunhos" class="alt">
+ <div class="wrap">
+  <span class="kicker">Testemunhos</span>
+  <h2>Interessa-nos o que pensam dos nossos serviços</h2>
+  <div class="depo">
+   <div class="dp"><q>Ser cliente da RCR há praticamente 30 anos diz tudo</q><b>Francisco Pereira</b></div>
+   <div class="dp"><q>Trabalho com a RCR desde 2006</q><p>Nunca vou esquecer o papel fundamental que teve no arranque da minha empresa.</p><b>Cristina Pinhão</b></div>
+   <div class="dp"><q>Eficiência e Segurança</q><p>A RCR transmite eficiência e segurança no apoio à gestão da minha empresa.</p><b>Dulce Nogueira</b></div>
+  </div>
+ </div>
+</section>
+
+<section id="contactos">
+ <div class="wrap">
+  <div class="cta">
+   <div>
+    <h2>Quer saber quanto poderá custar a sua avença de contabilidade?</h2>
+    <p>Fale connosco! Somos uma empresa especializada em serviços de contabilidade para pequenas e médias empresas. Acreditamos em Rigor, Proximidade e Serviço de Excelência.</p>
+   </div>
+   <div class="contactos">
+    <a class="ct" href="tel:+351229397656"><small>Telefone (chamada para rede fixa nacional)</small><b>+351 229 397 656</b></a>
+    <a class="ct" href="tel:+351229397650"><small>Telefone</small><b>+351 229 397 650</b></a>
+    <a class="ct" href="mailto:geral@rcrcontabilidade.pt"><small>E-mail</small><b>geral@rcrcontabilidade.pt</b></a>
+    <div class="ct"><small>Morada · Seg - Sex / 08:30 - 17:00</small><b>Rua Dr. Afonso Cordeiro, nº 679, 1º C, 4450-007 Matosinhos</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong style="color:#fff">RCR Contabilidade</strong><br>Rua Dr. Afonso Cordeiro, nº 679, 1º C, 4450-007 Matosinhos</div>
+  <div><a href="tel:+351229397656">+351 229 397 656</a><br><a href="mailto:geral@rcrcontabilidade.pt">geral@rcrcontabilidade.pt</a></div>
+  <p class="aviso">Prévia de demonstração feita por Eduardo Nogueira — não é o site oficial.</p>
+ </div>
+</footer>
+
+<nav class="barra" aria-label="Contacto rápido">
+ <a href="tel:+351229397656"><span>&#9742;</span>Ligar</a>
+ <a href="mailto:geral@rcrcontabilidade.pt?subject=Pedido%20de%20reuni%C3%A3o"><span>@</span>E-mail</a>
+</nav>
+</body>
+</html>
