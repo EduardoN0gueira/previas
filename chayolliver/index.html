@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+<html lang="pt-BR" data-lang="pt">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -398,7 +398,7 @@ footer .nota{font-size:12px;color:rgba(255,255,255,.4)}
 (function(){
   var WA = '19788044871';
   var html = document.documentElement;
-  var lang = (new URLSearchParams(location.search).get('lang')) || ((navigator.language||'').toLowerCase().indexOf('pt')===0 ? 'pt' : 'en');
+  var lang = (new URLSearchParams(location.search).get('lang')) || 'pt'; // prévia para a Chay: abre em português; o botão EN mostra a versão para clientes americanos
   function setLang(l){ lang = l; html.setAttribute('data-lang', l); html.lang = l==='pt'?'pt-BR':'en';
     document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.l===l); });
     resumo(); }
