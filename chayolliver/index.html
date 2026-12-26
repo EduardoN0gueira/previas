@@ -1,493 +1,84 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-lang="pt">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>Chay &amp; Olliver Clean · Lowell, MA</title>
-<meta name="description" content="Limpeza residencial e comercial de alto padrão em Lowell e região. Você chega em casa e só aproveita.">
-<meta property="og:title" content="Chay &amp; Olliver Clean · Lowell, MA">
-<meta property="og:description" content="Limpeza residencial e comercial de alto padrão em Lowell e região.">
-<meta property="og:image" content="https://eduardon0gueira.github.io/previas/chayolliver/img/og.png">
-<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<title>Esta prévia expirou · Nogueira Digital</title>
 <meta name="theme-color" content="#0c0b0b">
-<link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!--
+  Página que fica no lugar de uma prévia apagada (previas-publicadas/<slug>/index.html).
+  Sem imagens. Idioma pelo navegador: pt-PT para quem está em Portugal, pt-BR para o resto.
+  Para testar: ?lang=pt-PT ou ?lang=pt-BR no fim do endereço.
+-->
 <style>
-:root{
-  --ink:#0c0b0b; --ink2:#161414; --line:rgba(255,255,255,.09);
-  --cream:#fbf7f2; --paper:#fffdfa; --text:#1b1716; --muted:#6f6763;
-  --red:#ff3b1f; --red2:#e02a00; --glow:rgba(255,59,31,.35);
-  --r:22px; --pad:clamp(20px,5vw,40px);
-  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-}
+:root{--ink:#0c0b0b;--a:#0071e3;--a-rgb:0,113,227;--a-light:#4d9dff;--wa:#25d366;--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-html,body{overflow-x:hidden}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:hidden;height:100%}
 @supports(overflow:clip){html,body{overflow-x:clip}}
-body{font-family:var(--sans);color:var(--text);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
+body{font-family:var(--sans);color:#fff;background:radial-gradient(120% 80% at 80% 0%,#0d1a2b 0%,var(--ink) 55%);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100%;display:flex;flex-direction:column}
 a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-html[data-lang="en"] [lang="pt"], html[data-lang="pt"] [lang="en"]{display:none!important}
-.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
-
-/* topo */
-.top{position:fixed;inset:0 0 auto;z-index:40;transition:background .35s,backdrop-filter .35s,border-color .35s;border-bottom:1px solid transparent}
-.top.solid{background:rgba(12,11,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff}
-.brand .logo{width:40px;height:40px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
-.brand .logo img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
-.brand b{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.2px}
-.brand small{display:block;font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.12em;text-transform:uppercase;margin-top:-2px}
-.tools{display:flex;align-items:center;gap:8px}
-.lang{display:flex;border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:3px}
-.lang button{font-size:12px;font-weight:600;letter-spacing:.06em;color:rgba(255,255,255,.6);padding:6px 10px;border-radius:99px}
-.lang button.on{background:#fff;color:var(--ink)}
-.top .wa{display:none}
-@media(min-width:760px){.top .wa{display:inline-flex}}
-
-/* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:99px;font-weight:600;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:active{transform:scale(.97)}
-.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 30px -8px var(--glow)}
-.btn-red:hover{box-shadow:0 14px 38px -8px var(--glow);transform:translateY(-1px)}
-.btn-ghost{color:#fff;border:1px solid rgba(255,255,255,.25)}
-.btn-ghost:hover{background:rgba(255,255,255,.06)}
-.btn-small{height:40px;padding:0 16px;font-size:14px}
-.btn svg{width:20px;height:20px;flex:none}
-
-/* hero */
-.hero{position:relative;background:radial-gradient(120% 80% at 80% 0%,#2a1512 0%,var(--ink) 55%);color:#fff;padding:120px 0 72px;overflow:hidden}
-.hero:before{content:"";position:absolute;width:min(520px,90vw);height:min(520px,90vw);right:-28vw;top:-90px;opacity:.75;border-radius:50%;border:2px solid rgba(255,59,31,.35);box-shadow:0 0 120px var(--glow) inset}
-.hero .wrap{position:relative;z-index:1;display:grid;gap:40px}
-@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}.hero{padding:150px 0 110px}}
+body:before{content:"";position:fixed;width:min(460px,86vw);height:min(460px,86vw);right:-26vw;top:-90px;opacity:.7;border-radius:50%;border:2px solid rgba(var(--a-rgb),.35);box-shadow:0 0 110px rgba(var(--a-rgb),.3) inset;pointer-events:none}
+main{position:relative;flex:1;display:flex;align-items:center;padding:96px clamp(20px,5vw,40px) 48px}
+.box{max-width:560px;margin:0 auto;width:100%}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red)}
-h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,10.5vw,74px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 18px}
-h1 em{font-style:italic;color:var(--red)}
-.lead{font-size:clamp(16px,4.2vw,19px);color:rgba(255,255,255,.75);max-width:34ch}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.ctas .btn{flex:1 1 210px}
-@media(min-width:900px){.ctas .btn{flex:0 0 auto}}
-.facts{display:flex;gap:22px;margin-top:30px;color:rgba(255,255,255,.6);font-size:13px;flex-wrap:wrap}
-.facts span{display:flex;align-items:center;gap:7px}
-.facts svg{width:16px;height:16px;color:var(--red)}
-
-/* cartão de limpar */
-.wipe{position:relative;border-radius:28px;aspect-ratio:4/3.3;overflow:hidden;background:linear-gradient(150deg,#fff 0%,#f4eee8 100%);box-shadow:0 30px 80px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);user-select:none;-webkit-user-select:none}
-.wipe .shine{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--ink)}
-.wipe .shine .ring{width:min(46%,190px);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 18px 40px -12px rgba(0,0,0,.35)}
-.wipe .shine .ring img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
-.wipe .shine strong{font-family:var(--serif);font-weight:500;font-size:clamp(26px,7vw,38px);margin-top:18px;letter-spacing:-.01em}
-.wipe .shine p{color:var(--muted);font-size:14px;margin-top:4px}
-.wipe canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .8s}
-.wipe canvas.gone{opacity:0;pointer-events:none}
-.wipe .hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(12,11,11,.82);color:#fff;font-size:13px;font-weight:500;padding:9px 15px;border-radius:99px;white-space:nowrap;pointer-events:none;transition:opacity .4s;display:flex;align-items:center;gap:7px}
-.wipe .hint.hide{opacity:0}
-.spark{position:absolute;pointer-events:none;color:var(--red);animation:pop 1.1s ease-out forwards}
-@keyframes pop{0%{transform:scale(0) rotate(0);opacity:1}70%{opacity:1}100%{transform:scale(1.25) rotate(90deg) translateY(-18px);opacity:0}}
-.twinkle{position:absolute;color:#fff;opacity:.0;animation:tw 3.6s ease-in-out infinite}
-@keyframes tw{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.9;transform:scale(1)}}
-
-/* secções */
-section{padding:clamp(70px,12vw,120px) 0}
-.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red2);font-weight:600}
-h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,7.6vw,52px);line-height:1.06;letter-spacing:-.02em;margin:12px 0 14px}
-.sub{color:var(--muted);font-size:17px;max-width:46ch}
-
-.services{display:grid;gap:14px;margin-top:38px}
-@media(min-width:720px){.services{grid-template-columns:repeat(2,1fr);gap:18px}}
-.svc{position:relative;background:var(--paper);border-radius:var(--r);padding:26px 24px 24px;border:1px solid #efe7df;overflow:hidden;transition:transform .3s,box-shadow .3s}
-.svc:hover{transform:translateY(-3px);box-shadow:0 24px 50px -28px rgba(60,20,10,.35)}
-.svc .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#fff1ec;color:var(--red2);margin-bottom:18px}
-.svc .ic svg{width:26px;height:26px}
-.svc h3{font-family:var(--serif);font-weight:600;font-size:23px;letter-spacing:-.01em}
-.svc p{color:var(--muted);margin-top:6px;font-size:15.5px}
-.svc.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
-.svc.dark p{color:rgba(255,255,255,.65)}
-.svc.dark .ic{background:rgba(255,59,31,.14);color:var(--red)}
-.svc .q{font-family:var(--serif);font-style:italic;font-size:15px;margin-top:14px;color:var(--red2)}
-.svc.dark .q{color:var(--red)}
-
-/* como funciona */
-.how{background:var(--ink);color:#fff}
-.how .sub{color:rgba(255,255,255,.62)}
-.steps{display:grid;gap:12px;margin-top:38px;counter-reset:s}
-@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr);gap:18px}}
-.step{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.04),transparent)}
-.step:before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:38px;color:var(--red);display:block;line-height:1;margin-bottom:14px}
-.step h3{font-size:18px;font-weight:600}
-.step p{color:rgba(255,255,255,.62);font-size:15px;margin-top:6px}
-
-/* orçamento */
-.quote .box{margin-top:34px;display:grid;gap:18px}
-.quote .box>*,.two>*{min-width:0}
-@media(min-width:900px){.quote .box{grid-template-columns:1.15fr .85fr;align-items:start}}
-.card{background:var(--paper);border:1px solid #efe7df;border-radius:26px;padding:clamp(20px,5vw,32px)}
-.field{margin-bottom:22px}
-.field label,.field .lbl{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#f4ede6;padding:5px;border-radius:16px}
-.seg button{height:48px;border-radius:12px;font-weight:600;color:var(--muted);transition:background .2s,color .2s,box-shadow .2s}
-.seg button.on{background:#fff;color:var(--ink);box-shadow:0 4px 14px -6px rgba(0,0,0,.25)}
-.counters{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:560px){.counters{grid-template-columns:1fr 1fr}}
-.counter{display:flex;align-items:center;justify-content:space-between;border:1px solid #eadfd5;border-radius:16px;padding:8px 8px 8px 16px;background:#fff}
-.counter span{font-size:14px;color:var(--muted)}
-.counter b{font-size:18px;min-width:26px;text-align:center}
-.counter .ctl{display:flex;align-items:center;gap:4px}
-.counter button{width:36px;height:36px;border-radius:12px;background:#f4ede6;font-size:20px;line-height:1;display:grid;place-items:center}
-.counter button:active{background:#eadfd5}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{height:42px;padding:0 16px;border-radius:99px;border:1px solid #eadfd5;background:#fff;font-size:14.5px;font-weight:500;display:inline-flex;align-items:center;gap:7px;transition:all .2s}
-.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.chip.on:before{content:"✓";color:var(--red);font-weight:700}
-input[type=text],input[type=date]{width:100%;height:52px;border-radius:14px;border:1px solid #eadfd5;background:#fff;padding:0 16px;font:inherit;font-size:16px;color:var(--text);outline:none;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
-input:focus{border-color:var(--red);box-shadow:0 0 0 4px rgba(255,59,31,.12)}
-.two{display:grid;gap:10px}
-@media(min-width:520px){.two{grid-template-columns:1fr 1fr}}
-.summary{position:sticky;top:90px;background:var(--ink);color:#fff;border-radius:26px;padding:26px;overflow:hidden}
-.summary:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;border:2px solid rgba(255,59,31,.35)}
-.summary h3{font-family:var(--serif);font-weight:500;font-size:24px}
-.summary ul{list-style:none;margin:16px 0 22px;display:grid;gap:10px}
-.summary li{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;border-bottom:1px dashed rgba(255,255,255,.12);padding-bottom:10px}
-.summary li span{color:rgba(255,255,255,.55)}
-.summary li b{font-weight:500;text-align:right}
-.summary .btn{width:100%}
-.summary small{display:block;color:rgba(255,255,255,.5);font-size:12.5px;margin-top:12px;text-align:center}
-
-/* área */
-.area .grid{display:grid;gap:16px;margin-top:34px}
-@media(min-width:860px){.area .grid{grid-template-columns:1.2fr .8fr}}
-.map{position:relative;border-radius:26px;overflow:hidden;min-height:260px;background:
- radial-gradient(circle at 50% 50%,rgba(255,59,31,.18) 0 60px,transparent 61px),
- radial-gradient(circle at 50% 50%,rgba(255,59,31,.08) 0 130px,transparent 131px),
- repeating-linear-gradient(0deg,#efe6dd 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,#efe6dd 0 1px,transparent 1px 34px),#f8f2ec;border:1px solid #efe7df;display:grid;place-items:center}
-.pin{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
-.pin i{width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--red);box-shadow:0 12px 30px -8px var(--glow);display:grid;place-items:center}
-.pin i:after{content:"";width:18px;height:18px;border-radius:50%;background:#fff}
-.pin b{font-family:var(--serif);font-size:22px;font-weight:600;margin-top:6px}
-.pin span{color:var(--muted);font-size:14px}
-.info{display:grid;gap:12px}
-.info a,.info div{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px solid #efe7df;border-radius:20px;padding:18px}
-.info svg{width:22px;height:22px;color:var(--red2);flex:none}
-.info small{display:block;color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.08em}
-.info b{font-weight:600}
-
-/* fim */
-.final{background:radial-gradient(120% 90% at 50% 120%,#3a1610 0%,var(--ink) 60%);color:#fff;text-align:center}
-.final h2{max-width:15ch;margin-left:auto;margin-right:auto}
-.final .sub{color:rgba(255,255,255,.65);margin:0 auto}
-.final .ctas{justify-content:center}
-footer{background:var(--ink);color:rgba(255,255,255,.55);font-size:13.5px;padding:34px 0 110px;border-top:1px solid var(--line)}
-@media(min-width:760px){footer{padding-bottom:40px}}
-footer .wrap{display:grid;gap:14px}
-footer .row{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
-footer .nota{font-size:12px;color:rgba(255,255,255,.4)}
-
-/* barra fixa no celular */
-.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:flex;gap:10px;padding:8px;border-radius:99px;background:rgba(12,11,11,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 16px 40px -10px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.dock.show{transform:none}
-.dock .btn{height:48px;flex:1;font-size:15px}
-.dock .wa-round{flex:0 0 48px;width:48px;padding:0;background:#25d366;color:#fff}
-@media(min-width:760px){.dock{display:none}}
-
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.twinkle,.spark{animation:none}}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--a-light);box-shadow:0 0 12px var(--a-light)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,10vw,64px);line-height:1.04;letter-spacing:-.02em;margin:16px 0 14px}
+h1 em{font-style:italic;color:var(--a-light)}
+p{font-size:clamp(16px,4.4vw,19px);color:rgba(255,255,255,.75);max-width:32ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:99px;font-weight:600;font-size:17px;background:var(--wa);color:#fff;box-shadow:0 10px 30px -8px rgba(37,211,102,.45);margin-top:30px;transition:transform .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:21px;height:21px;flex:none}
+.site{display:inline-block;margin-top:22px;color:rgba(255,255,255,.65);font-size:15px;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:2px}
+.site:hover{color:#fff}
+footer{position:relative;padding:22px clamp(20px,5vw,40px) calc(22px + env(safe-area-inset-bottom));color:rgba(255,255,255,.45);font-size:13px;text-align:center;border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:420px){.btn{width:100%}}
 </style>
 </head>
 <body>
-
-<header class="top" id="top">
-  <div class="wrap">
-    <a class="brand" href="#">
-      <span class="logo"><img src="img/logo.png" alt="Chay &amp; Olliver Clean"></span>
-      <span><b>Chay &amp; Olliver</b><small>Clean · Lowell</small></span>
-    </a>
-    <div class="tools">
-      <a class="btn btn-red btn-small wa" href="#orcamento"><span lang="en">Get a quote</span><span lang="pt">Orçamento</span></a>
-      <div class="lang" role="group" aria-label="Idioma"><button data-l="pt">PT</button><button data-l="en">EN</button></div>
-    </div>
+<main>
+  <div class="box">
+    <span class="eyebrow"><i></i><span id="etq">Nogueira Digital</span></span>
+    <h1 id="titulo">Esta prévia <em>expirou</em></h1>
+    <p id="texto">Se quiser ver de novo, é só chamar a gente.</p>
+    <a class="btn" id="wa" href="https://wa.me/5567998760096" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+      <span id="botao">Chamar no WhatsApp</span></a>
+    <br>
+    <a class="site" id="site" href="https://nogueiradigital.com.br" target="_blank" rel="noopener">nogueiradigital.com.br</a>
   </div>
-</header>
-
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow"><i></i><span lang="en">Lowell, MA &amp; surrounding area</span><span lang="pt">Lowell, MA e região</span></span>
-      <h1><span lang="en">Come home and <em>just enjoy.</em></span><span lang="pt">Você chega em casa e <em>só aproveita.</em></span></h1>
-      <p class="lead"><span lang="en">High-standard residential and commercial cleaning. Spotless kitchens, shining bathrooms and every corner cared for.</span><span lang="pt">Limpeza residencial e comercial de alto padrão. Cozinha impecável, banheiro brilhando e cada cantinho cuidado.</span></p>
-      <div class="ctas">
-        <a class="btn btn-red" href="#orcamento"><span lang="en">Get your quote</span><span lang="pt">Peça seu orçamento</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-ghost js-wa" href="#" data-msg="hello">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
-          WhatsApp</a>
-      </div>
-      <div class="facts">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>437 East Merrimack St</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21H3z"/></svg><span lang="en">Homes &amp; businesses</span><span lang="pt">Casas e empresas</span></span>
-      </div>
-    </div>
-
-    <div class="wipe" id="wipe">
-      <div class="shine">
-        <div class="ring"><img src="img/logo.png" alt=""></div>
-        <strong><span lang="en">Spotless.</span><span lang="pt">Impecável.</span></strong>
-        <p><span lang="en">No effort on your side.</span><span lang="pt">Sem esforço da sua parte.</span></p>
-      </div>
-      <canvas id="dust" aria-label="Passe o dedo para limpar"></canvas>
-      <div class="hint" id="hint">✨ <span lang="en">Swipe to clean</span><span lang="pt">Passe o dedo para limpar</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="servicos">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="kicker"><span lang="en">What we do</span><span lang="pt">O que fazemos</span></span>
-      <h2><span lang="en">Cleaning with a high standard, down to the details.</span><span lang="pt">Limpeza de alto padrão, até nos detalhes.</span></h2>
-      <p class="sub"><span lang="en">For homes and businesses in Lowell and the surrounding area.</span><span lang="pt">Para casas e empresas em Lowell e região.</span></p>
-    </div>
-    <div class="services">
-      <article class="svc dark reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg></div>
-        <h3><span lang="en">Residential cleaning</span><span lang="pt">Limpeza residencial</span></h3>
-        <p><span lang="en">Your home clean from top to bottom, with the care of someone who notices every detail.</span><span lang="pt">Sua casa limpa de ponta a ponta, com o cuidado de quem repara em cada detalhe.</span></p>
-        <p class="q"><span lang="en">“High-standard cleaning, effortless.”</span><span lang="pt">“Limpeza de alto padrão, sem esforço.”</span></p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></svg></div>
-        <h3><span lang="en">Commercial cleaning</span><span lang="pt">Limpeza comercial</span></h3>
-        <p><span lang="en">Offices and businesses ready to welcome your clients, every time.</span><span lang="pt">Escritórios e empresas prontos para receber os seus clientes, sempre.</span></p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11h16v9H4zM4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M8 15h.01M12 15h4"/><path d="M9 3v3M15 3v3"/></svg></div>
-        <h3><span lang="en">Kitchen</span><span lang="pt">Cozinha</span></h3>
-        <p><span lang="en">Counters, stove and cabinets spotless, without you lifting a finger.</span><span lang="pt">Bancada, fogão e armários impecáveis, sem você mexer um dedo.</span></p>
-        <p class="q"><span lang="en">“Your kitchen spotless, effortlessly.”</span><span lang="pt">“Sua cozinha impecável, sem esforço.”</span></p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM6 12V5a2 2 0 0 1 4 0M7 20l-1 2M17 20l1 2"/></svg></div>
-        <h3><span lang="en">Bathroom</span><span lang="pt">Banheiro</span></h3>
-        <p><span lang="en">Mirror without a single spot, shining shower and every corner cared for.</span><span lang="pt">Espelho sem mancha, box brilhando e cada cantinho cuidado.</span></p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="how">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="kicker" style="color:var(--red)"><span lang="en">How it works</span><span lang="pt">Como funciona</span></span>
-      <h2><span lang="en">Three steps to a clean home.</span><span lang="pt">Três passos até a casa limpa.</span></h2>
-      <p class="sub"><span lang="en">Simple, quick and all on WhatsApp.</span><span lang="pt">Simples, rápido e tudo pelo WhatsApp.</span></p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><h3><span lang="en">Tell us about your space</span><span lang="pt">Conte sobre o seu espaço</span></h3><p><span lang="en">Fill in the quick quote below. It takes less than a minute.</span><span lang="pt">Preencha o orçamento rápido aqui embaixo. Leva menos de um minuto.</span></p></div>
-      <div class="step reveal"><h3><span lang="en">We set the day and time</span><span lang="pt">Combinamos dia e horário</span></h3><p><span lang="en">We reply on WhatsApp with your quote and the best time for you.</span><span lang="pt">Respondemos no WhatsApp com o seu orçamento e o melhor horário para você.</span></p></div>
-      <div class="step reveal"><h3><span lang="en">You just enjoy</span><span lang="pt">Você só aproveita</span></h3><p><span lang="en">You come home and everything is clean, fresh and in place.</span><span lang="pt">Você chega em casa e está tudo limpo, cheiroso e no lugar.</span></p></div>
-    </div>
-  </div>
-</section>
-
-<section class="quote" id="orcamento">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="kicker"><span lang="en">Quick quote</span><span lang="pt">Orçamento rápido</span></span>
-      <h2><span lang="en">Your quote in under a minute.</span><span lang="pt">Seu orçamento em menos de um minuto.</span></h2>
-      <p class="sub"><span lang="en">Choose the options and send it straight to our WhatsApp.</span><span lang="pt">Escolha as opções e mande direto para o nosso WhatsApp.</span></p>
-    </div>
-    <div class="box">
-      <div class="card reveal">
-        <div class="field">
-          <span class="lbl"><span lang="en">Type of cleaning</span><span lang="pt">Tipo de limpeza</span></span>
-          <div class="seg" id="tipo">
-            <button class="on" data-v="res"><span lang="en">Residential</span><span lang="pt">Residencial</span></button>
-            <button data-v="com"><span lang="en">Commercial</span><span lang="pt">Comercial</span></button>
-          </div>
-        </div>
-        <div class="field" id="campoCasa">
-          <span class="lbl"><span lang="en">Size</span><span lang="pt">Tamanho</span></span>
-          <div class="counters">
-            <div class="counter"><span><span lang="en">Bedrooms</span><span lang="pt">Quartos</span></span><div class="ctl"><button data-c="q" data-d="-1" aria-label="menos">−</button><b id="q">2</b><button data-c="q" data-d="1" aria-label="mais">+</button></div></div>
-            <div class="counter"><span><span lang="en">Bathrooms</span><span lang="pt">Banheiros</span></span><div class="ctl"><button data-c="b" data-d="-1" aria-label="menos">−</button><b id="b">1</b><button data-c="b" data-d="1" aria-label="mais">+</button></div></div>
-          </div>
-        </div>
-        <div class="field">
-          <span class="lbl"><span lang="en">Extra attention to</span><span lang="pt">Atenção especial a</span></span>
-          <div class="chips" id="foco">
-            <button class="chip" data-en="Kitchen" data-pt="Cozinha"><span lang="en">Kitchen</span><span lang="pt">Cozinha</span></button>
-            <button class="chip" data-en="Bathrooms" data-pt="Banheiros"><span lang="en">Bathrooms</span><span lang="pt">Banheiros</span></button>
-            <button class="chip" data-en="Whole space" data-pt="O espaço todo"><span lang="en">Whole space</span><span lang="pt">O espaço todo</span></button>
-          </div>
-        </div>
-        <div class="field two">
-          <div><label for="cidade"><span lang="en">City or ZIP</span><span lang="pt">Cidade ou ZIP</span></label><input type="text" id="cidade" placeholder="Lowell, 01852" autocomplete="postal-code"></div>
-          <div><label for="dia"><span lang="en">Preferred day</span><span lang="pt">Dia preferido</span></label><input type="date" id="dia"></div>
-        </div>
-        <div class="field" style="margin-bottom:0">
-          <label for="nome"><span lang="en">Your name</span><span lang="pt">Seu nome</span></label>
-          <input type="text" id="nome" autocomplete="given-name">
-        </div>
-      </div>
-
-      <aside class="summary reveal">
-        <h3><span lang="en">Your request</span><span lang="pt">Seu pedido</span></h3>
-        <ul id="resumo"></ul>
-        <a class="btn btn-red" id="enviar" href="#" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
-          <span lang="en">Send on WhatsApp</span><span lang="pt">Enviar no WhatsApp</span></a>
-        <small><span lang="en">The message is ready; you just press send.</span><span lang="pt">A mensagem já vai pronta; é só apertar enviar.</span></small>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section class="area" style="padding-top:0">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="kicker"><span lang="en">Where we work</span><span lang="pt">Onde atendemos</span></span>
-      <h2><span lang="en">Lowell and the surrounding area.</span><span lang="pt">Lowell e região.</span></h2>
-    </div>
-    <div class="grid">
-      <div class="map reveal"><div class="pin"><i></i><b>Lowell, MA</b><span><span lang="en">and nearby cities</span><span lang="pt">e cidades vizinhas</span></span></div></div>
-      <div class="info reveal">
-        <a href="https://www.google.com/maps/search/?api=1&query=437+East+Merrimack+St+Lowell+MA+01852" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          <span><small><span lang="en">Address</span><span lang="pt">Endereço</span></small><b>437 East Merrimack St, Lowell, MA 01852</b></span></a>
-        <a class="js-wa" href="#" data-msg="hello">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
-          <span><small>WhatsApp</small><b>(978) 804-4871</b></span></a>
-        <a href="https://www.instagram.com/chayolliverclean/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
-          <span><small>Instagram</small><b>@chayolliverclean</b></span></a>
-        <div>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <span><small><span lang="en">Schedule</span><span lang="pt">Horário</span></small><b><span lang="en">Day and time set with your quote</span><span lang="pt">Dia e horário combinados no orçamento</span></b></span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap reveal">
-    <h2><span lang="en">Ready to come home to a spotless place?</span><span lang="pt">Que tal chegar em casa e encontrar tudo impecável?</span></h2>
-    <p class="sub"><span lang="en">Ask for your quote now. We reply on WhatsApp.</span><span lang="pt">Peça seu orçamento agora. A gente responde pelo WhatsApp.</span></p>
-    <div class="ctas"><a class="btn btn-red" href="#orcamento"><span lang="en">Get your quote</span><span lang="pt">Peça seu orçamento</span></a></div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="row"><b style="color:#fff">Chay &amp; Olliver Clean</b><span>437 East Merrimack St, Lowell, MA 01852</span><a class="js-wa" href="#" data-msg="hello">(978) 804-4871</a><a href="https://www.instagram.com/chayolliverclean/" target="_blank" rel="noopener">@chayolliverclean</a></div>
-    <p class="nota">Prévia de demonstração feita pela Nogueira Digital — não é o site oficial da Chay &amp; Olliver Clean. Textos baseados no Instagram @chayolliverclean.</p>
-  </div>
-</footer>
-
-<div class="dock" id="dock">
-  <a class="btn btn-red" href="#orcamento"><span lang="en">Get your quote</span><span lang="pt">Peça seu orçamento</span></a>
-  <a class="btn wa-round js-wa" href="#" data-msg="hello" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg></a>
-</div>
-
+</main>
+<footer>Nogueira Digital · Eduardo Nogueira</footer>
 <script>
 (function(){
-  var WA = '19788044871';
-  var html = document.documentElement;
-  var lang = (new URLSearchParams(location.search).get('lang')) || 'pt'; // prévia para a Chay: abre em português; o botão EN mostra a versão para clientes americanos
-  function setLang(l){ lang = l; html.setAttribute('data-lang', l); html.lang = l==='pt'?'pt-BR':'en';
-    document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.l===l); });
-    resumo(); }
-  document.querySelectorAll('.lang button').forEach(function(b){ b.onclick=function(){ setLang(b.dataset.l); }; });
-
-  function wa(text){ return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text); }
-  var HELLO = {en:'Hi, Chay & Olliver Clean! I would like a cleaning quote.', pt:'Olá, Chay & Olliver Clean! Gostaria de um orçamento de limpeza.'};
-  document.querySelectorAll('.js-wa').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); window.open(wa(HELLO[lang]),'_blank'); }); });
-
-  // topo e barra fixa
-  var top = document.getElementById('top'), dock = document.getElementById('dock'), quote = document.getElementById('orcamento');
-  function onScroll(){ var y = scrollY; top.classList.toggle('solid', y>30);
-    var r = quote.getBoundingClientRect(); var inQuote = r.top < innerHeight*.6 && r.bottom > innerHeight*.4;
-    dock.classList.toggle('show', y>innerHeight*.6 && !inQuote); }
-  addEventListener('scroll', onScroll, {passive:true}); onScroll();
-
-  // aparecer ao rolar
-  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {threshold:.12});
-  document.querySelectorAll('.reveal').forEach(function(el){ if(el.closest('.hero')) el.classList.add('in'); else io.observe(el); });
-
-  // orçamento
-  var st = {tipo:'res', q:2, b:1, foco:[]};
-  document.querySelectorAll('#tipo button').forEach(function(b){ b.onclick=function(){ st.tipo=b.dataset.v;
-    document.querySelectorAll('#tipo button').forEach(function(x){ x.classList.toggle('on', x===b); });
-    document.getElementById('campoCasa').style.display = st.tipo==='res' ? '' : 'none'; resumo(); }; });
-  document.querySelectorAll('.counter button').forEach(function(b){ b.onclick=function(){ var k=b.dataset.c, d=+b.dataset.d;
-    st[k] = Math.max(k==='q'?0:1, Math.min(8, st[k]+d)); document.getElementById(k).textContent = st[k]; resumo(); }; });
-  document.querySelectorAll('#foco .chip').forEach(function(c){ c.onclick=function(){ c.classList.toggle('on');
-    st.foco = Array.prototype.filter.call(document.querySelectorAll('#foco .chip'), function(x){return x.classList.contains('on');}); resumo(); }; });
-  ['cidade','dia','nome'].forEach(function(id){ document.getElementById(id).addEventListener('input', resumo); });
-
-  function fmtDia(v){ if(!v) return ''; var p=v.split('-'); return lang==='pt' ? p[2]+'/'+p[1] : p[1]+'/'+p[2]; }
-  function linhas(){
-    var T = lang==='pt'
-      ? {tipo:'Tipo', res:'Residencial', com:'Comercial', tam:'Tamanho', q:'quarto(s)', b:'banheiro(s)', foco:'Atenção a', cid:'Cidade/ZIP', dia:'Dia preferido', nome:'Nome', vazio:'—'}
-      : {tipo:'Type', res:'Residential', com:'Commercial', tam:'Size', q:'bedroom(s)', b:'bathroom(s)', foco:'Extra attention', cid:'City/ZIP', dia:'Preferred day', nome:'Name', vazio:'—'};
-    var L = [[T.tipo, st.tipo==='res'?T.res:T.com]];
-    if(st.tipo==='res') L.push([T.tam, st.q+' '+T.q+' · '+st.b+' '+T.b]);
-    L.push([T.foco, st.foco.length ? st.foco.map(function(c){return c.dataset[lang];}).join(', ') : T.vazio]);
-    L.push([T.cid, document.getElementById('cidade').value.trim() || T.vazio]);
-    L.push([T.dia, fmtDia(document.getElementById('dia').value) || T.vazio]);
-    L.push([T.nome, document.getElementById('nome').value.trim() || T.vazio]);
-    return L;
-  }
-  function resumo(){
-    var L = linhas(), ul = document.getElementById('resumo'); ul.innerHTML='';
-    L.forEach(function(l){ var li=document.createElement('li'); var s=document.createElement('span'); s.textContent=l[0]; var b=document.createElement('b'); b.textContent=l[1]; li.appendChild(s); li.appendChild(b); ul.appendChild(li); });
-    var head = lang==='pt' ? 'Olá, Chay & Olliver Clean! Gostaria de um orçamento:' : 'Hi, Chay & Olliver Clean! I would like a quote:';
-    var txt = head + '\n' + L.filter(function(l){return l[1]!=='—';}).map(function(l){return '• '+l[0]+': '+l[1];}).join('\n');
-    document.getElementById('enviar').href = wa(txt);
-  }
-
-  // cartão: passar o dedo para limpar
-  var box = document.getElementById('wipe'), cv = document.getElementById('dust'), hint = document.getElementById('hint');
-  var ctx = cv.getContext('2d'), dpr = Math.min(devicePixelRatio||1, 2), W=0, H=0, down=false, last=null, moves=0, done=false;
-  function paintDust(){
-    var r = box.getBoundingClientRect(); W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
-    ctx.globalCompositeOperation='source-over';
-    var g = ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,'#b9aea4'); g.addColorStop(1,'#8f847b'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
-    for(var i=0;i<1600;i++){ ctx.fillStyle='rgba('+(60+Math.random()*60|0)+','+(50+Math.random()*50|0)+','+(40+Math.random()*40|0)+','+(Math.random()*.18)+')';
-      var s=Math.random()*3+.5; ctx.fillRect(Math.random()*W, Math.random()*H, s, s); }
-    for(var j=0;j<9;j++){ var x=Math.random()*W, y=Math.random()*H, rr=30+Math.random()*80; var rg=ctx.createRadialGradient(x,y,0,x,y,rr);
-      rg.addColorStop(0,'rgba(90,75,62,.35)'); rg.addColorStop(1,'rgba(90,75,62,0)'); ctx.fillStyle=rg; ctx.beginPath(); ctx.arc(x,y,rr,0,7); ctx.fill(); }
-  }
-  function erase(x,y){
-    ctx.globalCompositeOperation='destination-out'; ctx.lineCap='round'; ctx.lineJoin='round'; ctx.lineWidth=Math.max(46, W*.13);
-    ctx.beginPath(); if(last){ ctx.moveTo(last.x,last.y); ctx.lineTo(x,y); } else { ctx.moveTo(x,y); ctx.lineTo(x+.1,y); } ctx.stroke(); last={x:x,y:y};
-    if(++moves%6===0) check(); if(moves%3===0) spark(x,y);
-  }
-  function check(){
-    var d = ctx.getImageData(0,0,cv.width,cv.height).data, n=0, t=0;
-    for(var i=3;i<d.length;i+=4*40){ t++; if(d[i]<40) n++; }
-    if(!done && n/t > .55){ done=true; cv.classList.add('gone'); hint.classList.add('hide'); for(var k=0;k<14;k++) setTimeout(function(){ spark(Math.random()*W, Math.random()*H); }, k*60); }
-  }
-  function spark(x,y){ var s=document.createElement('span'); s.className='spark'; s.textContent='✦'; s.style.left=(x-8)+'px'; s.style.top=(y-14)+'px'; s.style.fontSize=(12+Math.random()*16)+'px'; box.appendChild(s); setTimeout(function(){ s.remove(); },1100); }
-  function pos(e){ var r=cv.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; }
-  cv.addEventListener('pointerdown', function(e){ down=true; last=null; hint.classList.add('hide'); cv.setPointerCapture(e.pointerId); var p=pos(e); erase(p.x,p.y); });
-  cv.addEventListener('pointermove', function(e){ if(!down) return; var p=pos(e); erase(p.x,p.y); });
-  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){ cv.addEventListener(ev, function(){ down=false; last=null; }); });
-  // brilhos de fundo
-  for(var t=0;t<6;t++){ var tw=document.createElement('span'); tw.className='twinkle'; tw.textContent='✦'; tw.style.left=(8+Math.random()*84)+'%'; tw.style.top=(6+Math.random()*80)+'%'; tw.style.animationDelay=(Math.random()*3.6)+'s'; tw.style.fontSize=(10+Math.random()*12)+'px'; document.querySelector('.hero').appendChild(tw); }
-  // uma passada sozinha para mostrar a ideia
-  var demoDone=false;
-  var io2 = new IntersectionObserver(function(es){ if(es[0].isIntersecting && !demoDone){ demoDone=true; setTimeout(function(){ if(moves) return;
-      var k=0, steps=26; (function go(){ if(moves>k+1 && k>0) return; var x=W*.12 + (W*.76)*(k/steps), y=H*.30 + Math.sin(k/steps*Math.PI)*H*.12; erase(x,y); moves=k+1; k++; if(k<=steps) requestAnimationFrame(go); else { last=null; moves=0; } })(); }, 900); } }, {threshold:.5});
-  io2.observe(box);
-
-  addEventListener('resize', function(){ if(!done && !moves){ paintDust(); } });
-  paintDust(); setLang(lang);
+  var T = {
+    'pt-BR': {titulo:'Esta prévia <em>expirou</em>', aba:'Esta prévia expirou · Nogueira Digital',
+              texto:'Se quiser ver de novo, é só chamar a gente.', botao:'Chamar no WhatsApp',
+              msg:'Oi! Queria ver de novo a prévia do site', site:'https://nogueiradigital.com.br'},
+    'pt-PT': {titulo:'Esta demonstração <em>expirou</em>', aba:'Esta demonstração expirou · Nogueira Digital',
+              texto:'Se quiser voltar a vê-la, é só falar connosco.', botao:'Falar pelo WhatsApp',
+              msg:'Olá! Gostava de voltar a ver a demonstração do site', site:'https://nogueiradigital.com.br/pt-pt'}
+  };
+  var pedida = new URLSearchParams(location.search).get('lang');
+  var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function(l){ return String(l).toLowerCase(); });
+  var lang = T[pedida] ? pedida : (langs.some(function(l){ return l === 'pt-pt' || l.indexOf('pt-pt') === 0; }) ? 'pt-PT' : 'pt-BR');
+  var t = T[lang];
+  // o nome da pasta (slug) vai na mensagem, para o Eduardo saber de qual prévia se trata
+  var partes = location.pathname.split('/').filter(Boolean);
+  if(partes.length && /\.html?$/i.test(partes[partes.length-1])) partes.pop();
+  var slug = partes.length ? partes[partes.length-1] : '';
+  var msg = t.msg + (slug && slug !== 'previas' ? ' (' + slug + ')' : '') + '.';
+  document.documentElement.lang = lang;
+  document.title = t.aba;
+  document.getElementById('titulo').innerHTML = t.titulo;
+  document.getElementById('texto').textContent = t.texto;
+  document.getElementById('botao').textContent = t.botao;
+  document.getElementById('wa').href = 'https://wa.me/5567998760096?text=' + encodeURIComponent(msg);
+  document.getElementById('site').href = t.site;
 })();
 </script>
 </body>
